@@ -6,7 +6,7 @@ title: Polityka prywatności
 
 # Polityka prywatności
 
-Ostatnia aktualizacja: 21 listopada 2026 r.
+Ostatnia aktualizacja: 28 listopada 2026 r.
 
 Action Translation to aplikacja na iPhone’a i iPada, która tłumaczy tekst za pomocą wybranego przez Ciebie dostawcy AI. Niniejsza polityka wyjaśnia, co dzieje się z Twoimi danymi podczas korzystania z aplikacji.
 
@@ -14,11 +14,11 @@ Action Translation to aplikacja na iPhone’a i iPada, która tłumaczy tekst za
 
 - Twórca Action Translation nie zbiera, nie otrzymuje ani nie przechowuje Twoich danych. Aplikacja nie ma kont, serwerów, reklam, analityki ani śledzenia.
 - Po rozpoczęciu tłumaczenia tekst jest wysyłany bezpośrednio z Twojego urządzenia do wybranego dostawcy AI.
-- Ustawienia i klucze API pozostają na Twoim urządzeniu. Historia tłumaczeń pozostaje na Twoim urządzeniu, a przy włączonej synchronizacji z iCloud – także na Twoim koncie iCloud.
+- Klucze API i wybrany dostawca są synchronizowane między Twoimi urządzeniami przez Twoje konto iCloud; klucze są szyfrowane end-to-end w pęku kluczy iCloud. Historia tłumaczeń pozostaje na Twoim urządzeniu, a przy włączonej synchronizacji z iCloud – także na Twoim koncie iCloud. Pozostałe ustawienia pozostają na Twoim urządzeniu.
 
 ## Co jest wysyłane do dostawcy AI
 
-Dodając klucz API w Ustawieniach, zezwalasz aplikacji na wysyłanie do tego dostawcy danych opisanych poniżej. Aby wycofać zgodę, usuń klucz.
+Dodając klucz API w Ustawieniach, zezwalasz aplikacji na wysyłanie do tego dostawcy danych opisanych poniżej. Klucz jest synchronizowany z Twoimi pozostałymi urządzeniami zalogowanymi na to samo konto Apple, a Twoja zgoda obowiązuje również na nich. Aby wycofać zgodę, usuń klucz: zostanie usunięty ze wszystkich Twoich urządzeń.
 
 Nic nie jest wysyłane, dopóki nie rozpoczniesz tłumaczenia. Następnie aplikacja wysyła bezpośrednio do dostawcy wybranego w Ustawieniach (Google, Anthropic lub OpenAI):
 
@@ -37,14 +37,17 @@ Dostawca przetwarza te dane zgodnie z własnym regulaminem, polityką prywatnoś
 ## Co pozostaje na Twoim urządzeniu
 
 - **Historia tłumaczeń:** ostatnich 50 tłumaczeń, w tym tekst źródłowy, wynik, języki, model, data i czas odpowiedzi. Starsze tłumaczenia są usuwane automatycznie.
-- **Ustawienia:** dostawca, modele, język docelowy i najczęściej używane języki.
-- **Klucze API:** przechowywane w pęku kluczy iOS.
+- **Ustawienia:** język docelowy i najczęściej używane języki.
 
-Aplikacja i jej rozszerzenia – do udostępniania i do polecenia Przetłumacz – korzystają z tych danych wspólnie na Twoim urządzeniu. Ustawienia i klucze API nie są nigdzie synchronizowane; historia jest synchronizowana tylko przez Twój iCloud, jak opisano poniżej. Dane te mogą też zostać uwzględnione w kopiach zapasowych urządzenia zgodnie z ustawieniami iOS.
+Aplikacja i jej rozszerzenia – do udostępniania i do polecenia Przetłumacz – korzystają z tych danych wspólnie na Twoim urządzeniu. Klucze API i wybrany dostawca są synchronizowane przez Twój iCloud, a historia – przy włączonej synchronizacji z iCloud, jak opisano poniżej; pozostałe ustawienia nie są nigdzie synchronizowane. Dane te mogą też zostać uwzględnione w kopiach zapasowych urządzenia zgodnie z ustawieniami iOS.
 
 ## Synchronizacja z iCloud
 
-Gdy w ustawieniach włączona jest synchronizacja z iCloud (domyślnie jest włączona), aplikacja przechowuje historię tłumaczeń w prywatnej bazie danych iCloud Twojego konta Apple, dzięki czemu historia jest taka sama na wszystkich urządzeniach zalogowanych na to konto. Apple przechowuje te dane zgodnie z własną polityką prywatności; deweloper nie ma do nich dostępu. Ustawienia i klucze API nie są synchronizowane.
+Klucze API są przechowywane w pęku kluczy iCloud, więc klucz dodany, zmieniony lub usunięty na jednym urządzeniu zostaje dodany, zmieniony lub usunięty na wszystkich Twoich urządzeniach zalogowanych na to samo konto Apple. Pęk kluczy iCloud jest szyfrowany end-to-end: ani Apple, ani deweloper nie mogą odczytać Twoich kluczy. Jeśli pęk kluczy iCloud jest wyłączony na danym urządzeniu, jego klucze pozostają tylko na nim.
+
+Dostawca wybrany w Ustawieniach jest również przechowywany na Twoim koncie iCloud, aby Twoje urządzenia korzystały z tego samego. Pozostałe ustawienia, takie jak język docelowy, pozostają na każdym urządzeniu osobno.
+
+Gdy w ustawieniach włączona jest synchronizacja z iCloud (domyślnie jest włączona), aplikacja przechowuje historię tłumaczeń w prywatnej bazie danych iCloud Twojego konta Apple, dzięki czemu historia jest taka sama na wszystkich urządzeniach zalogowanych na to konto. Apple przechowuje te dane zgodnie z własną polityką prywatności; deweloper nie ma do nich dostępu.
 
 Jeśli nie jesteś zalogowany w iCloud albo iCloud jest wyłączony dla aplikacji, historia pozostaje tylko na Twoim urządzeniu. Aby zatrzymać synchronizację, wyłącz synchronizację z iCloud w ustawieniach; kopia, która jest już w iCloud, pozostaje tam, dopóki jej nie usuniesz.
 
@@ -58,8 +61,8 @@ Jeśli Action Translation jest Twoją domyślną aplikacją do tłumaczenia, pol
 
 - Aby usunąć tłumaczenie, przesuń je palcem w historii.
 - Przy włączonej synchronizacji z iCloud usunięte tłumaczenie jest usuwane także z iCloud i z Twoich pozostałych urządzeń.
-- Aby usunąć klucz API, wyczyść jego pole w Ustawieniach.
-- Usunięcie aplikacji powoduje usunięcie ustawień i historii na tym urządzeniu. Historia w iCloud pozostaje: aby ją usunąć, otwórz Ustawienia > [Twoje imię i nazwisko] > iCloud > Zarządzaj pamięcią > Action Translation i usuń dane. iOS może zachować elementy pęku kluczy po usunięciu aplikacji, dlatego najpierw wyczyść klucze API.
+- Aby usunąć klucz API, wyczyść jego pole w Ustawieniach: zostanie usunięty ze wszystkich Twoich urządzeń.
+- Usunięcie aplikacji powoduje usunięcie ustawień i historii na tym urządzeniu. Historia w iCloud pozostaje: aby ją usunąć, otwórz Ustawienia > [Twoje imię i nazwisko] > iCloud > Zarządzaj pamięcią > Action Translation i usuń dane. Klucze API pozostają w pęku kluczy iCloud po usunięciu aplikacji, dlatego najpierw wyczyść je w Ustawieniach.
 - Aby uzyskać dostęp do danych przechowywanych przez dostawcę AI lub je usunąć, skontaktuj się z tym dostawcą.
 
 ## Apple i ta strona internetowa

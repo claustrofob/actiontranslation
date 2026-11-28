@@ -6,7 +6,7 @@ title: Integritetspolicy
 
 # Integritetspolicy
 
-Senast uppdaterad: 21 november 2026
+Senast uppdaterad: 28 november 2026
 
 Action Translation är en app för iPhone och iPad som översätter text med den AI-leverantör du väljer. Den här policyn förklarar vad som händer med dina data när du använder appen.
 
@@ -14,11 +14,11 @@ Action Translation är en app för iPhone och iPad som översätter text med den
 
 - Utvecklaren av Action Translation samlar inte in, tar inte emot och lagrar inte dina data. Appen har inga konton, servrar, annonser, analysverktyg eller spårning.
 - När du startar en översättning skickas texten direkt från din enhet till den AI-leverantör du har valt.
-- Dina inställningar och API-nycklar stannar på din enhet. Din översättningshistorik stannar på din enhet och, med iCloud-synkronisering på, i ditt eget iCloud-konto.
+- Dina API-nycklar och din valda leverantör synkroniseras mellan dina enheter via ditt eget iCloud-konto; nycklarna är totalsträckskrypterade i iCloud-nyckelring. Din översättningshistorik stannar på din enhet och, med iCloud-synkronisering på, i ditt eget iCloud-konto. Dina övriga inställningar stannar på din enhet.
 
 ## Vad som skickas till din AI-leverantör
 
-Genom att lägga till en API-nyckel i Inställningar tillåter du appen att skicka de data som beskrivs nedan till den leverantören. Ta bort nyckeln för att återkalla ditt tillstånd.
+Genom att lägga till en API-nyckel i Inställningar tillåter du appen att skicka de data som beskrivs nedan till den leverantören. Nyckeln synkroniseras till dina andra enheter som är inloggade med samma Apple-konto, och ditt tillstånd gäller även där. Ta bort nyckeln för att återkalla ditt tillstånd: den tas då bort från alla dina enheter.
 
 Inget skickas förrän du startar en översättning. När du gör det skickar appen följande direkt till den leverantör som har valts i Inställningar (Google, Anthropic eller OpenAI):
 
@@ -37,14 +37,17 @@ Leverantören behandlar dessa data enligt sina egna villkor och sin integritetsp
 ## Vad som stannar på din enhet
 
 - **Översättningshistorik:** dina senaste 50 översättningar, inklusive källtext, resultat, språk, modell, datum och svarstid. Äldre översättningar raderas automatiskt.
-- **Inställningar:** din leverantör, dina modeller, ditt målspråk och de språk du använder mest.
-- **API-nycklar:** lagras i iOS-nyckelringen.
+- **Inställningar:** ditt målspråk och de språk du använder mest.
 
-Appen och dess tillägg för delning och för kommandot Översätt använder dessa data tillsammans på din enhet. Inställningar och API-nycklar synkroniseras ingenstans; historiken synkroniseras bara via din iCloud, som beskrivs nedan. Dessa data kan också ingå i säkerhetskopior av enheten beroende på dina iOS-inställningar.
+Appen och dess tillägg för delning och för kommandot Översätt använder dessa data tillsammans på din enhet. Dina API-nycklar och din valda leverantör synkroniseras via din iCloud, och historiken med iCloud-synkronisering på, som beskrivs nedan; övriga inställningar synkroniseras ingenstans. Dessa data kan också ingå i säkerhetskopior av enheten beroende på dina iOS-inställningar.
 
 ## iCloud-synkronisering
 
-Med iCloud-synkronisering på i inställningarna (den är på som standard) sparar appen din översättningshistorik i den privata iCloud-databasen för ditt Apple-konto, så att historiken är densamma på alla enheter som är inloggade med det. Apple lagrar dessa data enligt sin egen integritetspolicy; utvecklaren har ingen åtkomst till dem. Inställningar och API-nycklar synkroniseras inte.
+Dina API-nycklar lagras i iCloud-nyckelring, så en nyckel som du lägger till, ändrar eller tar bort på en enhet läggs till, ändras eller tas bort på alla dina enheter som är inloggade med samma Apple-konto. iCloud-nyckelring är totalsträckskrypterad: varken Apple eller utvecklaren kan läsa dina nycklar. Om iCloud-nyckelring är avstängd på en enhet stannar dess nycklar på den enheten.
+
+Leverantören som du väljer i Inställningar sparas också i ditt iCloud-konto, så att dina enheter använder samma leverantör. Dina övriga inställningar, till exempel målspråket, stannar på varje enhet.
+
+Med iCloud-synkronisering på i inställningarna (den är på som standard) sparar appen din översättningshistorik i den privata iCloud-databasen för ditt Apple-konto, så att historiken är densamma på alla enheter som är inloggade med det. Apple lagrar dessa data enligt sin egen integritetspolicy; utvecklaren har ingen åtkomst till dem.
 
 Om du inte är inloggad i iCloud, eller om iCloud är avstängt för appen, stannar historiken bara på din enhet. Stäng av iCloud-synkronisering i inställningarna för att sluta synkronisera; kopian som redan finns i iCloud ligger kvar tills du raderar den.
 
@@ -58,8 +61,8 @@ Om Action Translation är din förvalda översättningsapp får den bara den mar
 
 - Svep på en översättning i historiken för att radera den.
 - Med iCloud-synkronisering på raderas en översättning du raderar även från iCloud och från dina andra enheter.
-- Töm fältet för en API-nyckel i Inställningar för att ta bort den.
-- När du raderar appen tas inställningarna och historiken på den enheten bort. Historiken i iCloud finns kvar: för att radera den, gå till Inställningar > [ditt namn] > iCloud > Hantera lagring > Action Translation och radera dess data. iOS kan behålla objekt i nyckelringen efter att en app har raderats, så rensa dina API-nycklar först.
+- Töm fältet för en API-nyckel i Inställningar för att ta bort den: den tas bort från alla dina enheter.
+- När du raderar appen tas inställningarna och historiken på den enheten bort. Historiken i iCloud finns kvar: för att radera den, gå till Inställningar > [ditt namn] > iCloud > Hantera lagring > Action Translation och radera dess data. Dina API-nycklar finns kvar i iCloud-nyckelring efter att appen har raderats, så rensa dem i Inställningar först.
 - Kontakta din AI-leverantör för att få tillgång till eller radera data som leverantören har sparat.
 
 ## Apple och den här webbplatsen

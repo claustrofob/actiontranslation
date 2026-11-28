@@ -6,7 +6,7 @@ title: Datenschutzerklärung
 
 # Datenschutzerklärung
 
-Zuletzt aktualisiert: 21. November 2026
+Zuletzt aktualisiert: 28. November 2026
 
 Action Translation ist eine App für iPhone und iPad, die Text mit einem KI-Anbieter deiner Wahl übersetzt. Diese Erklärung beschreibt, was mit deinen Daten geschieht, wenn du die App verwendest.
 
@@ -14,11 +14,11 @@ Action Translation ist eine App für iPhone und iPad, die Text mit einem KI-Anbi
 
 - Der Entwickler von Action Translation erhebt, empfängt und speichert deine Daten nicht. Die App hat keine Konten, Server, Werbung, Analysen oder Tracking.
 - Wenn du eine Übersetzung startest, wird dein Text direkt von deinem Gerät an den ausgewählten KI-Anbieter gesendet.
-- Deine Einstellungen und API-Schlüssel bleiben auf deinem Gerät. Dein Übersetzungsverlauf bleibt auf deinem Gerät und, wenn die iCloud-Synchronisierung aktiviert ist, in deinem eigenen iCloud-Account.
+- Deine API-Schlüssel und dein ausgewählter Anbieter werden über deinen eigenen iCloud-Account zwischen deinen Geräten synchronisiert; deine Schlüssel liegen Ende-zu-Ende-verschlüsselt im iCloud-Schlüsselbund. Dein Übersetzungsverlauf bleibt auf deinem Gerät und, wenn die iCloud-Synchronisierung aktiviert ist, in deinem eigenen iCloud-Account. Deine übrigen Einstellungen bleiben auf deinem Gerät.
 
 ## Was an deinen KI-Anbieter gesendet wird
 
-Wenn du in den Einstellungen einen API-Schlüssel hinzufügst, erlaubst du der App, die unten beschriebenen Daten an diesen Anbieter zu senden. Um deine Erlaubnis zu widerrufen, entferne den Schlüssel.
+Wenn du in den Einstellungen einen API-Schlüssel hinzufügst, erlaubst du der App, die unten beschriebenen Daten an diesen Anbieter zu senden. Der Schlüssel wird mit deinen anderen Geräten synchronisiert, die mit demselben Apple Account angemeldet sind, und deine Erlaubnis gilt auch dort. Um deine Erlaubnis zu widerrufen, entferne den Schlüssel: Er wird dann von all deinen Geräten entfernt.
 
 Es wird nichts gesendet, bevor du eine Übersetzung startest. Danach sendet die App direkt an den in den Einstellungen ausgewählten Anbieter (Google, Anthropic oder OpenAI):
 
@@ -37,14 +37,17 @@ Dein Anbieter verarbeitet diese Daten nach seinen eigenen Bedingungen und seiner
 ## Was auf deinem Gerät bleibt
 
 - **Übersetzungsverlauf:** deine letzten 50 Übersetzungen mit Ausgangstext, Ergebnis, Sprachen, Modell, Datum und Antwortzeit. Ältere Übersetzungen werden automatisch gelöscht.
-- **Einstellungen:** dein Anbieter, deine Modelle, die Zielsprache und die Sprachen, die du am häufigsten verwendest.
-- **API-Schlüssel:** werden im iOS-Schlüsselbund gespeichert.
+- **Einstellungen:** die Zielsprache und die Sprachen, die du am häufigsten verwendest.
 
-Die App und ihre Erweiterungen für das Teilen-Menü und den Befehl „Übersetzen“ nutzen diese Daten gemeinsam auf deinem Gerät. Einstellungen und API-Schlüssel werden nirgendwohin synchronisiert; der Verlauf wird nur über deine iCloud synchronisiert, wie unten beschrieben. Diese Daten können außerdem je nach deinen iOS-Einstellungen in Gerätebackups enthalten sein.
+Die App und ihre Erweiterungen für das Teilen-Menü und den Befehl „Übersetzen“ nutzen diese Daten gemeinsam auf deinem Gerät. Deine API-Schlüssel und dein ausgewählter Anbieter werden über deine iCloud synchronisiert, der Verlauf bei aktivierter iCloud-Synchronisierung, wie unten beschrieben; die übrigen Einstellungen werden nirgendwohin synchronisiert. Diese Daten können außerdem je nach deinen iOS-Einstellungen in Gerätebackups enthalten sein.
 
 ## iCloud-Synchronisierung
 
-Ist die iCloud-Synchronisierung in den Einstellungen aktiviert (standardmäßig ist sie an), speichert die App deinen Übersetzungsverlauf in der privaten iCloud-Datenbank deines Apple Accounts. So ist der Verlauf auf allen Geräten gleich, auf denen du mit diesem Account angemeldet bist. Apple speichert diese Daten gemäß seiner eigenen Datenschutzrichtlinie; der Entwickler hat keinen Zugriff darauf. Einstellungen und API-Schlüssel werden nicht synchronisiert.
+Deine API-Schlüssel werden im iCloud-Schlüsselbund gespeichert. Ein Schlüssel, den du auf einem Gerät hinzufügst, änderst oder entfernst, wird also auf allen deinen Geräten hinzugefügt, geändert oder entfernt, die mit demselben Apple Account angemeldet sind. Der iCloud-Schlüsselbund ist Ende-zu-Ende-verschlüsselt: Weder Apple noch der Entwickler kann deine Schlüssel lesen. Ist der iCloud-Schlüsselbund auf einem Gerät deaktiviert, bleiben dessen Schlüssel auf diesem Gerät.
+
+Auch der Anbieter, den du in den Einstellungen auswählst, wird in deinem iCloud-Account gespeichert, damit deine Geräte denselben verwenden. Deine übrigen Einstellungen, etwa die Zielsprache, bleiben auf dem jeweiligen Gerät.
+
+Ist die iCloud-Synchronisierung in den Einstellungen aktiviert (standardmäßig ist sie an), speichert die App deinen Übersetzungsverlauf in der privaten iCloud-Datenbank deines Apple Accounts. So ist der Verlauf auf allen Geräten gleich, auf denen du mit diesem Account angemeldet bist. Apple speichert diese Daten gemäß seiner eigenen Datenschutzrichtlinie; der Entwickler hat keinen Zugriff darauf.
 
 Bist du nicht bei iCloud angemeldet oder ist iCloud für die App deaktiviert, bleibt der Verlauf nur auf deinem Gerät. Um die Synchronisierung zu beenden, deaktiviere die iCloud-Synchronisierung in den Einstellungen; die Kopie, die bereits in iCloud liegt, bleibt dort, bis du sie löschst.
 
@@ -58,8 +61,8 @@ Wenn Action Translation deine Standard-App für Übersetzungen ist, erhält sie 
 
 - Um eine Übersetzung zu löschen, wische sie im Verlauf zur Seite.
 - Bei aktivierter iCloud-Synchronisierung wird eine gelöschte Übersetzung auch aus iCloud und von deinen anderen Geräten gelöscht.
-- Um einen API-Schlüssel zu entfernen, leere sein Feld in den Einstellungen.
-- Wenn du die App löschst, werden deine Einstellungen und der Verlauf auf diesem Gerät entfernt. Der Verlauf in iCloud bleibt: Um ihn zu löschen, öffne Einstellungen > [dein Name] > iCloud > Speicher verwalten > Action Translation und lösche die Daten. iOS kann Schlüsselbundeinträge nach dem Löschen einer App behalten, entferne deine API-Schlüssel daher zuerst.
+- Um einen API-Schlüssel zu entfernen, leere sein Feld in den Einstellungen: Er wird von all deinen Geräten entfernt.
+- Wenn du die App löschst, werden deine Einstellungen und der Verlauf auf diesem Gerät entfernt. Der Verlauf in iCloud bleibt: Um ihn zu löschen, öffne Einstellungen > [dein Name] > iCloud > Speicher verwalten > Action Translation und lösche die Daten. Deine API-Schlüssel bleiben nach dem Löschen der App im iCloud-Schlüsselbund, leere sie daher zuerst in den Einstellungen.
 - Für den Zugriff auf Daten bei deinem KI-Anbieter oder deren Löschung wende dich an diesen Anbieter.
 
 ## Apple und diese Website

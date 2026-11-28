@@ -6,7 +6,7 @@ title: Gizlilik Politikası
 
 # Gizlilik Politikası
 
-Son güncelleme: 21 Kasım 2026
+Son güncelleme: 28 Kasım 2026
 
 Action Translation, metinleri seçtiğiniz yapay zekâ sağlayıcısıyla çeviren bir iPhone ve iPad uygulamasıdır. Bu politika, uygulamayı kullandığınızda verilerinize ne olduğunu açıklar.
 
@@ -14,11 +14,11 @@ Action Translation, metinleri seçtiğiniz yapay zekâ sağlayıcısıyla çevir
 
 - Action Translation geliştiricisi verilerinizi toplamaz, almaz veya saklamaz. Uygulamada hesap, sunucu, reklam, analiz veya izleme yoktur.
 - Bir çeviri başlattığınızda metniniz, cihazınızdan doğrudan seçtiğiniz yapay zekâ sağlayıcısına gönderilir.
-- Ayarlarınız ve API anahtarlarınız cihazınızda tutulur. Çeviri geçmişiniz cihazınızda ve iCloud Eşzamanlama açıksa kendi iCloud hesabınızda tutulur.
+- API anahtarlarınız ve seçtiğiniz sağlayıcı, kendi iCloud hesabınız üzerinden cihazlarınız arasında eşzamanlanır; anahtarlarınız iCloud Anahtar Zinciri'nde uçtan uca şifrelenir. Çeviri geçmişiniz cihazınızda ve iCloud Eşzamanlama açıksa kendi iCloud hesabınızda tutulur. Diğer ayarlarınız cihazınızda kalır.
 
 ## Yapay zekâ sağlayıcınıza neler gönderilir
 
-Ayarlar'da bir API anahtarı ekleyerek uygulamanın aşağıda açıklanan verileri o sağlayıcıya göndermesine izin vermiş olursunuz. İzninizi geri çekmek için anahtarı kaldırın.
+Ayarlar'da bir API anahtarı ekleyerek uygulamanın aşağıda açıklanan verileri o sağlayıcıya göndermesine izin vermiş olursunuz. Anahtar, aynı Apple Hesabı ile oturum açılmış diğer cihazlarınıza eşzamanlanır ve izniniz orada da geçerli olur. İzninizi geri çekmek için anahtarı kaldırın: anahtar tüm cihazlarınızdan kaldırılır.
 
 Çeviri başlatana kadar hiçbir şey gönderilmez. Çeviri başlattığınızda uygulama, Ayarlar'da seçilen sağlayıcıya (Google, Anthropic veya OpenAI) doğrudan şunları gönderir:
 
@@ -37,14 +37,17 @@ Sağlayıcınız bu verileri kendi koşullarına, gizlilik politikasına ve sizi
 ## Cihazınızda kalanlar
 
 - **Çeviri geçmişi:** kaynak metin, sonuç, diller, model, tarih ve yanıt süresi dahil son 50 çeviriniz. Daha eski çeviriler otomatik olarak silinir.
-- **Ayarlar:** sağlayıcınız, modelleriniz, hedef diliniz ve en çok kullandığınız diller.
-- **API anahtarları:** iOS Anahtar Zinciri'nde saklanır.
+- **Ayarlar:** hedef diliniz ve en çok kullandığınız diller.
 
-Uygulama ile Paylaş ve Çevir komutu uzantıları bu verileri cihazınızda birlikte kullanır. Ayarlar ve API anahtarları hiçbir yerle eşzamanlanmaz; geçmiş yalnızca aşağıda açıklandığı gibi iCloud'unuz üzerinden eşzamanlanır. Bu veriler, iOS ayarlarınıza bağlı olarak cihaz yedeklerine de dahil edilebilir.
+Uygulama ile Paylaş ve Çevir komutu uzantıları bu verileri cihazınızda birlikte kullanır. API anahtarlarınız ve seçtiğiniz sağlayıcı iCloud'unuz üzerinden, geçmiş ise iCloud Eşzamanlama açıksa aşağıda açıklandığı gibi eşzamanlanır; diğer ayarlar hiçbir yerle eşzamanlanmaz. Bu veriler, iOS ayarlarınıza bağlı olarak cihaz yedeklerine de dahil edilebilir.
 
 ## iCloud Eşzamanlama
 
-Ayarlar'da iCloud Eşzamanlama açıksa (varsayılan olarak açıktır), uygulama çeviri geçmişinizi Apple Hesabınızın özel iCloud veritabanında saklar; böylece geçmiş, bu hesapla oturum açılmış tüm cihazlarınızda aynıdır. Apple bu verileri kendi gizlilik politikasına göre saklar; geliştiricinin bunlara erişimi yoktur. Ayarlar ve API anahtarları eşzamanlanmaz.
+API anahtarlarınız iCloud Anahtar Zinciri'nde saklanır; böylece bir cihazda eklediğiniz, değiştirdiğiniz veya kaldırdığınız anahtar, aynı Apple Hesabı ile oturum açılmış tüm cihazlarınızda da eklenir, değiştirilir veya kaldırılır. iCloud Anahtar Zinciri uçtan uca şifrelenir: ne Apple ne de geliştirici anahtarlarınızı okuyabilir. Bir cihazda iCloud Anahtar Zinciri kapalıysa o cihazın anahtarları yalnızca o cihazda kalır.
+
+Ayarlar'da seçtiğiniz sağlayıcı da iCloud hesabınızda tutulur; böylece cihazlarınız aynı sağlayıcıyı kullanır. Hedef dil gibi diğer ayarlarınız her cihazda ayrı kalır.
+
+Ayarlar'da iCloud Eşzamanlama açıksa (varsayılan olarak açıktır), uygulama çeviri geçmişinizi Apple Hesabınızın özel iCloud veritabanında saklar; böylece geçmiş, bu hesapla oturum açılmış tüm cihazlarınızda aynıdır. Apple bu verileri kendi gizlilik politikasına göre saklar; geliştiricinin bunlara erişimi yoktur.
 
 iCloud'da oturum açmadıysanız veya iCloud uygulama için kapalıysa geçmiş yalnızca cihazınızda kalır. Eşzamanlamayı durdurmak için Ayarlar'da iCloud Eşzamanlama'yı kapatın; iCloud'daki mevcut kopya siz silene kadar orada kalır.
 
@@ -58,8 +61,8 @@ Action Translation varsayılan çeviri uygulamanızsa diğer uygulamalardaki Çe
 
 - Bir çeviriyi silmek için geçmişte üzerinde kaydırın.
 - iCloud Eşzamanlama açıkken sildiğiniz bir çeviri iCloud'dan ve diğer cihazlarınızdan da silinir.
-- Bir API anahtarını kaldırmak için Ayarlar'daki alanını boşaltın.
-- Uygulamayı silmek ayarlarınızı ve o cihazdaki geçmişi kaldırır. iCloud'daki geçmiş kalır: silmek için Ayarlar > [adınız] > iCloud > Saklama Alanını Yönet > Action Translation'a gidip verilerini silin. iOS, uygulama silindikten sonra Anahtar Zinciri öğelerini saklayabilir; bu nedenle önce API anahtarlarınızı temizleyin.
+- Bir API anahtarını kaldırmak için Ayarlar'daki alanını boşaltın: anahtar tüm cihazlarınızdan kaldırılır.
+- Uygulamayı silmek ayarlarınızı ve o cihazdaki geçmişi kaldırır. iCloud'daki geçmiş kalır: silmek için Ayarlar > [adınız] > iCloud > Saklama Alanını Yönet > Action Translation'a gidip verilerini silin. API anahtarlarınız uygulama silindikten sonra da iCloud Anahtar Zinciri'nde kalır; bu nedenle önce Ayarlar'da bunları temizleyin.
 - Yapay zekâ sağlayıcınızın tuttuğu verilere erişmek veya bunları silmek için ilgili sağlayıcıyla iletişime geçin.
 
 ## Apple ve bu web sitesi

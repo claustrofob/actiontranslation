@@ -6,7 +6,7 @@ title: Política de privacidad
 
 # Política de privacidad
 
-Última actualización: 21 de noviembre de 2026
+Última actualización: 28 de noviembre de 2026
 
 Action Translation es una app para iPhone y iPad que traduce texto mediante el proveedor de IA que elijas. Esta política explica qué ocurre con tus datos cuando la usas.
 
@@ -14,11 +14,11 @@ Action Translation es una app para iPhone y iPad que traduce texto mediante el p
 
 - El desarrollador de Action Translation no recopila, recibe ni almacena tus datos. La app no tiene cuentas, servidores, anuncios, analíticas ni seguimiento.
 - Cuando inicias una traducción, tu texto va directamente desde tu dispositivo al proveedor de IA que hayas seleccionado.
-- Tus ajustes y tus claves de API se guardan en tu dispositivo. Tu historial de traducciones se guarda en tu dispositivo y, con la sincronización con iCloud activada, en tu propia cuenta de iCloud.
+- Tus claves de API y el proveedor que hayas seleccionado se sincronizan entre tus dispositivos a través de tu propia cuenta de iCloud; tus claves están protegidas con cifrado de extremo a extremo en el Llavero de iCloud. Tu historial de traducciones se guarda en tu dispositivo y, con la sincronización con iCloud activada, en tu propia cuenta de iCloud. Tus demás ajustes se quedan en tu dispositivo.
 
 ## Qué se envía a tu proveedor de IA
 
-Al añadir una clave de API en Ajustes, permites que la app envíe a ese proveedor los datos que se describen a continuación. Para retirar tu permiso, elimina la clave.
+Al añadir una clave de API en Ajustes, permites que la app envíe a ese proveedor los datos que se describen a continuación. La clave se sincroniza con tus otros dispositivos en los que hayas iniciado sesión con la misma cuenta de Apple, y tu permiso también se aplica en ellos. Para retirar tu permiso, elimina la clave: se elimina de todos tus dispositivos.
 
 No se envía nada hasta que inicias una traducción. Cuando lo haces, la app envía directamente al proveedor seleccionado en Ajustes (Google, Anthropic u OpenAI):
 
@@ -37,14 +37,17 @@ Tu proveedor trata estos datos conforme a sus propias condiciones y política de
 ## Qué se queda en tu dispositivo
 
 - **Historial de traducciones:** tus últimas 50 traducciones, incluidos el texto original, el resultado, los idiomas, el modelo, la fecha y el tiempo de respuesta. Las traducciones más antiguas se eliminan automáticamente.
-- **Ajustes:** tu proveedor, los modelos, el idioma de destino y los idiomas que más usas.
-- **Claves de API:** se guardan en el Llavero de iOS.
+- **Ajustes:** el idioma de destino y los idiomas que más usas.
 
-La app y sus extensiones para Compartir y para el comando Traducir usan estos datos conjuntamente en tu dispositivo. Los ajustes y las claves de API no se sincronizan con ningún sitio; el historial se sincroniza solo a través de tu iCloud, como se describe a continuación. Estos datos también pueden incluirse en las copias de seguridad del dispositivo según tus ajustes de iOS.
+La app y sus extensiones para Compartir y para el comando Traducir usan estos datos conjuntamente en tu dispositivo. Tus claves de API y el proveedor que hayas seleccionado se sincronizan a través de tu iCloud, y el historial con la sincronización con iCloud activada, como se describe a continuación; los demás ajustes no se sincronizan con ningún sitio. Estos datos también pueden incluirse en las copias de seguridad del dispositivo según tus ajustes de iOS.
 
 ## Sincronización con iCloud
 
-Si la sincronización con iCloud está activada en los ajustes (lo está por defecto), la app guarda tu historial de traducciones en la base de datos privada de iCloud de tu cuenta de Apple, así que el historial es el mismo en todos los dispositivos en los que hayas iniciado sesión con ella. Apple guarda estos datos según su propia política de privacidad; el desarrollador no tiene acceso a ellos. Los ajustes y las claves de API no se sincronizan.
+Tus claves de API se guardan en el Llavero de iCloud, así que una clave que añadas, cambies o elimines en un dispositivo se añade, cambia o elimina en todos tus dispositivos en los que hayas iniciado sesión con la misma cuenta de Apple. El Llavero de iCloud usa cifrado de extremo a extremo: ni Apple ni el desarrollador pueden leer tus claves. Si el Llavero de iCloud está desactivado en un dispositivo, sus claves se quedan en ese dispositivo.
+
+El proveedor que seleccionas en Ajustes también se guarda en tu cuenta de iCloud, para que tus dispositivos usen el mismo. Tus demás ajustes, como el idioma de destino, se quedan en cada dispositivo.
+
+Si la sincronización con iCloud está activada en los ajustes (lo está por defecto), la app guarda tu historial de traducciones en la base de datos privada de iCloud de tu cuenta de Apple, así que el historial es el mismo en todos los dispositivos en los que hayas iniciado sesión con ella. Apple guarda estos datos según su propia política de privacidad; el desarrollador no tiene acceso a ellos.
 
 Si no has iniciado sesión en iCloud, o iCloud está desactivado para la app, el historial se queda solo en tu dispositivo. Para dejar de sincronizar, desactiva la sincronización con iCloud en los ajustes; la copia que ya está en iCloud se queda allí hasta que la elimines.
 
@@ -58,8 +61,8 @@ Si Action Translation es tu app de traducción predeterminada, el comando Traduc
 
 - Para eliminar una traducción, deslízala en el historial.
 - Con la sincronización con iCloud activada, una traducción que eliminas también se elimina de iCloud y de tus otros dispositivos.
-- Para eliminar una clave de API, borra su campo en Ajustes.
-- Al eliminar la app se borran tus ajustes y el historial de ese dispositivo. El historial en iCloud se conserva: para eliminarlo, ve a Ajustes > [tu nombre] > iCloud > Gestionar almacenamiento > Action Translation y elimina sus datos. iOS puede conservar elementos del Llavero después de eliminar una app, así que borra antes tus claves de API.
+- Para eliminar una clave de API, borra su campo en Ajustes: se elimina de todos tus dispositivos.
+- Al eliminar la app se borran tus ajustes y el historial de ese dispositivo. El historial en iCloud se conserva: para eliminarlo, ve a Ajustes > [tu nombre] > iCloud > Gestionar almacenamiento > Action Translation y elimina sus datos. Tus claves de API se conservan en el Llavero de iCloud después de eliminar la app, así que bórralas antes en Ajustes.
 - Para acceder a los datos que conserva tu proveedor de IA o eliminarlos, ponte en contacto con ese proveedor.
 
 ## Apple y este sitio web

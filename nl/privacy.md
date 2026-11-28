@@ -6,7 +6,7 @@ title: Privacybeleid
 
 # Privacybeleid
 
-Laatst bijgewerkt: 21 november 2026
+Laatst bijgewerkt: 28 november 2026
 
 Action Translation is een app voor iPhone en iPad die tekst vertaalt met de AI-aanbieder die jij kiest. Dit beleid legt uit wat er met je gegevens gebeurt wanneer je de app gebruikt.
 
@@ -14,11 +14,11 @@ Action Translation is een app voor iPhone en iPad die tekst vertaalt met de AI-a
 
 - De ontwikkelaar van Action Translation verzamelt, ontvangt en bewaart je gegevens niet. De app heeft geen accounts, servers, advertenties, analyses of tracking.
 - Wanneer je een vertaling start, gaat je tekst rechtstreeks van je apparaat naar de geselecteerde AI-aanbieder.
-- Je instellingen en API-sleutels blijven op je apparaat. Je vertaalgeschiedenis blijft op je apparaat en, met iCloud-synchronisatie aan, in je eigen iCloud-account.
+- Je API-sleutels en je gekozen aanbieder worden via je eigen iCloud-account tussen je apparaten gesynchroniseerd; je sleutels zijn end-to-end versleuteld in de iCloud-sleutelhanger. Je vertaalgeschiedenis blijft op je apparaat en, met iCloud-synchronisatie aan, in je eigen iCloud-account. Je andere instellingen blijven op je apparaat.
 
 ## Wat naar je AI-aanbieder wordt verzonden
 
-Door in Instellingen een API-sleutel toe te voegen, geef je de app toestemming om de hieronder beschreven gegevens naar die aanbieder te sturen. Verwijder de sleutel om je toestemming in te trekken.
+Door in Instellingen een API-sleutel toe te voegen, geef je de app toestemming om de hieronder beschreven gegevens naar die aanbieder te sturen. De sleutel wordt gesynchroniseerd naar je andere apparaten waarop met hetzelfde Apple Account is ingelogd, en je toestemming geldt daar ook. Verwijder de sleutel om je toestemming in te trekken: hij wordt dan van al je apparaten verwijderd.
 
 Er wordt niets verzonden totdat je een vertaling start. Daarna verzendt de app het volgende rechtstreeks naar de aanbieder die in Instellingen is geselecteerd (Google, Anthropic of OpenAI):
 
@@ -37,14 +37,17 @@ Je aanbieder verwerkt deze gegevens volgens zijn eigen voorwaarden en privacybel
 ## Wat op je apparaat blijft
 
 - **Vertaalgeschiedenis:** je laatste 50 vertalingen, inclusief de brontekst, het resultaat, de talen, het model, de datum en de reactietijd. Oudere vertalingen worden automatisch verwijderd.
-- **Instellingen:** je aanbieder, modellen, doeltaal en de talen die je het meest gebruikt.
-- **API-sleutels:** bewaard in de iOS-sleutelhanger.
+- **Instellingen:** je doeltaal en de talen die je het meest gebruikt.
 
-De app en de bijbehorende extensies voor delen en voor het commando Vertaal gebruiken deze gegevens samen op je apparaat. Instellingen en API-sleutels worden nergens mee gesynchroniseerd; de geschiedenis wordt alleen via je iCloud gesynchroniseerd, zoals hieronder beschreven. Deze gegevens kunnen ook volgens je iOS-instellingen in apparaatback-ups worden opgenomen.
+De app en de bijbehorende extensies voor delen en voor het commando Vertaal gebruiken deze gegevens samen op je apparaat. Je API-sleutels en je gekozen aanbieder worden via je iCloud gesynchroniseerd, en de geschiedenis met iCloud-synchronisatie aan, zoals hieronder beschreven; de andere instellingen worden nergens mee gesynchroniseerd. Deze gegevens kunnen ook volgens je iOS-instellingen in apparaatback-ups worden opgenomen.
 
 ## iCloud-synchronisatie
 
-Met iCloud-synchronisatie aan in de instellingen (standaard staat die aan) bewaart de app je vertaalgeschiedenis in de privé-iCloud-database van je Apple Account, zodat de geschiedenis op al je apparaten met dat account hetzelfde is. Apple bewaart deze gegevens volgens zijn eigen privacybeleid; de ontwikkelaar heeft er geen toegang toe. Instellingen en API-sleutels worden niet gesynchroniseerd.
+Je API-sleutels worden bewaard in de iCloud-sleutelhanger, dus een sleutel die je op één apparaat toevoegt, wijzigt of verwijdert, wordt ook toegevoegd, gewijzigd of verwijderd op al je apparaten waarop met hetzelfde Apple Account is ingelogd. De iCloud-sleutelhanger is end-to-end versleuteld: Apple noch de ontwikkelaar kan je sleutels lezen. Staat de iCloud-sleutelhanger uit op een apparaat, dan blijven de sleutels van dat apparaat alleen daar.
+
+De aanbieder die je in Instellingen kiest, wordt ook in je iCloud-account bewaard, zodat je apparaten dezelfde gebruiken. Je andere instellingen, zoals de doeltaal, blijven op elk apparaat apart.
+
+Met iCloud-synchronisatie aan in de instellingen (standaard staat die aan) bewaart de app je vertaalgeschiedenis in de privé-iCloud-database van je Apple Account, zodat de geschiedenis op al je apparaten met dat account hetzelfde is. Apple bewaart deze gegevens volgens zijn eigen privacybeleid; de ontwikkelaar heeft er geen toegang toe.
 
 Ben je niet ingelogd bij iCloud, of staat iCloud uit voor de app, dan blijft de geschiedenis alleen op je apparaat. Wil je stoppen met synchroniseren, zet iCloud-synchronisatie dan uit in de instellingen; de kopie die al in iCloud staat, blijft daar tot je hem verwijdert.
 
@@ -58,8 +61,8 @@ Als Action Translation je standaardvertaalapp is, geeft het commando Vertaal in 
 
 - Veeg over een vertaling in de geschiedenis om deze te verwijderen.
 - Met iCloud-synchronisatie aan wordt een vertaling die je verwijdert ook uit iCloud en van je andere apparaten verwijderd.
-- Maak het veld van een API-sleutel leeg in Instellingen om de sleutel te verwijderen.
-- Als je de app verwijdert, worden je instellingen en de geschiedenis op dat apparaat verwijderd. De geschiedenis in iCloud blijft: om die te verwijderen, ga je naar Instellingen > [je naam] > iCloud > Beheer opslag > Action Translation en verwijder je de gegevens. iOS kan sleutelhangeronderdelen bewaren nadat een app is verwijderd, dus wis eerst je API-sleutels.
+- Maak het veld van een API-sleutel leeg in Instellingen om de sleutel te verwijderen: hij wordt van al je apparaten verwijderd.
+- Als je de app verwijdert, worden je instellingen en de geschiedenis op dat apparaat verwijderd. De geschiedenis in iCloud blijft: om die te verwijderen, ga je naar Instellingen > [je naam] > iCloud > Beheer opslag > Action Translation en verwijder je de gegevens. Je API-sleutels blijven in de iCloud-sleutelhanger staan nadat de app is verwijderd, dus wis ze eerst in Instellingen.
 - Neem contact op met je AI-aanbieder om gegevens die deze bewaart in te zien of te verwijderen.
 
 ## Apple en deze website

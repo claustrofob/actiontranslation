@@ -6,7 +6,7 @@ title: Zásady ochrany osobních údajů
 
 # Zásady ochrany osobních údajů
 
-Poslední aktualizace: 21. listopadu 2026
+Poslední aktualizace: 28. listopadu 2026
 
 Action Translation je aplikace pro iPhone a iPad, která překládá text pomocí poskytovatele AI podle vašeho výběru. Tyto zásady vysvětlují, co se při používání aplikace děje s vašimi údaji.
 
@@ -14,11 +14,11 @@ Action Translation je aplikace pro iPhone a iPad, která překládá text pomoc�
 
 - Vývojář aplikace Action Translation vaše údaje neshromažďuje, nepřijímá ani neukládá. Aplikace nemá účty, servery, reklamy, analytiku ani sledování.
 - Když spustíte překlad, text se odešle z vašeho zařízení přímo vybranému poskytovateli AI.
-- Nastavení a klíče API zůstávají ve vašem zařízení. Historie překladů zůstává ve vašem zařízení a při zapnuté synchronizaci s iCloudem také ve vašem účtu iCloud.
+- Klíče API a vybraný poskytovatel se mezi vašimi zařízeními synchronizují přes váš vlastní účet iCloud; klíče jsou v Klíčence na iCloudu chráněné koncovým šifrováním. Historie překladů zůstává ve vašem zařízení a při zapnuté synchronizaci s iCloudem také ve vašem účtu iCloud. Ostatní nastavení zůstávají ve vašem zařízení.
 
 ## Co se odesílá poskytovateli AI
 
-Přidáním klíče API v Nastavení povolujete aplikaci odesílat tomuto poskytovateli údaje popsané níže. Svolení odvoláte odstraněním klíče.
+Přidáním klíče API v Nastavení povolujete aplikaci odesílat tomuto poskytovateli údaje popsané níže. Klíč se synchronizuje do vašich ostatních zařízení přihlášených ke stejnému účtu Apple a vaše svolení platí i tam. Svolení odvoláte odstraněním klíče: odstraní se ze všech vašich zařízení.
 
 Dokud nespustíte překlad, neodesílá se nic. Po spuštění aplikace odešle přímo poskytovateli vybranému v Nastavení (Google, Anthropic nebo OpenAI):
 
@@ -37,14 +37,17 @@ Poskytovatel tyto údaje zpracovává podle vlastních podmínek, zásad ochrany
 ## Co zůstává ve vašem zařízení
 
 - **Historie překladů:** posledních 50 překladů včetně zdrojového textu, výsledku, jazyků, modelu, data a doby odezvy. Starší překlady se automaticky mažou.
-- **Nastavení:** poskytovatel, modely, cílový jazyk a nejpoužívanější jazyky.
-- **Klíče API:** ukládají se do klíčenky iOS.
+- **Nastavení:** cílový jazyk a nejpoužívanější jazyky.
 
-Aplikace a její rozšíření pro sdílení a pro příkaz Přeložit používají tyto údaje společně ve vašem zařízení. Nastavení a klíče API se nikam nesynchronizují; historie se synchronizuje jen přes váš iCloud, jak je popsáno níže. Tyto údaje mohou být podle nastavení iOS také součástí záloh zařízení.
+Aplikace a její rozšíření pro sdílení a pro příkaz Přeložit používají tyto údaje společně ve vašem zařízení. Klíče API a vybraný poskytovatel se synchronizují přes váš iCloud a historie při zapnuté synchronizaci s iCloudem, jak je popsáno níže; ostatní nastavení se nikam nesynchronizují. Tyto údaje mohou být podle nastavení iOS také součástí záloh zařízení.
 
 ## Synchronizace s iCloudem
 
-Když je v nastavení zapnutá synchronizace s iCloudem (ve výchozím stavu je zapnutá), aplikace ukládá historii překladů do soukromé databáze iCloudu vašeho účtu Apple, takže historie je stejná na všech zařízeních přihlášených k tomuto účtu. Apple tyto údaje uchovává podle svých zásad ochrany osobních údajů; vývojář k nim nemá přístup. Nastavení a klíče API se nesynchronizují.
+Klíče API se ukládají do Klíčenky na iCloudu, takže klíč, který přidáte, změníte nebo odstraníte v jednom zařízení, se přidá, změní nebo odstraní ve všech vašich zařízeních přihlášených ke stejnému účtu Apple. Klíčenka na iCloudu je chráněná koncovým šifrováním: vaše klíče nemůže přečíst Apple ani vývojář. Pokud je Klíčenka na iCloudu v některém zařízení vypnutá, jeho klíče zůstávají v tomto zařízení.
+
+Poskytovatel, kterého vyberete v Nastavení, se také ukládá do vašeho účtu iCloud, aby všechna vaše zařízení používala stejného poskytovatele. Ostatní nastavení, například cílový jazyk, zůstávají v každém zařízení zvlášť.
+
+Když je v nastavení zapnutá synchronizace s iCloudem (ve výchozím stavu je zapnutá), aplikace ukládá historii překladů do soukromé databáze iCloudu vašeho účtu Apple, takže historie je stejná na všech zařízeních přihlášených k tomuto účtu. Apple tyto údaje uchovává podle svých zásad ochrany osobních údajů; vývojář k nim nemá přístup.
 
 Pokud nejste přihlášeni k iCloudu nebo je iCloud pro aplikaci vypnutý, historie zůstává jen ve vašem zařízení. Synchronizaci zastavíte vypnutím synchronizace s iCloudem v nastavení; kopie, která už je v iCloudu, tam zůstane, dokud ji nesmažete.
 
@@ -58,8 +61,8 @@ Pokud je Action Translation vaší výchozí aplikací pro překlad, příkaz P�
 
 - Překlad smažete přejetím v historii.
 - Při zapnuté synchronizaci s iCloudem se smazaný překlad smaže i z iCloudu a z vašich ostatních zařízení.
-- Klíč API odstraníte vymazáním jeho pole v Nastavení.
-- Smazáním aplikace se odstraní nastavení a historie v tomto zařízení. Historie v iCloudu zůstane: smažete ji v Nastavení > [vaše jméno] > iCloud > Spravovat úložiště > Action Translation smazáním jejích dat. iOS může po smazání aplikace zachovat položky klíčenky, proto nejprve vymažte klíče API.
+- Klíč API odstraníte vymazáním jeho pole v Nastavení: odstraní se ze všech vašich zařízení.
+- Smazáním aplikace se odstraní nastavení a historie v tomto zařízení. Historie v iCloudu zůstane: smažete ji v Nastavení > [vaše jméno] > iCloud > Spravovat úložiště > Action Translation smazáním jejích dat. Klíče API po smazání aplikace zůstávají v Klíčence na iCloudu, proto je nejprve vymažte v Nastavení.
 - Pro přístup k údajům uloženým u poskytovatele AI nebo jejich smazání se obraťte na daného poskytovatele.
 
 ## Apple a tento web

@@ -6,7 +6,7 @@ title: Privacy Policy
 
 # Privacy Policy
 
-Last updated: November 21, 2026
+Last updated: November 28, 2026
 
 Action Translation is an iPhone and iPad app that translates text using an AI provider you choose. This policy explains what happens to your data when you use it.
 
@@ -14,11 +14,11 @@ Action Translation is an iPhone and iPad app that translates text using an AI pr
 
 - The developer of Action Translation does not collect, receive, or store your data. The app has no accounts, servers, ads, analytics, or tracking.
 - When you start a translation, your text goes directly from your device to the AI provider you selected.
-- Your settings and API keys are kept on your device. Your translation history is kept on your device and, with iCloud Sync on, in your own iCloud account.
+- Your API keys and your selected provider are synced between your devices through your own iCloud account; your keys are end-to-end encrypted in iCloud Keychain. Your translation history is kept on your device and, with iCloud Sync on, in your own iCloud account. Your other settings stay on your device.
 
 ## What is sent to your AI provider
 
-By adding an API key in Settings, you allow the app to send the data described below to that provider. To withdraw your permission, remove the key.
+By adding an API key in Settings, you allow the app to send the data described below to that provider. The key syncs to your other devices signed in to the same Apple Account, and your permission applies there too. To withdraw your permission, remove the key: it's removed from all your devices.
 
 Nothing is sent until you start a translation. When you do, the app sends the following directly to the provider selected in Settings (Google, Anthropic, or OpenAI):
 
@@ -37,14 +37,17 @@ Your provider handles this data under its own terms and privacy policy and under
 ## What stays on your device
 
 - **Translation history:** your last 50 translations, including the source text, the result, the languages, the model, the date, and the response time. Older translations are deleted automatically.
-- **Settings:** your provider, models, target language, and the languages you use most.
-- **API keys:** stored in the iOS Keychain.
+- **Settings:** your target language and the languages you use most.
 
-The app and its extensions, for the Share menu and for the Translate command, use this data together on your device. Settings and API keys are not synced anywhere; the history is synced only through your iCloud, as described below. This data may also be included in device backups according to your iOS settings.
+The app and its extensions, for the Share menu and for the Translate command, use this data together on your device. Your API keys and your selected provider are synced through your iCloud, and the history with iCloud Sync on, as described below; the other settings are not synced anywhere. This data may also be included in device backups according to your iOS settings.
 
 ## iCloud sync
 
-With iCloud Sync on in Settings (it's on by default), the app keeps your translation history in the private iCloud database of your Apple Account, so the history is the same on all your devices signed in to it. Apple stores this data under its own privacy policy; the developer has no access to it. Settings and API keys are not synced.
+Your API keys are stored in iCloud Keychain, so a key you add, change, or remove on one device is added, changed, or removed on all your devices signed in to the same Apple Account. iCloud Keychain is end-to-end encrypted: neither Apple nor the developer can read your keys. If iCloud Keychain is off on a device, its keys stay on that device.
+
+The provider you select in Settings is kept in your iCloud account too, so that your devices use the same one. Your other settings, such as the target language, stay on each device.
+
+With iCloud Sync on in Settings (it's on by default), the app keeps your translation history in the private iCloud database of your Apple Account, so the history is the same on all your devices signed in to it. Apple stores this data under its own privacy policy; the developer has no access to it.
 
 If you're not signed in to iCloud, or iCloud is off for the app, the history stays only on your device. To stop syncing, turn off iCloud Sync in Settings; the copy already in iCloud stays until you delete it.
 
@@ -58,8 +61,8 @@ If Action Translation is your default translation app, the Translate command in 
 
 - To delete a translation, swipe it in the history.
 - With iCloud Sync on, a translation you delete is also deleted from iCloud and from your other devices.
-- To remove an API key, clear its field in Settings.
-- Deleting the app removes your settings and the history on that device. The history in iCloud stays: to delete it, go to Settings > [your name] > iCloud > Manage Storage > Action Translation and delete its data. iOS may keep Keychain items after an app is deleted, so clear your API keys first.
+- To remove an API key, clear its field in Settings: it's removed from all your devices.
+- Deleting the app removes your settings and the history on that device. The history in iCloud stays: to delete it, go to Settings > [your name] > iCloud > Manage Storage > Action Translation and delete its data. Your API keys stay in iCloud Keychain after the app is deleted, so clear them in Settings first.
 - To access or delete data held by your AI provider, contact that provider.
 
 ## Apple and this website
