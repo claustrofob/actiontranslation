@@ -7,7 +7,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ site.title }}</title>
   <meta name="description" content="{{ site.description }}">
-  <meta name="theme-color" content="#050b2e">
+  <meta name="theme-color" content="#f5f3ee" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e0f12" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="{{ '/assets/img/icon.png' | relative_url }}">
   <link rel="apple-touch-icon" href="{{ '/assets/img/icon.png' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
@@ -48,7 +49,7 @@
         {%- else %}
         <p class="store store-soon">Coming soon to the App Store</p>
         {%- endif %}
-        <p class="requires">For iPhone and iPad with iOS 27 or later</p>
+        <p class="requires">For iPhone and iPad with iOS 27 or later, and Mac with macOS 27 or later</p>
       </div>
     </section>
 
@@ -70,7 +71,7 @@
       <div class="copy">
         <h2>A word gets a dictionary entry. A sentence gets a translation.</h2>
         <p>The app works out what you sent. For a word or expression you get the normal form, synonyms, part of speech, numbered meanings, and usage examples. Longer text comes back as a plain, natural translation.</p>
-        <p>Your last 50 translations stay under the result, so you can open or repeat any of them.</p>
+        <p>Your latest translations stay under the result, so you can open or repeat any of them, and All History keeps every one until you delete it.</p>
       </div>
       <figure class="phones phones-pair">
         <img src="{{ '/assets/img/3_word.png' | relative_url }}" width="800" height="1739" loading="lazy" alt="A dictionary entry for manzana, with its part of speech, numbered meanings, and example sentences.">
@@ -86,13 +87,13 @@
 
     <section class="privacy-note">
       <h2>Your translations aren’t ours to see</h2>
-      <p>The app has no ads, analytics, or tracking. History and settings stay on your device, and API keys stay in the iOS Keychain. The text you translate goes only to the provider you chose.</p>
+      <p>The app has no ads, analytics, or tracking. History and settings stay on your device and in your own iCloud, and API keys stay in iCloud Keychain. The text you translate goes only to the provider you chose.</p>
       <p><a href="{{ '/en/privacy.html' | relative_url }}">Read the Privacy Policy</a></p>
     </section>
   </main>
 
   <footer class="foot">
-    <h2>Privacy Policy in your language</h2>
+    <h2 class="section-header">Privacy Policy in your language</h2>
     <ul class="lang-list">
       {%- for l in site.data.languages %}
       <li><a href="{{ '/' | append: l.code | append: '/privacy.html' | relative_url }}" lang="{{ l.code }}" dir="{{ l.dir }}">{{ l.name }}</a></li>
