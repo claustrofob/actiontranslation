@@ -6,15 +6,15 @@ title: Datenschutzerklärung
 
 # Datenschutzerklärung
 
-Zuletzt aktualisiert: 28. November 2026
+Zuletzt aktualisiert: 24. Dezember 2026
 
-Action Translation ist eine App für iPhone und iPad, die Text mit einem KI-Anbieter deiner Wahl übersetzt. Diese Erklärung beschreibt, was mit deinen Daten geschieht, wenn du die App verwendest.
+Action Translation ist eine App für iPhone, iPad und Mac, die Text mit einem KI-Anbieter deiner Wahl übersetzt. Diese Erklärung beschreibt, was mit deinen Daten geschieht, wenn du die App verwendest.
 
 ## Kurz gesagt
 
 - Der Entwickler von Action Translation erhebt, empfängt und speichert deine Daten nicht. Die App hat keine Konten, Server, Werbung, Analysen oder Tracking.
 - Wenn du eine Übersetzung startest, wird dein Text direkt von deinem Gerät an den ausgewählten KI-Anbieter gesendet.
-- Deine API-Schlüssel und dein ausgewählter Anbieter werden über deinen eigenen iCloud-Account zwischen deinen Geräten synchronisiert; deine Schlüssel liegen Ende-zu-Ende-verschlüsselt im iCloud-Schlüsselbund. Dein Übersetzungsverlauf bleibt auf deinem Gerät und, wenn die iCloud-Synchronisierung aktiviert ist, in deinem eigenen iCloud-Account. Deine übrigen Einstellungen bleiben auf deinem Gerät.
+- Dein Übersetzungsverlauf und deine Einstellungen bleiben auf deinem Gerät. Deine API-Schlüssel liegen im iCloud-Schlüsselbund, der gewählte Anbieter in iCloud. Wenn die iCloud-Synchronisierung aktiviert ist, liegt dein Verlauf außerdem in deinem eigenen iCloud-Account.
 
 ## Was an deinen KI-Anbieter gesendet wird
 
@@ -23,7 +23,7 @@ Wenn du in den Einstellungen einen API-Schlüssel hinzufügst, erlaubst du der A
 Es wird nichts gesendet, bevor du eine Übersetzung startest. Danach sendet die App direkt an den in den Einstellungen ausgewählten Anbieter (Google, Anthropic oder OpenAI):
 
 - den zu übersetzenden Text;
-- die Übersetzungsanweisungen, darunter das Modell, die Zielsprache, die Ausgangssprache, falls du sie gewählt hast, und die Sprache der App-Oberfläche;
+- die Übersetzungsanweisungen, darunter das Modell, die Zielsprache und die Ausgangssprache, falls du sie gewählt hast;
 - deinen API-Schlüssel, mit dem der Anbieter dich identifiziert.
 
 Wie jeder Internetdienst erhält der Anbieter außerdem technische Verbindungsdaten wie deine IP-Adresse.
@@ -36,44 +36,49 @@ Dein Anbieter verarbeitet diese Daten nach seinen eigenen Bedingungen und seiner
 
 ## Was auf deinem Gerät bleibt
 
-- **Übersetzungsverlauf:** deine letzten 50 Übersetzungen mit Ausgangstext, Ergebnis, Sprachen, Modell, Datum und Antwortzeit. Ältere Übersetzungen werden automatisch gelöscht.
-- **Einstellungen:** die Zielsprache und die Sprachen, die du am häufigsten verwendest.
+- **Übersetzungsverlauf:** jede Übersetzung, bis du sie löschst, mit Ausgangstext, Ergebnis, Sprachen, Modell, Datum und Antwortzeit.
+- **Einstellungen:** dein Anbieter, die Zielsprache, die Sprachen, die du am häufigsten verwendest, und die Textgröße.
+- **Trinkgeld-Hinweis:** wie viele Übersetzungen du gemacht hast, ob du den Hinweis ausgeblendet hast und ob du ein Trinkgeld gegeben hast.
 
-Die App und ihre Erweiterungen für das Teilen-Menü und den Befehl „Übersetzen“ nutzen diese Daten gemeinsam auf deinem Gerät. Deine API-Schlüssel und dein ausgewählter Anbieter werden über deine iCloud synchronisiert, der Verlauf bei aktivierter iCloud-Synchronisierung, wie unten beschrieben; die übrigen Einstellungen werden nirgendwohin synchronisiert. Diese Daten können außerdem je nach deinen iOS-Einstellungen in Gerätebackups enthalten sein.
+Die App und ihre Erweiterungen nutzen diese Daten gemeinsam auf deinem Gerät: auf iPhone und iPad das Teilen-Menü, der Befehl „Übersetzen“, das Steuerelement „Übersetzen“ und das Widget; auf dem Mac das Teilen-Menü, das Dienste-Menü und das Widget. Das Widget „Letzte Übersetzungen“ zeigt deine neuesten Übersetzungen auf deinem Home-Bildschirm oder Schreibtisch, wo jeder sie lesen kann, der deinen Bildschirm sieht; entferne das Widget, wenn du das nicht möchtest.
 
-## iCloud-Synchronisierung
+Wird eine Übersetzung fertig, während die App nicht auf dem Bildschirm ist, zeigt die App eine Mitteilung mit dem Text und seiner Übersetzung, sofern du Mitteilungen erlaubst. Mitteilungen werden auf deinem Gerät erstellt; du kannst sie in den Einstellungen deines Geräts deaktivieren.
 
-Deine API-Schlüssel werden im iCloud-Schlüsselbund gespeichert. Ein Schlüssel, den du auf einem Gerät hinzufügst, änderst oder entfernst, wird also auf allen deinen Geräten hinzugefügt, geändert oder entfernt, die mit demselben Apple Account angemeldet sind. Der iCloud-Schlüsselbund ist Ende-zu-Ende-verschlüsselt: Weder Apple noch der Entwickler kann deine Schlüssel lesen. Ist der iCloud-Schlüsselbund auf einem Gerät deaktiviert, bleiben dessen Schlüssel auf diesem Gerät.
+Nur dein Verlauf, deine API-Schlüssel und der gewählte Anbieter verlassen dein Gerät, und zwar über deine iCloud, wie unten beschrieben. Diese Daten können außerdem je nach deinen Geräteeinstellungen in Gerätebackups enthalten sein.
 
-Auch der Anbieter, den du in den Einstellungen auswählst, wird in deinem iCloud-Account gespeichert, damit deine Geräte denselben verwenden. Deine übrigen Einstellungen, etwa die Zielsprache, bleiben auf dem jeweiligen Gerät.
+## iCloud
 
-Ist die iCloud-Synchronisierung in den Einstellungen aktiviert (standardmäßig ist sie an), speichert die App deinen Übersetzungsverlauf in der privaten iCloud-Datenbank deines Apple Accounts. So ist der Verlauf auf allen Geräten gleich, auf denen du mit diesem Account angemeldet bist. Apple speichert diese Daten gemäß seiner eigenen Datenschutzrichtlinie; der Entwickler hat keinen Zugriff darauf.
+**API-Schlüssel** werden im iCloud-Schlüsselbund gespeichert, der Ende-zu-Ende-verschlüsselt ist. Ein Schlüssel, den du auf einem Gerät hinzufügst oder entfernst, wird also auf allen deinen Geräten hinzugefügt oder entfernt, auf denen du mit demselben Apple Account angemeldet bist. Ist der iCloud-Schlüsselbund deaktiviert, bleiben die Schlüssel im Schlüsselbund deines Geräts.
 
-Bist du nicht bei iCloud angemeldet oder ist iCloud für die App deaktiviert, bleibt der Verlauf nur auf deinem Gerät. Um die Synchronisierung zu beenden, deaktiviere die iCloud-Synchronisierung in den Einstellungen; die Kopie, die bereits in iCloud liegt, bleibt dort, bis du sie löschst.
+**Der gewählte Anbieter** wird im iCloud-Schlüssel-Wert-Speicher gespeichert, sodass alle deine Geräte denselben verwenden. Die Zielsprache legt jedes Gerät selbst fest.
+
+**Übersetzungsverlauf:** Ist die iCloud-Synchronisierung in den Einstellungen aktiviert (standardmäßig ist sie an), speichert die App deinen Verlauf in der privaten iCloud-Datenbank deines Apple Accounts. So ist der Verlauf auf allen deinen Geräten gleich. Bist du nicht bei iCloud angemeldet oder ist iCloud für die App deaktiviert, bleibt der Verlauf nur auf deinem Gerät. Um die Synchronisierung zu beenden, deaktiviere die iCloud-Synchronisierung in den Einstellungen; die Kopie, die bereits in iCloud liegt, bleibt dort, bis du sie löschst.
+
+Apple speichert diese Daten gemäß seiner eigenen Datenschutzrichtlinie; der Entwickler hat auf keine davon Zugriff.
 
 ## Inhalte aus anderen Apps und Gerätezugriff
 
-Die Teilen-Erweiterung erhält nur den Text oder Link, den du mit ihr teilst. Die App schreibt nur in die Zwischenablage, wenn du auf „Kopieren“ tippst. Sie fragt nicht nach Zugriff auf deine Kontakte, Fotos, deinen Standort, dein Mikrofon oder deine Kamera.
+Die Teilen-Erweiterung erhält nur den Text oder Link, den du mit ihr teilst. Auf dem Mac gibt das Dienste-Menü der App nur den markierten Text. In beiden Fällen landet der Text im Eingabefeld, und es wird nichts gesendet, bevor du die Übersetzung startest. Die App schreibt nur in die Zwischenablage, wenn du auf „Kopieren“ tippst. Sie fragt nicht nach Zugriff auf deine Kontakte, Fotos, deinen Standort, dein Mikrofon oder deine Kamera.
 
-Wenn Action Translation deine Standard-App für Übersetzungen ist, erhält sie über den Befehl „Übersetzen“ in anderen Apps nur den markierten Text, und die Übersetzung beginnt sofort. Die Übersetzung wird in deinem Verlauf gespeichert. Wenn du auf „Ersetzen“ tippst, geht die Übersetzung an diese App zurück und ersetzt den markierten Text.
+Wenn Action Translation auf iPhone oder iPad deine Standard-App für Übersetzungen ist, erhält sie über den Befehl „Übersetzen“ in anderen Apps nur den markierten Text, und die Übersetzung beginnt sofort. Die Übersetzung wird in deinem Verlauf gespeichert. Wenn du auf „Ersetzen“ tippst, geht die Übersetzung an diese App zurück und ersetzt den markierten Text.
 
 ## Deine Daten löschen
 
-- Um eine Übersetzung zu löschen, wische sie im Verlauf zur Seite.
+- Um eine Übersetzung zu löschen, wische sie im Verlauf zur Seite oder halte sie gedrückt (auf dem Mac klicke bei gedrückter Taste „ctrl“ darauf) und wähle „Löschen“. Um viele auf einmal zu löschen, verwende „Verlauf löschen“ in „Gesamter Verlauf“.
 - Bei aktivierter iCloud-Synchronisierung wird eine gelöschte Übersetzung auch aus iCloud und von deinen anderen Geräten gelöscht.
-- Um einen API-Schlüssel zu entfernen, leere sein Feld in den Einstellungen: Er wird von all deinen Geräten entfernt.
-- Wenn du die App löschst, werden deine Einstellungen und der Verlauf auf diesem Gerät entfernt. Der Verlauf in iCloud bleibt: Um ihn zu löschen, öffne Einstellungen > [dein Name] > iCloud > Speicher verwalten > Action Translation und lösche die Daten. Deine API-Schlüssel bleiben nach dem Löschen der App im iCloud-Schlüsselbund, leere sie daher zuerst in den Einstellungen.
+- Um einen API-Schlüssel zu entfernen, leere sein Feld in den Einstellungen. Bei aktiviertem iCloud-Schlüsselbund wird der Schlüssel von allen deinen Geräten entfernt.
+- Wenn du die App löschst, werden deine Einstellungen und der Verlauf auf diesem Gerät entfernt. Deine API-Schlüssel bleiben dabei im iCloud-Schlüsselbund, entferne sie daher zuerst. Der Verlauf in iCloud bleibt: Um ihn zu löschen, öffne auf iPhone oder iPad Einstellungen > [dein Name] > iCloud > Speicher verwalten > Action Translation oder auf dem Mac Systemeinstellungen > [dein Name] > iCloud > Verwalten und lösche die Daten.
 - Für den Zugriff auf Daten bei deinem KI-Anbieter oder deren Löschung wende dich an diesen Anbieter.
 
 ## Apple und diese Website
 
-Apple wickelt Downloads aus dem App Store nach seiner eigenen Datenschutzrichtlinie ab. Wenn du in deinen iOS-Einstellungen Analysedaten mit App-Entwicklern teilst, kann Apple dem Entwickler Absturz- und Nutzungsberichte bereitstellen, die dich nicht identifizieren.
+Apple wickelt Downloads aus dem App Store nach seiner eigenen Datenschutzrichtlinie ab. Wenn du in deinen Geräteeinstellungen Analysedaten mit App-Entwicklern teilst, kann Apple dem Entwickler Absturz- und Nutzungsberichte bereitstellen, die dich nicht identifizieren.
 
-Trinkgelder in den Einstellungen sind freiwillige In-App-Käufe. Apple wickelt die Zahlung nach eigenen Bedingungen ab; der Entwickler erhält keine Zahlungsdaten, und ein Trinkgeld schaltet nichts frei.
+Trinkgelder in den Einstellungen sind freiwillige In-App-Käufe. Apple wickelt die Zahlung nach eigenen Bedingungen ab; der Entwickler erhält keine Zahlungsdaten, und ein Trinkgeld schaltet nichts frei. Damit die App keine Trinkgelder mehr anbietet, nachdem du eines gegeben hast, prüft sie auf deinem Gerät deinen App Store-Kaufverlauf.
 
 Diese Website wird auf GitHub Pages gehostet, und GitHub kann die IP-Adressen von Besuchern protokollieren. Die Website selbst verwendet keine Cookies oder Analysen.
 
-Jedes Mal, wenn du die App öffnest oder sie über das Teilen-Menü oder den Befehl „Übersetzen“ verwendest, lädt sie die Liste der verwendeten KI-Modelle von dieser Website. Die Anfrage enthält weder Text, den du übersetzt, noch personenbezogene Daten, aber wie bei jedem Websitebesuch kann GitHub deine IP-Adresse protokollieren.
+Jedes Mal, wenn du die App oder eine ihrer Erweiterungen öffnest, lädt sie die Liste der verwendeten KI-Modelle von dieser Website. Die Anfrage enthält weder Text, den du übersetzt, noch personenbezogene Daten, aber wie bei jedem Websitebesuch kann GitHub deine IP-Adresse protokollieren.
 
 ## Kinder
 
