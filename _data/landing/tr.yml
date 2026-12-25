@@ -1,0 +1,166 @@
+# The landing page's text in Turkish, translated from en.yml (same keys; see the comments there).
+
+title: "Action Translation: her metin, doğru yanıt"
+description: "iPhone, iPad ve Mac’te her uygulamadan çeviri yapın. Kelimeye sözlük maddesi, deyime gerçek anlamı, metne doğal bir çeviri. Tek alan, hiç ayar yok."
+og_description: "iPhone, iPad ve Mac’te her uygulamadan çeviri yapın. Tek alan, hiç ayar yok: neye ihtiyacınız olduğunu uygulama anlar."
+
+skip: "İçeriğe geç"
+nav_label: "Bölümler"
+nav_how: "Nasıl çalışır"
+nav_devices: "Aygıtlar"
+nav_privacy: "Gizlilik"
+nav_faq: "SSS"
+nav_get: "Uygulamayı indirin"
+language_label: "Dil"
+
+badge_alt: "App Store’dan İndirin"
+mac_badge_alt: "Mac App Store’dan İndirin"
+
+hero_eyebrow: "iPhone, iPad ve Mac için"
+hero_title: 'Her metin.<br><span class="accent-text">Doğru yanıt.</span>'
+hero_lede: "Herhangi bir uygulamada bir kelime, bir ifade ya da koca bir sayfa seçin ve Çeviri’ye dokunun. Tam ihtiyacınız olanı alırsınız: kelimeye sözlük maddesi, deyime gerçek anlamı, metne doğal bir çeviri. Mod yok, ayar yok."
+hero_note: "Ücretsiz, reklamsız, abonelik yok. Kendi Gemini, Claude ya da OpenAI anahtarınızla çalışır."
+kinds_label: "Neler alırsınız"
+kinds:
+  - "Çeviriler"
+  - "Anlamlar ve örnekler"
+  - "Deyimler"
+  - "Tanımlar"
+  - "Sade dille özetler"
+hero_demo_alt: "iPhone’da: Safari’de Alice Harikalar Diyarında’dan “peeped” kelimesi seçilir ve Çeviri ile İspanyolcaya çevrilir. Yanıt sayfanın üzerinde belirir; ardından bir bildirim, uygulamayı sözlük maddesinin tamamıyla açar."
+
+answers_eyebrow: "Nasıl çevirir"
+answers_title: "Tek alan. Gerisini o halleder."
+answers_lede: "Sözlükle çevirmen arasında geçiş yok, önceden seçilecek dil yok. Ne olursa yazın ya da yapıştırın: Action Translation bunun ne olduğuna bakar ve iyi bir öğretmen gibi yanıt verir."
+tabs_label: "Yanıt türleri"
+you_type: "Siz yazarsınız"
+# id: fixed (word, idiom, text, define, summary). input_lang: the input's language code, for its lang attribute.
+panels:
+  - id: word
+    tab: "Bir kelime"
+    input: "manzana"
+    input_lang: es
+    title: "Kelimeye sözlük maddesi"
+    text: "Temel biçimi, sözcük türü ve yaygın tüm anlamları: “elma”, ama aynı zamanda “blok”. Her anlamın yanında iki dilde gerçek örnek cümleler var; kelimenin gerçekte nasıl kullanıldığını görürsünüz."
+    alt: "İspanyolca manzana kelimesinin sözlük maddesi: isim, dişil; 1. elma, 2. blok; çevirileriyle beş örnek cümle."
+  - id: idiom
+    tab: "Bir deyim"
+    input: "tomar el pelo"
+    input_lang: es
+    title: "Deyime gerçek anlamı"
+    text: "Kelimesi kelimesine “birinin saçını almak”. Asıl kastedilen ise “biriyle dalga geçmek”, bazen de “kazık atmak”. İkisini de, her birine örneklerle birlikte alırsınız."
+    alt: "İspanyolca tomar el pelo deyimi açıklanıyor: kelimesi kelimesine birinin saçını almak; 1. birine işletmek, biriyle dalga geçmek; 2. kazık atmak, kandırmak; örneklerle."
+  - id: text
+    tab: "Koca bir metin"
+    input: "Bonjour ! Je voulais vous remercier pour votre accueil chaleureux…"
+    input_lang: fr
+    title: "Metne doğal bir çeviri"
+    text: "Seçenek listesi değil, bir insanın yazdığı gibi okunan tek ve doğru bir çeviri. Dil kendiliğinden algılanır, yazım hataları çeviriden önce düzeltilir."
+    alt: "Fransızca bir teşekkür notu, Fransızca olarak algılanıp doğal bir Türkçeye çevriliyor: Merhaba! Geçen hafta sonu gösterdiğiniz sıcak misafirperverlik için teşekkür etmek istedim."
+  - id: define
+    tab: "Kendi diliniz"
+    input: "yakamoz"
+    input_lang: tr
+    title: "Kendi dilinize tanım"
+    text: "Zaten bildiğiniz dilde bir kelime yazın, uygulama dilinizin sözlüğüne dönüşsün: “yakamoz”, geceleri denizde küçük canlıların ışık saçmasıyla oluşan parıltıdır. Üstelik Türkçenin en güzel kelimelerinden biri sayıldığını da söyler ve kullanım örnekleri verir."
+    alt: "Yakamoz kelimesi Türkçe tanımlanıyor: geceleri denizde, küçük canlıların ışık saçmasıyla oluşan parıltı; kelime hakkında bir not ve örnekler."
+  - id: summary
+    tab: "İnce ayrıntılar"
+    input: "Kiracı, kiralananın kullanımından kaynaklanan ve üçüncü kişilerce…"
+    input_lang: tr
+    title: "Ağır dile sade anlatım"
+    text: "Bir sözleşme maddesi, bir meslek jargonu, zor okunan bir paragraf: kendi dilinizdeki metin, bir iki cümleyle sade biçimde açıklanmış olarak gelir. Burada: kiracının mülkü kullanımı yüzünden bir sorun çıkarsa bedelini ev sahibi değil, kiracı öder."
+    alt: "Kiracı ve kiraya veren hakkındaki hukuki bir madde sade dille açıklanıyor: kiracının mülkü kullanımı yüzünden bir sorun çıkarsa bedelini ev sahibi değil, kiracı öder; ev sahibinin kastı ya da ağır dikkatsizliği hariç."
+facts:
+  - title: "Her dilden"
+    text: "Kaynak dil kendiliğinden algılanır."
+  - title: "20 dile"
+    text: "Türkçe ve İngilizceden Japonca ve Taycaya kadar."
+  - title: "Önce yazım hataları düzelir"
+    text: "Yanlış yazılmış bir kelime de doğru yanıtı alır."
+
+devices_eyebrow: "Her aygıt için tasarlandı"
+devices_title: "Her ekranda evindeymiş gibi"
+devices_lede: "Sığsın diye esnetilmiş tek bir düzen değil. Her sürüm, o aygıtı nasıl kullandığınıza göre tasarlandı."
+mac_title: "Mac"
+mac_text: 'Herhangi bir uygulamada metni seçip <span class="keys" dir="ltr"><kbd>⇧</kbd><kbd>⌘</kbd><kbd>X</kbd></span> tuşlarına basın. Yanıt, okuduğunuz şeyin hemen yanında ince bir pencerede belirir; geçmişiniz de aynı pencerede, elinizin altında.'
+mac_alt: "Mac’te: Chrome penceresinde bir kelime seçilir, Shift-Komut-X’e basılır ve yandaki Action Translation penceresi kelimeyi çevirir; altında son çeviriler görünür."
+iphone_title: "iPhone"
+iphone_text: "Menüde Çeviri’ye dokunun, yanıt sayfanın üzerinde belirsin. Aceleniz mi var? Kapatın. Hazır olduğunda bir bildirim haber verir."
+iphone_alt: "iPhone’da: metin menüsündeki Çeviri, yanıtı Safari’nin üzerinde açar; bir bildirim uygulamayı açar."
+ipad_title: "iPad"
+ipad_text: "Yanıt, kelimenin hemen yanında açılır bir pencerede belirir. Daha fazlasını görmek istediğinizde uygulamayı Slide Over’dan çekin."
+ipad_alt: "iPad’de: çeviri, seçili kelimenin yanında açılır bir pencerede belirir; ardından uygulama tüm geçmişle birlikte Slide Over’dan kayarak gelir."
+
+anywhere_eyebrow: "Her zaman elinizin altında"
+anywhere_title: "Okuduğunuzdan ayrılmadan çevirin"
+anywhere_lede: "Kopyalamak, yapıştırmak, uygulama değiştirmek yok. Action Translation zaten uzandığınız yerlerde."
+steps:
+  - "Action Translation’ı çeviri uygulamanız yapın: Ayarlar, ardından Varsayılan Uygulamalar."
+  - "Safari’de, Mail’de, bir kitapta ya da başka herhangi bir uygulamada metni seçin ve Çeviri’ye dokunun."
+  - "Yanıtı orada okuyun. Uygulama izin veriyorsa seçili metni çeviriyle değiştirin ya da devam etmek için uygulamayı açın."
+action_menu_alt: "Safari’de İspanyolca bir makalede seçili bir kelime, metin menüsünde Çeviri."
+action_sheet_alt: "Safari’nin üzerinde, seçili kelimenin sözlük maddesini gösteren Action Translation sayfası."
+# id: fixed (menu, share, controls, widget, mac, background): it picks the icon.
+ways:
+  - id: menu
+    title: "Metin menüsünde Çeviri"
+    text: "iPhone ve iPad’de herhangi bir uygulamada metni seçin ve Çeviri’ye dokunun. Yanıt, uygulamanın üzerinde belirir."
+  - id: share
+    title: "Paylaş menüsü"
+    text: "iPhone, iPad ve Mac’te herhangi bir metni Çevir ile paylaşın, çevirmeden önce düzenleyin."
+  - id: controls
+    title: "Denetim Merkezi, Kilitli Ekran, Eylem düğmesi"
+    text: "Tek dokunuşla uygulama açılır ve yazmanıza hazır olur."
+  - id: widget
+    title: "Ana Ekran widget’ı"
+    text: "Son çevirileriniz bir bakışta. Açmak için birine dokunun ya da yenisine başlamak için alana dokunun."
+  - id: mac
+    title: "Mac’te bir kısayol"
+    text: 'Herhangi bir uygulamada <span class="keys" dir="ltr"><kbd>⇧</kbd><kbd>⌘</kbd><kbd>X</kbd></span> ya da sağ tıklama menüsünde Servisler. Tuşları kendiniz de seçebilirsiniz.'
+  - id: background
+    title: "İstediğiniz an çıkın"
+    text: "Sayfa hâlâ çalışırken kapatın. Çeviri arka planda tamamlanır ve bir bildirim sizi geri getirir."
+
+history_eyebrow: "Geçmişiniz"
+history_title: "Her çeviri, tüm aygıtlarınızda"
+history:
+  - title: "Siz silene kadar saklanır"
+    text: "Her çeviri sınırsız olarak kaydedilir. Geçmişte arayın, herhangi bir kaydı yeniden açın ya da hepsini tek seferde silin."
+  - title: "iCloud’unuz üzerinden eşzamanlanır"
+    text: "Mac’inizde bir kelimeye bakın, sonra iPhone’unuzda bulun. API anahtarınızı bir kez ekleyin, iCloud Anahtar Zinciri onu diğer aygıtlarınıza taşısın."
+  - title: "Okuması rahat"
+    text: "Açık ve koyu görünüm, ayarlanabilir metin boyutu, tam VoiceOver desteği ve 20 dilde arayüz."
+
+privacy_eyebrow: "Tasarımı gereği gizli"
+privacy_title: "Anahtar sizin. Gizlilik sizin."
+privacy_text: "<strong>Google Gemini</strong>, <strong>Anthropic Claude</strong> ya da <strong>OpenAI</strong>’ı seçin ve API anahtarınızı yapıştırın. Her istek, aygıtınızdan doğrudan o sağlayıcıya gider. Action Translation hesabı yok, arada bir sunucu da yok."
+privacy_points:
+  - "Reklam yok, analiz yok, izleme yok"
+  - "Geçmiş, aygıtlarınızda ve kendi iCloud’unuzda kalır"
+  - "API anahtarları iCloud Anahtar Zinciri’nde saklanır"
+  - "Çevirdiğiniz metin yalnızca seçtiğiniz sağlayıcıya gider"
+privacy_link: "Gizlilik Politikası’nı okuyun"
+settings_alt: "Koyu görünümde Ayarlar: Google, Anthropic ve OpenAI ile sağlayıcı seçimi, API anahtarı alanı, model ve iCloud Eşzamanlama anahtarı."
+
+faq_eyebrow: "Sorular"
+faq_title: "Bilmekte fayda var"
+faq:
+  - q: "Ücretsiz mi?"
+    a: "Uygulama ücretsizdir; reklam ve abonelik yoktur. Çevirileri seçtiğiniz yapay zekâ sağlayıcısı yapar ve kullanımı o sağlayıcıdaki hesabınıza yansıtır. Bir kelime ya da cümle için bu genellikle bir sentten bile azdır. Uygulamayı beğenirseniz Ayarlar’dan bahşiş bırakabilirsiniz."
+  - q: "API anahtarını nereden alırım?"
+    a: "Sağlayıcınızın geliştirici sitesinden: Google AI Studio, Claude Platform ya da OpenAI Platform. Uygulamanın Ayarlar bölümü sizi doğrudan doğru sayfaya götürür; birkaç dakikanızı alır."
+  - q: "Hangi dillere çevirir?"
+    a: "Kendiliğinden algılanan neredeyse her dilden şu 20 dilin herhangi birine: Türkçe, İngilizce, İspanyolca, Fransızca, Almanca, İtalyanca, Portekizce, Felemenkçe, İsveççe, Lehçe, Çekçe, Yunanca, Rusça, Arapça, İbranice, Hintçe, Tayca, Çince, Japonca ve Korece."
+  - q: "Çevirdiklerimi kim görür?"
+    a: "Yalnızca seçtiğiniz sağlayıcı; o da metni kendi koşullarına göre işler. Action Translation’ın geliştiricisi metinlerinizi, geçmişinizi ya da anahtarlarınızı asla almaz."
+  - q: "Neye ihtiyacım var?"
+    a: "iOS 27 ya da sonrası yüklü bir iPhone veya iPad ya da macOS 27 ya da sonrası yüklü bir Mac, bir de internet bağlantısı. Tek indirme üçünde de çalışır."
+
+final_title: "Bilmediğiniz bir sonraki kelime bir dokunuş uzağınızda"
+final_note: "iPhone, iPad ve Mac için"
+
+footer_support: "Destek"
+footer_privacy: "Gizlilik Politikası"
+footer_policies: "Kendi dilinizde Gizlilik Politikası"
+trademarks: "Apple, iPhone, iPad ve Mac, Apple Inc.’in ABD’de ve diğer ülkelerde tescilli ticari markalarıdır. App Store ve Mac App Store, Apple Inc.’in hizmet markalarıdır."

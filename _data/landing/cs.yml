@@ -1,0 +1,165 @@
+# The landing page's text in Czech, translated from en.yml (same keys; see its header comments).
+# The panels follow the screenshots of the Czech UI-test fixture (TranscriptorUITests/Fixtures/cs.json).
+
+title: "Action Translation: jakýkoli text, správná odpověď"
+description: "Překládejte z jakékoli aplikace na iPhonu, iPadu i Macu. Slovo dostane slovníkové heslo, idiom svůj skutečný význam, text přirozený překlad. Jedno pole, žádná nastavení."
+og_description: "Překládejte z jakékoli aplikace na iPhonu, iPadu i Macu. Jedno pole, žádná nastavení: aplikace sama pozná, co potřebujete."
+
+skip: "Přejít na obsah"
+nav_label: "Sekce"
+nav_how: "Jak to funguje"
+nav_devices: "Zařízení"
+nav_privacy: "Soukromí"
+nav_faq: "Otázky"
+nav_get: "Stáhnout"
+language_label: "Jazyk"
+
+badge_alt: "Stáhnout v App Store"
+mac_badge_alt: "Stáhnout v Mac App Store"
+
+hero_eyebrow: "Pro iPhone, iPad a Mac"
+hero_title: 'Jakýkoli text.<br><span class="accent-text">Správná odpověď.</span>'
+hero_lede: "Vyberte slovo, frázi nebo celou stránku v jakékoli aplikaci a klepněte na Přeložit. Dostanete přesně to, co potřebujete: u slova slovníkové heslo, u idiomu jeho skutečný význam, u textu přirozený překlad. Žádné režimy, žádná nastavení."
+hero_note: "Zdarma, bez reklam a bez předplatného. Funguje s vaším vlastním klíčem Gemini, Claude nebo OpenAI."
+kinds_label: "Co dostanete"
+kinds:
+  - "Překlady"
+  - "Významy a příklady"
+  - "Idiomy"
+  - "Výklady slov"
+  - "Shrnutí lidskou řečí"
+hero_demo_alt: "Na iPhonu: v Alence v říši divů v Safari je vybrané slovo „peeped“ a Přeložit ho přeloží do španělštiny. Odpověď vyjede přes stránku; později oznámení otevře aplikaci s celým slovníkovým heslem."
+
+answers_eyebrow: "Jak překládá"
+answers_title: "Jedno pole. Zbytek zvládne aplikace sama."
+answers_lede: "Žádné přepínání mezi slovníkem a překladačem, žádné vybírání jazyka předem. Napište nebo vložte cokoli: Action Translation pozná, o co jde, a odpoví tak, jak by odpověděl dobrý učitel."
+tabs_label: "Druhy odpovědí"
+you_type: "Zadáte"
+panels:
+  - id: word
+    tab: "Slovo"
+    input: "manzana"
+    input_lang: es
+    title: "Slovo dostane slovníkové heslo"
+    text: "Základní tvar, slovní druh a všechny běžné významy: „jablko“, ale také „blok domů“. Ke každému významu skutečné příkladové věty v obou jazycích, abyste viděli, jak se slovo opravdu používá."
+    alt: "Slovníkové heslo španělského slova manzana: podstatné jméno, rod ženský; 1. jablko, 2. blok domů; pět příkladových vět s překladem."
+  - id: idiom
+    tab: "Idiom"
+    input: "tomar el pelo"
+    input_lang: es
+    title: "Idiom dostane svůj skutečný význam"
+    text: "Doslova je to „brát někomu vlasy“. Ve skutečnosti to znamená „dělat si z někoho legraci“ a někdy i „napálit někoho“. Dostanete obojí, ke každému s příklady."
+    alt: "Španělský idiom tomar el pelo: doslova brát někomu vlasy; 1. dělat si z někoho legraci, utahovat si z někoho; 2. napálit někoho, obrat někoho; s příklady."
+  - id: text
+    tab: "Celý text"
+    input: "Bonjour ! Je voulais vous remercier pour votre accueil chaleureux…"
+    input_lang: fr
+    title: "Text dostane přirozený překlad"
+    text: "Jeden přesný překlad, který zní, jako by ho psal člověk: „Moc vám děkuji za vřelé přijetí minulý víkend.“ Žádný seznam možností. Jazyk se rozpozná sám a překlepy se opraví ještě před překladem."
+    alt: "Francouzský děkovný vzkaz, rozpoznaný jako francouzština a přeložený do přirozené češtiny."
+  - id: define
+    tab: "Váš jazyk"
+    input: "lítost"
+    input_lang: cs
+    title: "Slovo ve vašem jazyce dostane výklad"
+    text: "Napište slovo, které znáte, a aplikace se promění ve výkladový slovník češtiny: „lítost“ je „smutek a bolest nad ztrátou, zklamáním nebo vlastním chybným činem“ i „soucit s někým, kdo trpí“. K tomu příklady a poznámka, že ji Milan Kundera označil za slovo, které nelze přesně přeložit."
+    alt: "Výklad českého slova lítost: smutek a bolest nad ztrátou nebo vlastním činem a soucit s tím, kdo trpí; poznámka o Kunderovi a příklady."
+  - id: summary
+    tab: "Drobné písmo"
+    input: "Nájemce se zavazuje odškodnit pronajímatele a zprostit jej…"
+    input_lang: cs
+    title: "Drobné písmo dostane srozumitelná slova"
+    text: "Smluvní ujednání, žargon, odstavec, kterým se těžko prokousáváte: text ve vašem jazyce se vrátí jednoduše vysvětlený, ve větě nebo dvou. Třeba že když někdo požaduje náhradu, „platí nájemce, ne majitel“."
+    alt: "Ujednání nájemní smlouvy vysvětlené jednoduše: když kvůli tomu, jak nájemce prostory používá, někdo požaduje náhradu, platí nájemce, ne majitel."
+facts:
+  - title: "Jakýkoli jazyk na vstupu"
+    text: "Zdrojový jazyk se rozpozná sám."
+  - title: "20 jazyků na výstupu"
+    text: "Od angličtiny a španělštiny po japonštinu a thajštinu."
+  - title: "Nejdřív oprava překlepů"
+    text: "I špatně napsané slovo dostane správnou odpověď."
+
+devices_eyebrow: "Navrženo pro každé zařízení"
+devices_title: "Jako doma na každé obrazovce"
+devices_lede: "Žádné jedno rozvržení natažené na všechno. Každá verze vychází z toho, jak dané zařízení používáte."
+mac_title: "Mac"
+mac_text: 'Vyberte text v jakékoli aplikaci a stiskněte <span class="keys" dir="ltr"><kbd>⇧</kbd><kbd>⌘</kbd><kbd>X</kbd></span>. Odpověď se ukáže v úzkém okně vedle toho, co čtete, a historie je hned po ruce ve stejném okně.'
+mac_alt: "Na Macu: v okně Chrome je vybrané slovo, stiskne se Shift-Command-X a okno Action Translation vedle slovo přeloží, pod ním je nedávná historie."
+iphone_title: "iPhone"
+iphone_text: "Klepněte v nabídce na Přeložit a odpověď vyjede přes stránku. Spěcháte? Zavřete ji. Oznámení vám dá vědět, až bude hotová."
+iphone_alt: "Na iPhonu: Přeložit v textové nabídce vysune odpověď přes Safari; oznámení otevře aplikaci."
+ipad_title: "iPad"
+ipad_text: "Odpověď se otevře v bublině hned vedle slova. Když chcete vidět víc, vytáhněte aplikaci ze Slide Over."
+ipad_alt: "Na iPadu: překlad se otevře v bublině vedle vybraného slova; potom aplikace vyjede ze Slide Over s celou historií."
+
+anywhere_eyebrow: "Vždy po ruce"
+anywhere_title: "Překládejte, aniž byste přestali číst"
+anywhere_lede: "Žádné kopírování, vkládání ani přepínání aplikací. Action Translation je tam, kam stejně sáhnete."
+steps:
+  - "Nastavte Action Translation jako aplikaci pro překlad: Nastavení → Výchozí aplikace."
+  - "Vyberte text v Safari, Mailu, knize nebo jakékoli jiné aplikaci a klepněte na Přeložit."
+  - "Přečtěte si odpověď přímo na místě. Kde to aplikace dovolí, nahraďte výběr překladem, nebo otevřete aplikaci a pokračujte."
+action_menu_alt: "Slovo vybrané v článku v Safari, v textové nabídce je Přeložit."
+action_sheet_alt: "Panel Action Translation nad Safari se slovníkovým heslem vybraného slova."
+ways:
+  - id: menu
+    title: "Přeložit v textové nabídce"
+    text: "Vyberte text v jakékoli aplikaci na iPhonu a iPadu a klepněte na Přeložit. Odpověď se zobrazí přes aplikaci."
+  - id: share
+    title: "Nabídka sdílení"
+    text: "Zvolte Přeložit v nabídce sdílení na iPhonu, iPadu i Macu a text před překladem klidně upravte."
+  - id: controls
+    title: "Ovládací centrum, zamčená obrazovka, akční tlačítko"
+    text: "Jedním stisknutím otevřete aplikaci připravenou k psaní."
+  - id: widget
+    title: "Widget na ploše"
+    text: "Poslední překlady na první pohled. Klepnutím jeden otevřete, klepnutím na pole začnete nový."
+  - id: mac
+    title: "Zkratka na Macu"
+    text: '<span class="keys" dir="ltr"><kbd>⇧</kbd><kbd>⌘</kbd><kbd>X</kbd></span> v jakékoli aplikaci nebo Služby v kontextové nabídce. Klávesy si můžete zvolit vlastní.'
+  - id: background
+    title: "Odejděte kdykoli"
+    text: "Zavřete panel, i když překlad ještě běží. Dokončí se na pozadí a oznámení vás vrátí zpátky."
+
+history_eyebrow: "Vaše historie"
+history_title: "Každý překlad na všech vašich zařízeních"
+history:
+  - title: "Zůstane, dokud ji nesmažete"
+    text: "Každý překlad se uloží, bez omezení. Prohledávejte historii, otevřete znovu kterýkoli záznam nebo ji smažte celou najednou."
+  - title: "Synchronizace přes váš iCloud"
+    text: "Vyhledejte si slovo na Macu a později ho najdete na iPhonu. API klíč přidejte jen jednou a Klíčenka na iCloudu ho přenese do dalších zařízení."
+  - title: "Pohodlné čtení"
+    text: "Světlý i tmavý vzhled, nastavitelná velikost textu, plná podpora VoiceOver a rozhraní ve 20 jazycích."
+
+privacy_eyebrow: "Soukromí od základu"
+privacy_title: "Váš klíč. Vaše soukromí."
+privacy_text: "Zvolte <strong>Google Gemini</strong>, <strong>Anthropic Claude</strong> nebo <strong>OpenAI</strong> a vložte svůj API klíč. Každý požadavek jde přímo z vašeho zařízení k danému poskytovateli. Žádný účet Action Translation, žádný server mezi tím."
+privacy_points:
+  - "Žádné reklamy, analytika ani sledování"
+  - "Historie zůstává ve vašich zařízeních a ve vašem iCloudu"
+  - "API klíče jsou uložené v Klíčence na iCloudu"
+  - "Text, který překládáte, jde jen ke zvolenému poskytovateli"
+privacy_link: "Přečtěte si Zásady ochrany osobních údajů"
+settings_alt: "Nastavení v tmavém režimu: volba poskytovatele s Google, Anthropic a OpenAI, pole API klíče, model a přepínač Synchronizace s iCloudem."
+
+faq_eyebrow: "Otázky"
+faq_title: "Dobré vědět"
+faq:
+  - q: "Je to zdarma?"
+    a: "Aplikace je zdarma, bez reklam a bez předplatného. Překlady dělá poskytovatel AI, kterého si zvolíte, a používání vyúčtuje na váš účet u něj. Za slovo nebo větu je to obvykle zlomek centu. Pokud se vám aplikace líbí, můžete v Nastavení nechat spropitné."
+  - q: "Kde získám API klíč?"
+    a: "Na webu pro vývojáře u vašeho poskytovatele: Google AI Studio, Claude Platform nebo OpenAI Platform. Nastavení v aplikaci vás zavede přímo na správnou stránku a zabere to pár minut."
+  - q: "Do jakých jazyků překládá?"
+    a: "Z prakticky jakéhokoli jazyka, který se rozpozná automaticky, do kteréhokoli z 20: angličtiny, španělštiny, francouzštiny, němčiny, italštiny, portugalštiny, nizozemštiny, švédštiny, polštiny, češtiny, řečtiny, ruštiny, turečtiny, arabštiny, hebrejštiny, hindštiny, thajštiny, čínštiny, japonštiny a korejštiny."
+  - q: "Kdo vidí, co překládám?"
+    a: "Jen poskytovatel, kterého jste zvolili, a ten s textem nakládá podle svých podmínek. Vývojář Action Translation nikdy nedostane váš text, historii ani klíče."
+  - q: "Co k tomu potřebuji?"
+    a: "iPhone nebo iPad se systémem iOS 27 nebo novějším, případně Mac se systémem macOS 27 nebo novějším, a připojení k internetu. Jedno stažení platí pro všechna tři zařízení."
+
+final_title: "Další neznámé slovo je jen jedno klepnutí od vás"
+final_note: "Pro iPhone, iPad a Mac"
+
+footer_support: "Podpora"
+footer_privacy: "Zásady ochrany osobních údajů"
+footer_policies: "Zásady ochrany osobních údajů ve vašem jazyce"
+trademarks: "Apple, iPhone, iPad a Mac jsou ochranné známky společnosti Apple Inc. registrované v USA a dalších zemích. App Store a Mac App Store jsou servisní známky společnosti Apple Inc."

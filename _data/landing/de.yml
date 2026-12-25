@@ -1,0 +1,170 @@
+# The landing page's text in German, translated from en.yml (keys, list lengths and ids as there).
+# Values may hold inline HTML (<br>, <strong>, <span class="accent-text">, <span class="keys">…</span>).
+# Values that go into attributes (*_alt, title, description, labels) hold no straight double quotes.
+# The panels follow the screenshots of the German UI-test fixture
+# (TranscriptorUITests/Fixtures/de.json in the app): the same input, the same answer.
+
+title: "Action Translation: jeder Text, die richtige Antwort"
+description: "Übersetze aus jeder App auf iPhone, iPad und Mac. Ein Wort bekommt einen Wörterbucheintrag, eine Redewendung ihre echte Bedeutung, ein Text eine natürliche Übersetzung. Ein Feld, keine Einstellungen."
+og_description: "Übersetze aus jeder App auf iPhone, iPad und Mac. Ein Feld, keine Einstellungen: Die App erkennt, was du brauchst."
+
+skip: "Zum Inhalt springen"
+nav_label: "Bereiche"
+nav_how: "So funktioniert’s"
+nav_devices: "Geräte"
+nav_privacy: "Datenschutz"
+nav_faq: "FAQ"
+nav_get: "App laden"
+language_label: "Sprache"
+
+badge_alt: "Laden im App Store"
+mac_badge_alt: "Laden im Mac App Store"
+
+hero_eyebrow: "Für iPhone, iPad und Mac"
+hero_title: 'Jeder Text.<br><span class="accent-text">Die richtige Antwort.</span>'
+hero_lede: "Markiere ein Wort, eine Wendung oder eine ganze Seite in einer beliebigen App und tippe auf „Übersetzen“. Du bekommst genau das, was du brauchst: zu einem Wort den Wörterbucheintrag, zu einer Redewendung ihre echte Bedeutung, zu einem Text eine natürliche Übersetzung. Keine Modi, keine Einstellungen."
+hero_note: "Kostenlos, ohne Werbung, ohne Abo. Funktioniert mit deinem eigenen Schlüssel für Gemini, Claude oder OpenAI."
+kinds_label: "Was du zurückbekommst"
+kinds:
+  - "Übersetzungen"
+  - "Bedeutungen &amp; Beispiele"
+  - "Redewendungen"
+  - "Definitionen"
+  - "Klartext-Zusammenfassungen"
+hero_demo_alt: "Auf dem iPhone: In Alice im Wunderland in Safari ist das Wort „peeped“ markiert und wird mit „Übersetzen“ ins Spanische übersetzt. Die Antwort gleitet über die Seite; später öffnet eine Mitteilung die App mit dem vollständigen Wörterbucheintrag."
+
+answers_eyebrow: "So übersetzt die App"
+answers_title: "Ein Feld. Den Rest erkennt die App."
+answers_lede: "Kein Umschalten zwischen Wörterbuch und Übersetzer, keine Sprache, die du erst wählen musst. Tippe oder füge irgendetwas ein: Action Translation erkennt, was es ist, und antwortet so, wie es ein guter Lehrer tun würde."
+tabs_label: "Arten von Antworten"
+you_type: "Du gibst ein"
+# id: fixed (word, idiom, text, define, summary). input_lang: the input's language code, for its lang attribute.
+panels:
+  - id: word
+    tab: "Ein Wort"
+    input: "manzana"
+    input_lang: es
+    title: "Ein Wort bekommt einen Wörterbucheintrag"
+    text: "Grundform, Wortart und alle gängigen Bedeutungen: „Apfel“, aber auch „Häuserblock“. Zu jeder Bedeutung gibt es echte Beispielsätze in beiden Sprachen. So siehst du, wie das Wort wirklich verwendet wird."
+    alt: "Wörterbucheintrag für das spanische Wort manzana: Substantiv, feminin; 1. Apfel, 2. Häuserblock; fünf Beispielsätze mit Übersetzung."
+  - id: idiom
+    tab: "Eine Redewendung"
+    input: "tomar el pelo"
+    input_lang: es
+    title: "Eine Redewendung bekommt ihre echte Bedeutung"
+    text: "Wörtlich heißt es „jemandem das Haar nehmen“. Gemeint ist aber „jemanden auf den Arm nehmen“ und manchmal auch „jemanden übers Ohr hauen“. Du bekommst beides, jeweils mit Beispielen."
+    alt: "Die spanische Redewendung tomar el pelo erklärt: wörtlich jemandem das Haar nehmen; 1. jemanden auf den Arm nehmen, veräppeln; 2. jemanden übers Ohr hauen, abzocken; mit Beispielen."
+  - id: text
+    tab: "Ein ganzer Text"
+    input: "Bonjour ! Je voulais vous remercier pour votre accueil chaleureux…"
+    input_lang: fr
+    title: "Ein Text bekommt eine natürliche Übersetzung"
+    text: "Eine genaue Übersetzung, die klingt, als hätte sie ein Mensch geschrieben, statt einer Liste von Varianten. Die Sprache erkennt die App selbst, und Tippfehler korrigiert sie, bevor sie übersetzt."
+    alt: "Ein französischer Dankesgruß, als Französisch erkannt und in natürliches Deutsch übersetzt."
+  - id: define
+    tab: "Deine eigene Sprache"
+    input: "Fernweh"
+    input_lang: de
+    title: "Deine eigene Sprache bekommt eine Definition"
+    text: "Tippe ein Wort in einer Sprache, die du sprichst, etwa „Fernweh“, und die App wird zum Wörterbuch deiner Sprache: was das Wort bedeutet, woher es kommt und wie man es verwendet."
+    alt: "Das deutsche Wort Fernweh auf Deutsch erklärt: die Sehnsucht, in die Ferne zu reisen und fremde Länder kennenzulernen, gebildet als Gegenstück zu Heimweh; mit Beispielen."
+  - id: summary
+    tab: "Kleingedrucktes"
+    input: "Der Mieter stellt den Vermieter von sämtlichen Ansprüchen Dritter frei…"
+    input_lang: de
+    title: "Kleingedrucktes in einfachen Worten"
+    text: "Eine Vertragsklausel, Fachjargon, ein zäher Absatz: Text in deiner eigenen Sprache kommt einfach erklärt zurück, in ein, zwei Sätzen."
+    alt: "Eine Mietvertragsklausel in einfachem Deutsch erklärt: Fordern andere wegen der Nutzung der Wohnung etwas, zahlt der Mieter, nicht der Vermieter, außer der Vermieter war grob nachlässig oder hat absichtlich gehandelt."
+facts:
+  - title: "Aus jeder Sprache"
+    text: "Die Ausgangssprache erkennt die App selbst."
+  - title: "In 20 Sprachen"
+    text: "Von Englisch und Spanisch bis Japanisch und Thai."
+  - title: "Erst korrigiert, dann übersetzt"
+    text: "Auch ein falsch geschriebenes Wort bekommt die richtige Antwort."
+
+devices_eyebrow: "Für jedes Gerät gestaltet"
+devices_title: "Auf jedem Bildschirm zu Hause"
+devices_lede: "Nicht ein Layout, das einfach auseinandergezogen wird. Jede Version ist darauf ausgelegt, wie du das jeweilige Gerät nutzt."
+mac_title: "Mac"
+mac_text: 'Markiere Text in einer beliebigen App und drücke <span class="keys" dir="ltr"><kbd>⇧</kbd><kbd>⌘</kbd><kbd>X</kbd></span>. Die Antwort erscheint in einem schmalen Fenster neben dem, was du gerade liest, und dein Verlauf ist gleich im selben Fenster.'
+mac_alt: "Auf dem Mac: In einem Chrome-Fenster ist ein Wort markiert, Umschalt-Befehl-X wird gedrückt, und das Fenster von Action Translation daneben übersetzt das Wort, darunter der letzte Verlauf."
+iphone_title: "iPhone"
+iphone_text: "Tippe im Menü auf „Übersetzen“, und die Antwort gleitet über die Seite. Keine Zeit? Schließ sie einfach. Eine Mitteilung sagt dir Bescheid, sobald sie fertig ist."
+iphone_alt: "Auf dem iPhone: „Übersetzen“ im Textmenü lässt die Antwort über Safari gleiten; eine Mitteilung öffnet die App."
+ipad_title: "iPad"
+ipad_text: "Die Antwort öffnet sich in einem Popover direkt neben dem Wort. Willst du mehr sehen, hol die App jederzeit per Slide Over dazu."
+ipad_alt: "Auf dem iPad: Die Übersetzung öffnet sich in einem Popover neben dem markierten Wort; dann gleitet die App per Slide Over mit dem gesamten Verlauf herein."
+
+anywhere_eyebrow: "Immer griffbereit"
+anywhere_title: "Übersetzen, ohne das Lesen zu unterbrechen"
+anywhere_lede: "Kein Kopieren, kein Einfügen, kein App-Wechsel. Action Translation ist genau dort, wo du ohnehin hingreifst."
+steps:
+  - "Mach Action Translation zu deiner Übersetzungs-App: Einstellungen, dann „Standard-Apps“."
+  - "Markiere Text in Safari, Mail, einem Buch oder einer anderen App und tippe auf „Übersetzen“."
+  - "Lies die Antwort direkt dort. Ersetze die Auswahl durch die Übersetzung, wo die App es erlaubt, oder öffne die App, um weiterzumachen."
+action_menu_alt: "Ein markiertes Wort in einem Artikel in Safari, im Textmenü „Übersetzen“."
+action_sheet_alt: "Die Ansicht von Action Translation über Safari mit dem Wörterbucheintrag für das markierte Wort."
+# id: fixed (menu, share, controls, widget, mac, background): it picks the icon.
+ways:
+  - id: menu
+    title: "„Übersetzen“ im Textmenü"
+    text: "Markiere auf iPhone und iPad Text in einer beliebigen App und tippe auf „Übersetzen“. Die Antwort erscheint über der App."
+  - id: share
+    title: "Teilen-Menü"
+    text: "Teile beliebigen Text auf iPhone, iPad und Mac mit „Übersetzen“ und bearbeite ihn vor dem Übersetzen."
+  - id: controls
+    title: "Kontrollzentrum, Sperrbildschirm, Aktionstaste"
+    text: "Ein Druck öffnet die App, bereit zum Tippen."
+  - id: widget
+    title: "Widget für den Home-Bildschirm"
+    text: "Deine letzten Übersetzungen auf einen Blick. Tippe auf eine, um sie zu öffnen, oder auf das Feld, um eine neue zu beginnen."
+  - id: mac
+    title: "Ein Kurzbefehl auf dem Mac"
+    text: '<span class="keys" dir="ltr"><kbd>⇧</kbd><kbd>⌘</kbd><kbd>X</kbd></span> in jeder App oder „Dienste“ im Kontextmenü. Die Tasten kannst du selbst wählen.'
+  - id: background
+    title: "Geh, wann du willst"
+    text: "Schließ die Ansicht, während sie noch arbeitet. Die Übersetzung wird im Hintergrund fertig, und eine Mitteilung holt dich zurück."
+
+history_eyebrow: "Dein Verlauf"
+history_title: "Jede Übersetzung, auf all deinen Geräten"
+history:
+  - title: "Bleibt, bis du ihn löschst"
+    text: "Jede Übersetzung wird gespeichert, ohne Limit. Durchsuche den Verlauf, öffne jeden Eintrag erneut oder lösche alles auf einmal."
+  - title: "Synchronisiert über dein iCloud"
+    text: "Schlag ein Wort auf dem Mac nach und finde es später auf dem iPhone wieder. Gib deinen API-Schlüssel einmal ein, und der iCloud-Schlüsselbund bringt ihn auf deine anderen Geräte."
+  - title: "Angenehm zu lesen"
+    text: "Hell und dunkel, anpassbare Textgröße, volle Unterstützung für VoiceOver und eine Oberfläche in 20 Sprachen."
+
+privacy_eyebrow: "Datenschutz von Grund auf"
+privacy_title: "Dein Schlüssel. Deine Privatsphäre."
+privacy_text: "Wähle <strong>Google Gemini</strong>, <strong>Anthropic Claude</strong> oder <strong>OpenAI</strong> und füge deinen API-Schlüssel ein. Jede Anfrage geht direkt von deinem Gerät an diesen Anbieter. Es gibt kein Konto bei Action Translation und keinen Server dazwischen."
+privacy_points:
+  - "Keine Werbung, keine Analyse, kein Tracking"
+  - "Der Verlauf bleibt auf deinen Geräten und in deinem eigenen iCloud"
+  - "API-Schlüssel liegen im iCloud-Schlüsselbund"
+  - "Der Text, den du übersetzt, geht nur an den Anbieter deiner Wahl"
+privacy_link: "Datenschutzrichtlinie lesen"
+settings_alt: "Einstellungen im Dunkelmodus: die Anbieterauswahl mit Google, Anthropic und OpenAI, das Feld für den API-Schlüssel, das Modell und der Schalter iCloud-Synchronisierung."
+
+faq_eyebrow: "Fragen"
+faq_title: "Gut zu wissen"
+faq:
+  - q: "Ist die App kostenlos?"
+    a: "Die App ist kostenlos, ohne Werbung und ohne Abo. Die Übersetzungen liefert der KI-Anbieter deiner Wahl, und er rechnet die Nutzung über dein Konto bei ihm ab. Für ein Wort oder einen Satz ist das meist nur ein Bruchteil eines Cents. Wenn dir die App gefällt, kannst du in den Einstellungen ein Trinkgeld geben."
+  - q: "Woher bekomme ich einen API-Schlüssel?"
+    a: "Auf der Entwicklerseite deines Anbieters: Google AI Studio, Claude Platform oder OpenAI Platform. Die Einstellungen der App führen dich direkt zur richtigen Seite, und es dauert nur ein paar Minuten."
+  - q: "In welche Sprachen übersetzt die App?"
+    a: "Aus praktisch jeder Sprache, automatisch erkannt, in eine von 20: Deutsch, Englisch, Spanisch, Französisch, Italienisch, Portugiesisch, Niederländisch, Schwedisch, Polnisch, Tschechisch, Griechisch, Russisch, Türkisch, Arabisch, Hebräisch, Hindi, Thai, Chinesisch, Japanisch und Koreanisch."
+  - q: "Wer sieht, was ich übersetze?"
+    a: "Nur der Anbieter, den du gewählt hast, und er verarbeitet es nach seinen eigenen Bedingungen. Der Entwickler von Action Translation erhält weder deinen Text noch deinen Verlauf noch deine Schlüssel."
+  - q: "Was brauche ich?"
+    a: "Ein iPhone oder iPad mit iOS 27 oder neuer oder einen Mac mit macOS 27 oder neuer, dazu eine Internetverbindung. Ein Download gilt für alle drei."
+
+final_title: "Das nächste unbekannte Wort ist nur einen Tipp entfernt"
+final_note: "Für iPhone, iPad und Mac"
+
+footer_support: "Support"
+footer_privacy: "Datenschutzrichtlinie"
+footer_policies: "Datenschutzrichtlinie in deiner Sprache"
+trademarks: "Apple, iPhone, iPad und Mac sind Marken der Apple Inc., die in den USA und weiteren Ländern eingetragen sind. App Store und Mac App Store sind Dienstleistungsmarken der Apple Inc."

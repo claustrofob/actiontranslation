@@ -1,0 +1,167 @@
+# The landing page's text in Japanese, translated from en.yml (the source; see its header comments).
+# The panels follow the screenshots of the Japanese UI-test fixture (TranscriptorUITests/Fixtures/ja.json in the app).
+
+title: "Action Translation：どんなテキストにも、ぴったりの答えを"
+description: "iPhone、iPad、Macのどのアプリからでも翻訳。単語には辞書の項目を、成句には本当の意味を、文章には自然な訳を。入力欄はひとつ、設定はいりません。"
+og_description: "iPhone、iPad、Macのどのアプリからでも翻訳。入力欄はひとつ、設定はいりません。何が必要かは、アプリが判断します。"
+
+skip: "本文へスキップ"
+nav_label: "セクション"
+nav_how: "使い方"
+nav_devices: "デバイス"
+nav_privacy: "プライバシー"
+nav_faq: "よくある質問"
+nav_get: "入手する"
+language_label: "言語"
+
+badge_alt: "App Storeからダウンロード"
+mac_badge_alt: "Mac App Storeからダウンロード"
+
+hero_eyebrow: "iPhone、iPad、Mac対応"
+hero_title: 'どんなテキストにも。<br><span class="accent-text">ぴったりの答えを。</span>'
+hero_lede: "どのアプリでも、単語でもフレーズでもページまるごとでも、選択して「翻訳」をタップするだけ。返ってくるのは、まさに欲しかった答えです。単語なら辞書の項目、成句なら本当の意味、文章なら自然な訳。モードの切り替えも、設定もいりません。"
+hero_note: "無料。広告なし、サブスクリプションなし。お手持ちのGemini、Claude、OpenAIのキーで使えます。"
+kinds_label: "返ってくる答え"
+kinds:
+  - "翻訳"
+  - "意味と例文"
+  - "成句"
+  - "語義"
+  - "やさしい要約"
+hero_demo_alt: "iPhone：Safariで開いた『不思議の国のアリス』の単語 peeped を選択し、「翻訳」でスペイン語に。答えがページの上にスライドして現れ、あとで通知からアプリを開くと、辞書の項目がすべて表示される。"
+
+answers_eyebrow: "翻訳のしくみ"
+answers_title: "入力欄はひとつ。あとはおまかせ。"
+answers_lede: "辞書と翻訳を切り替える必要も、先に言語を選ぶ必要もありません。何でも入力するか、貼り付けるだけ。Action Translationが中身を見きわめて、良い先生のように答えます。"
+tabs_label: "答えの種類"
+you_type: "入力"
+# id: fixed (word, idiom, text, define, summary). input_lang: the input's language code, for its lang attribute.
+panels:
+  - id: word
+    tab: "単語"
+    input: "manzana"
+    input_lang: es
+    title: "単語には、辞書の項目を"
+    text: "基本形、品詞、よく使われる意味をすべて。「りんご」だけでなく、「街区」という意味も。どの意味にも両方の言語の例文が付くので、実際の使われ方がわかります。"
+    alt: "スペイン語の単語 manzana の辞書項目：名詞（女性・単数）、1. りんご、2. 街区。訳付きの例文が5つ。"
+  - id: idiom
+    tab: "成句"
+    input: "tomar el pelo"
+    input_lang: es
+    title: "成句には、本当の意味を"
+    text: "直訳すると「人の髪の毛を取る」。でも実際の意味は「からかう、かつぐ」、ときには「だます、ぼったくる」。どちらの意味も、それぞれの例文と一緒に。"
+    alt: "スペイン語の成句 tomar el pelo の解説：直訳は「人の髪の毛を取る」。1. からかう、かつぐ、2. だます、ぼったくる。例文付き。"
+  - id: text
+    tab: "長い文章"
+    input: "Bonjour ! Je voulais vous remercier pour votre accueil chaleureux…"
+    input_lang: fr
+    title: "文章には、自然な訳を"
+    text: "候補を並べるのではなく、人が書いたように読める正確な訳をひとつ。フランス語のお礼の言葉も「先週末は温かく迎えてくださり、ありがとうございました」と自然な日本語に。言語は自動で判別され、誤字は翻訳の前に直されます。"
+    alt: "フランス語のお礼のメッセージ。フランス語と判別され、自然な日本語に翻訳されている。"
+  - id: define
+    tab: "日本語"
+    input: "木漏れ日"
+    input_lang: ja
+    title: "日本語なら、言葉の解説を"
+    text: "知っている言語の言葉を入力すれば、アプリはその言語の辞書になります。「木漏れ日」なら「木々の枝葉のすき間から差し込む日の光」。別の書き方や例文で、使われ方まで伝えます。"
+    alt: "日本語の言葉「木漏れ日」の解説：木々の枝葉のすき間から差し込む日の光。「木洩れ日」とも書くこと、例文付き。"
+  - id: summary
+    tab: "難しい文章"
+    input: "賃借人は、本物件の使用に起因して生じた一切の損害について…"
+    input_lang: ja
+    title: "難しい文章は、やさしい言葉に"
+    text: "契約書の条項、専門用語、読みにくい段落。自分の言語の文章は、ひと言ふた言のやさしい説明になって返ってきます。この条項なら「物件の使い方が原因のトラブルは、借りた人が自分で責任を負います」。"
+    alt: "賃借人と賃貸人についての契約条項をやさしい日本語で説明：物件の使い方が原因のトラブルは借りた人が責任を負い、貸した人がわざと、またはひどい不注意で起こした場合だけは例外。"
+facts:
+  - title: "どの言語からでも"
+    text: "元の言語は自動で判別します。"
+  - title: "20の言語へ"
+    text: "英語やスペイン語から、日本語、タイ語まで。"
+  - title: "誤字はまず修正"
+    text: "つづりを間違えても、正しい答えが返ってきます。"
+
+devices_eyebrow: "デバイスごとに設計"
+devices_title: "どの画面でも、しっくりなじむ"
+devices_lede: "ひとつのレイアウトを引き伸ばしたものではありません。それぞれのデバイスの使い方に合わせて作られています。"
+mac_title: "Mac"
+mac_text: 'どのアプリでもテキストを選択して、<span class="keys" dir="ltr"><kbd>⇧</kbd><kbd>⌘</kbd><kbd>X</kbd></span>を押すだけ。読んでいるものの横に細いウインドウで答えが表示され、同じウインドウで履歴も見られます。'
+mac_alt: "Mac：Chromeのウインドウで単語を選択してShift＋Command＋Xを押すと、横のAction Translationのウインドウがその単語を翻訳し、下に最近の履歴が並ぶ。"
+iphone_title: "iPhone"
+iphone_text: "メニューの「翻訳」をタップすると、ページの上に答えがスライドして現れます。急いでいるなら閉じてもだいじょうぶ。翻訳ができたら通知でお知らせします。"
+iphone_alt: "iPhone：テキストメニューの「翻訳」で、Safariの上に答えがスライドして現れる。通知からアプリが開く。"
+ipad_title: "iPad"
+ipad_text: "答えは単語のすぐ横にポップオーバーで開きます。もっと見たいときは、Slide Overからアプリを引き出しましょう。"
+ipad_alt: "iPad：選択した単語の横にポップオーバーで翻訳が開き、続いてSlide Overからアプリがスライドして現れ、履歴がすべて表示される。"
+
+anywhere_eyebrow: "いつでも手の届くところに"
+anywhere_title: "読んでいる画面のまま、翻訳"
+anywhere_lede: "コピーも、ペーストも、アプリの切り替えもいりません。Action Translationは、いつも使っている場所にいます。"
+steps:
+  - "「設定」→「デフォルトApp」で、Action Translationを翻訳アプリに選びます。"
+  - "Safariでも、メールでも、本でも、どのアプリでもテキストを選択して「翻訳」をタップします。"
+  - "答えはその場で読めます。アプリが対応していれば選択部分を訳文に置き換えることも、アプリを開いて続けることもできます。"
+action_menu_alt: "Safariの記事で単語を選択し、テキストメニューに「翻訳」が表示されている。"
+action_sheet_alt: "Safariの上に開いたAction Translationのシート。選択した単語の辞書項目が表示されている。"
+# id: fixed (menu, share, controls, widget, mac, background): it picks the icon.
+ways:
+  - id: menu
+    title: "テキストメニューの「翻訳」"
+    text: "iPhoneやiPadのどのアプリでもテキストを選択して「翻訳」をタップ。アプリの上に答えが表示されます。"
+  - id: share
+    title: "共有シート"
+    text: "iPhone、iPad、Macで、どんなテキストも「翻訳」に共有できます。翻訳する前に編集することも。"
+  - id: controls
+    title: "コントロールセンター、ロック画面、アクションボタン"
+    text: "ワンタッチでアプリが開き、すぐに入力できます。"
+  - id: widget
+    title: "ホーム画面ウィジェット"
+    text: "最近の翻訳がひと目でわかります。タップすれば開き、入力欄をタップすれば新しい翻訳を始められます。"
+  - id: mac
+    title: "Macならショートカットで"
+    text: 'どのアプリでも<span class="keys" dir="ltr"><kbd>⇧</kbd><kbd>⌘</kbd><kbd>X</kbd></span>。または右クリックメニューの「サービス」から。キーは好きな組み合わせに変えられます。'
+  - id: background
+    title: "いつでも離れてOK"
+    text: "翻訳の途中でシートを閉じても、翻訳はバックグラウンドで仕上がり、通知で呼び戻してくれます。"
+
+history_eyebrow: "履歴"
+history_title: "すべての翻訳を、すべてのデバイスで"
+history:
+  - title: "削除するまで残ります"
+    text: "翻訳はすべて、上限なく保存されます。検索したり、どの項目でも開き直したり、まとめて消去したりできます。"
+  - title: "iCloudで同期"
+    text: "Macで調べた単語を、あとでiPhoneで確認。APIキーは一度入力すれば、iCloudキーチェーンがほかのデバイスにも届けてくれます。"
+  - title: "読みやすく"
+    text: "ライトとダーク、調整できるテキストサイズ、VoiceOverへの完全対応、そして20の言語で使えるインターフェイス。"
+
+privacy_eyebrow: "プライバシーを最優先に設計"
+privacy_title: "キーはあなたのもの。プライバシーも。"
+privacy_text: "<strong>Google Gemini</strong>、<strong>Anthropic Claude</strong>、<strong>OpenAI</strong>から選んで、APIキーを貼り付けるだけ。リクエストはすべて、あなたのデバイスからそのプロバイダへ直接送られます。Action Translationのアカウントも、間に入るサーバもありません。"
+privacy_points:
+  - "広告なし、分析なし、トラッキングなし"
+  - "履歴はあなたのデバイスと、あなた自身のiCloudだけに"
+  - "APIキーはiCloudキーチェーンに保管"
+  - "翻訳するテキストは、選んだプロバイダにだけ送られます"
+privacy_link: "プライバシーポリシーを読む"
+settings_alt: "ダークモードの「設定」：Google、Anthropic、OpenAIから選ぶプロバイダ、APIキーの入力欄、モデル、「iCloud同期」のスイッチ。"
+
+faq_eyebrow: "よくある質問"
+faq_title: "知っておきたいこと"
+faq:
+  - q: "無料ですか？"
+    a: "アプリは無料で、広告もサブスクリプションもありません。翻訳は選んだAIプロバイダが行い、利用料はそのプロバイダのアカウントに請求されます。単語や1文なら、たいていは1セントにも満たない額です。アプリを気に入っていただけたら、「設定」からチップを送れます。"
+  - q: "APIキーはどこで手に入りますか？"
+    a: "各プロバイダの開発者向けサイトで取得できます。Google AI Studio、Claude Platform、OpenAI Platformです。アプリの「設定」から該当するページへ直接移動でき、数分で終わります。"
+  - q: "どの言語を翻訳できますか？"
+    a: "ほぼすべての言語から（言語は自動で判別）、次の20の言語へ翻訳できます。日本語、英語、中国語、韓国語、スペイン語、フランス語、ドイツ語、イタリア語、ポルトガル語、オランダ語、スウェーデン語、ポーランド語、チェコ語、ギリシャ語、ロシア語、トルコ語、アラビア語、ヘブライ語、ヒンディー語、タイ語。"
+  - q: "翻訳した内容は誰が見られますか？"
+    a: "見られるのは選んだプロバイダだけで、そのプロバイダ独自の規約に基づいて扱われます。Action Translationの開発者が、あなたのテキストや履歴、キーを受け取ることは一切ありません。"
+  - q: "必要なものは？"
+    a: "iOS 27以降を搭載したiPhoneかiPad、またはmacOS 27以降を搭載したMacと、インターネット接続です。一度ダウンロードすれば、3つすべてで使えます。"
+
+final_title: "次に出会う知らない言葉も、ワンタップで"
+final_note: "iPhone、iPad、Mac対応"
+
+footer_support: "サポート"
+footer_privacy: "プライバシーポリシー"
+footer_policies: "各言語のプライバシーポリシー"
+trademarks: "Apple、iPhone、iPad、Macは、米国およびその他の国や地域で登録されたApple Inc.の商標です。App StoreおよびMac App Storeは、Apple Inc.のサービスマークです。"

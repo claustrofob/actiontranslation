@@ -1,0 +1,167 @@
+# The landing page's text in Korean, translated from en.yml (the source; see its header comments).
+# The panels follow the screenshots of the Korean UI-test fixture (TranscriptorUITests/Fixtures/ko.json in the app).
+
+title: "Action Translation: 어떤 글이든, 딱 맞는 답을"
+description: "iPhone, iPad, Mac의 어떤 앱에서든 번역하세요. 단어는 사전처럼, 관용구는 진짜 뜻으로, 긴 글은 자연스러운 번역으로. 입력란 하나면 되고, 설정은 필요 없습니다."
+og_description: "iPhone, iPad, Mac의 어떤 앱에서든 번역하세요. 입력란 하나, 설정은 없음. 무엇이 필요한지는 앱이 알아서 판단합니다."
+
+skip: "본문으로 건너뛰기"
+nav_label: "섹션"
+nav_how: "사용 방법"
+nav_devices: "기기"
+nav_privacy: "개인정보 보호"
+nav_faq: "자주 묻는 질문"
+nav_get: "앱 받기"
+language_label: "언어"
+
+badge_alt: "App Store에서 다운로드 하기"
+mac_badge_alt: "Mac App Store에서 다운로드 하기"
+
+hero_eyebrow: "iPhone, iPad, Mac용"
+hero_title: '어떤 글이든.<br><span class="accent-text">딱 맞는 답으로.</span>'
+hero_lede: "어떤 앱에서든 단어, 구절, 페이지 전체를 선택하고 번역을 탭하세요. 필요한 바로 그 답이 돌아옵니다. 단어에는 사전 풀이를, 관용구에는 진짜 뜻을, 긴 글에는 자연스러운 번역을. 모드도, 설정도 없습니다."
+hero_note: "무료이며 광고도 구독도 없습니다. 내 Gemini, Claude 또는 OpenAI 키로 작동합니다."
+kinds_label: "이런 답을 받습니다"
+kinds:
+  - "번역"
+  - "뜻과 예문"
+  - "관용구"
+  - "뜻풀이"
+  - "쉬운 말 요약"
+hero_demo_alt: "iPhone에서 Safari로 연 『이상한 나라의 앨리스』의 단어 peeped를 선택하고 번역으로 스페인어로 옮기는 모습. 답이 페이지 위로 올라오고, 잠시 후 알림을 누르면 앱이 열려 사전 풀이 전체를 보여 준다."
+
+answers_eyebrow: "번역하는 방식"
+answers_title: "입력란 하나. 나머지는 앱이 알아서."
+answers_lede: "사전과 번역기를 오갈 필요도, 언어를 먼저 고를 필요도 없습니다. 무엇이든 입력하거나 붙여 넣으세요. Action Translation이 그게 무엇인지 살펴본 다음, 좋은 선생님처럼 답해 줍니다."
+tabs_label: "답의 종류"
+you_type: "입력한 내용"
+# id: fixed (word, idiom, text, define, summary). input_lang: the input's language code, for its lang attribute.
+panels:
+  - id: word
+    tab: "단어"
+    input: "manzana"
+    input_lang: es
+    title: "단어는 사전처럼"
+    text: "기본형, 품사, 자주 쓰는 뜻을 모두 보여 줍니다. ‘사과’뿐 아니라 ‘블록, 구획’, 그리고 manzana de Adán의 ‘목젖’까지. 뜻마다 두 언어로 된 실제 예문이 붙어 있어 단어가 실제로 어떻게 쓰이는지 알 수 있습니다."
+    alt: "스페인어 단어 manzana의 사전 풀이: 여성 명사(단수), 1. 사과, 2. 블록, 구획, 3. 목젖. 번역이 달린 예문 7개."
+  - id: idiom
+    tab: "관용구"
+    input: "tomar el pelo"
+    input_lang: es
+    title: "관용구는 진짜 뜻으로"
+    text: "직역하면 ‘누군가의 머리카락을 잡다’. 하지만 실제로는 ‘놀리다, 장난치다’, 때로는 ‘속이다, 바가지를 씌우다’라는 뜻입니다. 두 뜻 모두 각각의 예문과 함께 알려 줍니다."
+    alt: "스페인어 관용구 tomar el pelo의 풀이: 직역하면 ‘누군가의 머리카락을 잡다’. 1. 놀리다, 장난치다, 2. 속이다, 바가지를 씌우다. 예문 포함."
+  - id: text
+    tab: "긴 글"
+    input: "Bonjour ! Je voulais vous remercier pour votre accueil chaleureux…"
+    input_lang: fr
+    title: "긴 글은 자연스러운 번역으로"
+    text: "여러 후보를 늘어놓지 않고, 사람이 쓴 것처럼 읽히는 정확한 번역 하나를 보여 줍니다. 프랑스어 감사 인사도 ‘지난 주말에 따뜻하게 맞아 주셔서 감사 인사를 드리고 싶었어요’처럼 자연스럽게. 언어는 자동으로 감지하고, 오타는 번역 전에 바로잡습니다."
+    alt: "프랑스어 감사 메시지를 프랑스어로 감지해 자연스러운 한국어로 번역한 모습."
+  - id: define
+    tab: "모국어"
+    input: "윤슬"
+    input_lang: ko
+    title: "모국어는 뜻풀이로"
+    text: "이미 아는 언어의 단어를 입력하면 앱이 그 언어의 사전이 됩니다. ‘윤슬’이라면 ‘햇빛이나 달빛에 비치어 반짝이는 잔물결’. 순우리말이라는 유래와 예문까지 함께 보여 줍니다."
+    alt: "한국어 단어 윤슬의 뜻풀이: 햇빛이나 달빛에 비치어 반짝이는 잔물결. 순우리말, 비슷한 말 물비늘, 예문 포함."
+  - id: summary
+    tab: "어려운 글"
+    input: "임차인은 임차물의 사용으로 인하여 발생하는 일체의 청구에 대하여…"
+    input_lang: ko
+    title: "어려운 글은 쉬운 말로"
+    text: "계약 조항, 전문 용어, 읽기 힘든 문단도 괜찮습니다. 모국어로 된 글은 한두 문장의 쉬운 설명으로 돌아옵니다. 이 조항이라면 ‘집을 쓰다가 생긴 문제는 세입자가 책임지고 배상해야 해요’."
+    alt: "임차인과 임대인에 관한 계약 조항을 쉬운 한국어로 풀이: 집을 쓰다가 생긴 문제는 세입자가 책임지고 배상하며, 집주인이 크게 잘못한 경우만 예외."
+facts:
+  - title: "어떤 언어든 입력"
+    text: "원문 언어는 자동으로 감지합니다."
+  - title: "20개 언어로 번역"
+    text: "영어, 스페인어부터 일본어, 태국어까지."
+  - title: "오타부터 바로잡기"
+    text: "철자가 틀려도 올바른 답을 받을 수 있습니다."
+
+devices_eyebrow: "기기마다 맞춤 설계"
+devices_title: "어떤 화면에서도 자연스럽게"
+devices_lede: "하나의 레이아웃을 늘려 맞춘 게 아닙니다. 각 버전은 그 기기를 쓰는 방식에 맞춰 만들어졌습니다."
+mac_title: "Mac"
+mac_text: '어떤 앱에서든 텍스트를 선택하고 <span class="keys" dir="ltr"><kbd>⇧</kbd><kbd>⌘</kbd><kbd>X</kbd></span>를 누르세요. 읽고 있는 화면 옆 슬림한 윈도우에 답이 나타나고, 같은 윈도우에서 기록도 바로 볼 수 있습니다.'
+mac_alt: "Mac에서 Chrome 윈도우의 단어를 선택하고 Shift-Command-X를 누르면, 옆의 Action Translation 윈도우가 단어를 번역하고 아래에 최근 기록을 보여 주는 모습."
+iphone_title: "iPhone"
+iphone_text: "메뉴에서 번역을 탭하면 페이지 위로 답이 올라옵니다. 바쁘다면 닫아도 괜찮습니다. 번역이 끝나면 알림으로 알려 드립니다."
+iphone_alt: "iPhone에서 텍스트 메뉴의 번역을 탭하면 Safari 위로 답이 올라오고, 알림을 누르면 앱이 열리는 모습."
+ipad_title: "iPad"
+ipad_text: "답은 단어 바로 옆 팝오버로 열립니다. 더 보고 싶을 땐 언제든 Slide Over에서 앱을 끌어오세요."
+ipad_alt: "iPad에서 선택한 단어 옆 팝오버로 번역이 열리고, 이어서 Slide Over에서 앱이 밀려 나와 전체 기록을 보여 주는 모습."
+
+anywhere_eyebrow: "언제나 손 닿는 곳에"
+anywhere_title: "읽던 화면을 떠나지 않고 번역"
+anywhere_lede: "복사도, 붙여넣기도, 앱 전환도 필요 없습니다. Action Translation은 늘 손이 가는 곳에 있습니다."
+steps:
+  - "설정 → 기본 앱에서 Action Translation을 번역 앱으로 지정하세요."
+  - "Safari, Mail, 책 등 어떤 앱에서든 텍스트를 선택하고 번역을 탭하세요."
+  - "답은 그 자리에서 바로 읽을 수 있습니다. 앱이 허용하면 선택한 부분을 번역으로 바꾸고, 더 보려면 앱을 여세요."
+action_menu_alt: "Safari 기사에서 단어를 선택하자 텍스트 메뉴에 번역이 나타난 모습."
+action_sheet_alt: "Safari 위에 열린 Action Translation 시트에 선택한 단어의 사전 풀이가 나타난 모습."
+# id: fixed (menu, share, controls, widget, mac, background): it picks the icon.
+ways:
+  - id: menu
+    title: "텍스트 메뉴의 번역"
+    text: "iPhone과 iPad의 어떤 앱에서든 텍스트를 선택하고 번역을 탭하세요. 앱 위에 답이 나타납니다."
+  - id: share
+    title: "공유 시트"
+    text: "iPhone, iPad, Mac에서 어떤 텍스트든 번역으로 공유하고, 번역하기 전에 편집할 수 있습니다."
+  - id: controls
+    title: "제어 센터, 잠금 화면, 동작 버튼"
+    text: "한 번만 누르면 앱이 열리고 바로 입력할 수 있습니다."
+  - id: widget
+    title: "홈 화면 위젯"
+    text: "최근 번역을 한눈에 확인하세요. 항목을 탭하면 열리고, 입력란을 탭하면 새 번역을 시작합니다."
+  - id: mac
+    title: "Mac에서는 단축키로"
+    text: '어떤 앱에서든 <span class="keys" dir="ltr"><kbd>⇧</kbd><kbd>⌘</kbd><kbd>X</kbd></span>, 또는 오른쪽 클릭 메뉴의 서비스에서. 원하는 키로 바꿀 수도 있습니다.'
+  - id: background
+    title: "언제든 나가도 괜찮아요"
+    text: "번역 중에 시트를 닫아도 번역은 백그라운드에서 마무리되고, 알림이 다시 불러 줍니다."
+
+history_eyebrow: "번역 기록"
+history_title: "모든 번역을, 모든 기기에서"
+history:
+  - title: "지울 때까지 보관"
+    text: "모든 번역이 제한 없이 저장됩니다. 검색하고, 어떤 항목이든 다시 열고, 한 번에 모두 지울 수도 있습니다."
+  - title: "내 iCloud로 동기화"
+    text: "Mac에서 찾아본 단어를 나중에 iPhone에서 다시 보세요. API 키는 한 번만 입력하면 iCloud 키체인이 다른 기기로 옮겨 줍니다."
+  - title: "편안하게 읽도록"
+    text: "라이트 모드와 다크 모드, 조절 가능한 텍스트 크기, VoiceOver 완벽 지원, 그리고 20개 언어로 된 인터페이스."
+
+privacy_eyebrow: "설계부터 개인정보 보호"
+privacy_title: "내 키. 내 개인정보."
+privacy_text: "<strong>Google Gemini</strong>, <strong>Anthropic Claude</strong>, <strong>OpenAI</strong> 중 하나를 골라 API 키를 붙여 넣으세요. 모든 요청은 내 기기에서 해당 제공업체로 곧바로 전송됩니다. Action Translation 계정도, 중간 서버도 없습니다."
+privacy_points:
+  - "광고, 분석, 추적 없음"
+  - "기록은 내 기기와 내 iCloud에만 보관"
+  - "API 키는 iCloud 키체인에 보관"
+  - "번역할 텍스트는 내가 고른 제공업체에만 전송"
+privacy_link: "개인정보 처리방침 읽기"
+settings_alt: "다크 모드의 설정 화면: Google, Anthropic, OpenAI 제공업체 선택, API 키 입력란, 모델, iCloud 동기화 스위치."
+
+faq_eyebrow: "질문"
+faq_title: "알아 두면 좋은 것"
+faq:
+  - q: "무료인가요?"
+    a: "앱은 무료이며 광고도 구독도 없습니다. 번역은 내가 고른 AI 제공업체가 하고, 사용량은 그 업체의 내 계정으로 청구됩니다. 단어나 문장 하나라면 보통 1센트도 안 됩니다. 앱이 마음에 들면 설정에서 팁을 남길 수 있습니다."
+  - q: "API 키는 어디서 받나요?"
+    a: "제공업체의 개발자 사이트인 Google AI Studio, Claude Platform, OpenAI Platform에서 받을 수 있습니다. 앱의 설정에서 해당 페이지로 바로 연결되며, 몇 분이면 끝납니다."
+  - q: "어떤 언어를 번역하나요?"
+    a: "사실상 모든 언어에서(자동 감지) 다음 20개 언어로 번역합니다. 한국어, 영어, 일본어, 중국어, 스페인어, 프랑스어, 독일어, 이탈리아어, 포르투갈어, 네덜란드어, 스웨덴어, 폴란드어, 체코어, 그리스어, 러시아어, 튀르키예어, 아랍어, 히브리어, 힌디어, 태국어."
+  - q: "내가 번역하는 내용은 누가 보나요?"
+    a: "내가 고른 제공업체만 볼 수 있으며, 그 업체의 약관에 따라 처리됩니다. Action Translation 개발자는 내 텍스트, 기록, 키를 절대 받지 않습니다."
+  - q: "무엇이 필요한가요?"
+    a: "iOS 27 이상이 설치된 iPhone 또는 iPad, 혹은 macOS 27 이상이 설치된 Mac과 인터넷 연결이 필요합니다. 한 번 다운로드로 세 기기 모두에서 사용할 수 있습니다."
+
+final_title: "다음에 만날 모르는 단어도, 탭 한 번이면 됩니다"
+final_note: "iPhone, iPad, Mac용"
+
+footer_support: "지원"
+footer_privacy: "개인정보 처리방침"
+footer_policies: "언어별 개인정보 처리방침"
+trademarks: "Apple, iPhone, iPad 및 Mac은 미국 및 기타 국가에서 등록된 Apple Inc.의 상표입니다. App Store 및 Mac App Store는 Apple Inc.의 서비스 마크입니다."

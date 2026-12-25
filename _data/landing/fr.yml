@@ -1,0 +1,170 @@
+# The landing page's text in French, translated from en.yml (keys, list lengths and ids as there).
+# Values may hold inline HTML (<br>, <strong>, <span class="accent-text">, <span class="keys">…</span>).
+# Values that go into attributes (*_alt, title, description, labels) hold no straight double quotes.
+# The panels follow the screenshots of the French UI-test fixture
+# (TranscriptorUITests/Fixtures/fr.json in the app): the same input, the same answer.
+
+title: "Action Translation : n’importe quel texte, la bonne réponse"
+description: "Traduisez depuis n’importe quelle app sur iPhone, iPad et Mac. Un mot obtient son entrée de dictionnaire, une expression son vrai sens, un texte une traduction naturelle. Un seul champ, aucun réglage."
+og_description: "Traduisez depuis n’importe quelle app sur iPhone, iPad et Mac. Un seul champ, aucun réglage : l’app comprend ce qu’il vous faut."
+
+skip: "Aller au contenu"
+nav_label: "Sections"
+nav_how: "Comment ça marche"
+nav_devices: "Appareils"
+nav_privacy: "Confidentialité"
+nav_faq: "FAQ"
+nav_get: "Obtenir l’app"
+language_label: "Langue"
+
+badge_alt: "Télécharger dans l’App Store"
+mac_badge_alt: "Télécharger dans le Mac App Store"
+
+hero_eyebrow: "Pour iPhone, iPad et Mac"
+hero_title: 'N’importe quel texte.<br><span class="accent-text">La bonne réponse.</span>'
+hero_lede: "Sélectionnez un mot, une expression ou une page entière dans n’importe quelle app, puis touchez Traduire. Vous obtenez exactement ce qu’il vous faut : une entrée de dictionnaire pour un mot, le vrai sens d’une expression, une traduction naturelle pour un texte. Pas de modes, pas de réglages."
+hero_note: "Gratuite, sans publicité, sans abonnement. Fonctionne avec votre propre clé Gemini, Claude ou OpenAI."
+kinds_label: "Ce que vous obtenez"
+kinds:
+  - "Traductions"
+  - "Sens &amp; exemples"
+  - "Expressions"
+  - "Définitions"
+  - "Résumés en mots simples"
+hero_demo_alt: "Sur iPhone : le mot « peeped » est sélectionné dans Alice au pays des merveilles dans Safari et traduit en espagnol avec Traduire. La réponse glisse par-dessus la page ; plus tard, une notification ouvre l’app sur l’entrée de dictionnaire complète."
+
+answers_eyebrow: "Comment elle traduit"
+answers_title: "Un seul champ. L’app s’occupe du reste."
+answers_lede: "Pas de bascule entre dictionnaire et traducteur, pas de langue à choisir d’abord. Tapez ou collez ce que vous voulez : Action Translation regarde de quoi il s’agit, puis répond comme le ferait un bon professeur."
+tabs_label: "Types de réponses"
+you_type: "Vous tapez"
+# id: fixed (word, idiom, text, define, summary). input_lang: the input's language code, for its lang attribute.
+panels:
+  - id: word
+    tab: "Un mot"
+    input: "manzana"
+    input_lang: es
+    title: "Un mot obtient son entrée de dictionnaire"
+    text: "Sa forme de base, sa nature et tous ses sens courants : « pomme », mais aussi « pâté de maisons ». Chaque sens est accompagné de vraies phrases d’exemple dans les deux langues, pour voir comment le mot s’emploie vraiment."
+    alt: "Une entrée de dictionnaire pour le mot espagnol manzana : nom féminin ; 1. pomme, 2. pâté de maisons ; cinq phrases d’exemple traduites."
+  - id: idiom
+    tab: "Une expression"
+    input: "tomar el pelo"
+    input_lang: es
+    title: "Une expression obtient son vrai sens"
+    text: "Mot à mot, c’est « prendre les cheveux à quelqu’un ». En réalité, on veut dire « faire marcher quelqu’un », et parfois « rouler quelqu’un ». Vous avez les deux, avec des exemples pour chacun."
+    alt: "L’expression espagnole tomar el pelo expliquée : littéralement prendre les cheveux à quelqu’un ; 1. faire marcher quelqu’un, taquiner ; 2. rouler quelqu’un, arnaquer ; avec des exemples."
+  - id: text
+    tab: "Un texte entier"
+    input: "Ciao! Volevo ringraziarvi per la calorosa accoglienza…"
+    input_lang: it
+    title: "Un texte obtient une traduction naturelle"
+    text: "Une seule traduction fidèle, qui se lit comme si une personne l’avait écrite, pas une liste d’options. La langue est détectée pour vous, et les fautes de frappe sont corrigées avant toute traduction."
+    alt: "Un mot de remerciement en italien, reconnu comme de l’italien et traduit en français naturel."
+  - id: define
+    tab: "Votre propre langue"
+    input: "flâner"
+    input_lang: fr
+    title: "Votre propre langue obtient une définition"
+    text: "Tapez un mot d’une langue que vous parlez déjà, comme « flâner », et l’app devient un dictionnaire de votre langue : ce que le mot veut dire, d’où il vient et comment on l’emploie."
+    alt: "Le mot français flâner défini en français : se promener sans but précis, en prenant son temps ; s’attarder ; d’origine normande, emprunté à l’ancien scandinave ; avec des exemples."
+  - id: summary
+    tab: "Les petits caractères"
+    input: "Le preneur garantit le bailleur contre tout recours ou réclamation…"
+    input_lang: fr
+    title: "Les petits caractères en mots simples"
+    text: "Une clause de contrat, du jargon, un paragraphe indigeste : un texte dans votre propre langue revient expliqué simplement, en une phrase ou deux."
+    alt: "Une clause de bail expliquée en français simple : si quelqu’un réclame quelque chose à cause de l’usage que le locataire fait du logement, c’est le locataire qui paie, pas le propriétaire, sauf faute grave ou volontaire du propriétaire."
+facts:
+  - title: "Depuis n’importe quelle langue"
+    text: "La langue source est détectée pour vous."
+  - title: "Vers 20 langues"
+    text: "De l’anglais et l’espagnol au japonais et au thaï."
+  - title: "Fautes corrigées d’abord"
+    text: "Même un mot mal orthographié obtient la bonne réponse."
+
+devices_eyebrow: "Pensée pour chaque appareil"
+devices_title: "Chez elle sur chaque écran"
+devices_lede: "Pas une seule mise en page étirée pour tout couvrir. Chaque version est construite autour de la façon dont vous utilisez cet appareil."
+mac_title: "Mac"
+mac_text: 'Sélectionnez du texte dans n’importe quelle app et appuyez sur <span class="keys" dir="ltr"><kbd>⇧</kbd><kbd>⌘</kbd><kbd>X</kbd></span>. La réponse s’affiche dans une fenêtre étroite à côté de ce que vous lisez, avec votre historique juste là, dans la même fenêtre.'
+mac_alt: "Sur Mac : un mot est sélectionné dans une fenêtre Chrome, on appuie sur Maj-Commande-X, et la fenêtre Action Translation à côté traduit le mot, avec l’historique récent en dessous."
+iphone_title: "iPhone"
+iphone_text: "Touchez Traduire dans le menu et la réponse glisse par-dessus la page. Pressé ? Fermez-la. Une notification vous prévient dès qu’elle est prête."
+iphone_alt: "Sur iPhone : Traduire dans le menu de texte fait glisser la réponse par-dessus Safari ; une notification ouvre l’app."
+ipad_title: "iPad"
+ipad_text: "La réponse s’ouvre dans une bulle juste à côté du mot. Faites glisser l’app depuis Slide Over dès que vous voulez en voir plus."
+ipad_alt: "Sur iPad : la traduction s’ouvre dans une bulle à côté du mot sélectionné ; puis l’app glisse depuis Slide Over avec tout l’historique."
+
+anywhere_eyebrow: "Toujours à portée de main"
+anywhere_title: "Traduisez sans quitter votre lecture"
+anywhere_lede: "Pas de copier, pas de coller, pas de changement d’app. Action Translation se trouve là où vous allez déjà."
+steps:
+  - "Faites d’Action Translation votre app de traduction : Réglages, puis Apps par défaut."
+  - "Sélectionnez du texte dans Safari, Mail, un livre ou toute autre app, puis touchez Traduire."
+  - "Lisez la réponse sur place. Remplacez la sélection par la traduction quand l’app le permet, ou ouvrez l’app pour aller plus loin."
+action_menu_alt: "Un mot sélectionné dans un article dans Safari, avec Traduire dans le menu de texte."
+action_sheet_alt: "La fenêtre Action Translation par-dessus Safari, avec l’entrée de dictionnaire du mot sélectionné."
+# id: fixed (menu, share, controls, widget, mac, background): it picks the icon.
+ways:
+  - id: menu
+    title: "Traduire dans le menu de texte"
+    text: "Sélectionnez du texte dans n’importe quelle app sur iPhone et iPad, puis touchez Traduire. La réponse apparaît par-dessus l’app."
+  - id: share
+    title: "Menu Partager"
+    text: "Partagez n’importe quel texte vers Traduire sur iPhone, iPad et Mac, et modifiez-le avant de traduire."
+  - id: controls
+    title: "Centre de contrôle, écran verrouillé, bouton Action"
+    text: "Une pression ouvre l’app, prête pour la saisie."
+  - id: widget
+    title: "Widget de l’écran d’accueil"
+    text: "Vos dernières traductions en un coup d’œil. Touchez-en une pour l’ouvrir, ou touchez le champ pour en commencer une nouvelle."
+  - id: mac
+    title: "Un raccourci sur Mac"
+    text: '<span class="keys" dir="ltr"><kbd>⇧</kbd><kbd>⌘</kbd><kbd>X</kbd></span> dans n’importe quelle app, ou Services dans le menu contextuel. Vous pouvez choisir vos propres touches.'
+  - id: background
+    title: "Partez quand vous voulez"
+    text: "Fermez la fenêtre pendant qu’elle travaille encore. La traduction se termine en arrière-plan et une notification vous y ramène."
+
+history_eyebrow: "Votre historique"
+history_title: "Chaque traduction, sur tous vos appareils"
+history:
+  - title: "Conservé jusqu’à ce que vous l’effaciez"
+    text: "Chaque traduction est enregistrée, sans limite. Faites-y une recherche, rouvrez n’importe quelle entrée ou effacez tout d’un coup."
+  - title: "Synchronisé via votre iCloud"
+    text: "Cherchez un mot sur votre Mac et retrouvez-le plus tard sur votre iPhone. Ajoutez votre clé API une seule fois, et le trousseau iCloud la transmet à vos autres appareils."
+  - title: "Agréable à lire"
+    text: "Clair et sombre, taille du texte réglable, prise en charge complète de VoiceOver et une interface en 20 langues."
+
+privacy_eyebrow: "Confidentielle par nature"
+privacy_title: "Votre clé. Votre vie privée."
+privacy_text: "Choisissez <strong>Google Gemini</strong>, <strong>Anthropic Claude</strong> ou <strong>OpenAI</strong> et collez votre clé API. Chaque requête part directement de votre appareil vers ce fournisseur. Pas de compte Action Translation, pas de serveur entre les deux."
+privacy_points:
+  - "Pas de publicité, pas d’analyse, pas de pistage"
+  - "L’historique reste sur vos appareils et dans votre propre iCloud"
+  - "Les clés API sont conservées dans le trousseau iCloud"
+  - "Le texte que vous traduisez ne va qu’au fournisseur que vous avez choisi"
+privacy_link: "Lire la politique de confidentialité"
+settings_alt: "Réglages en mode sombre : le choix du fournisseur avec Google, Anthropic et OpenAI, le champ de la clé API, le modèle et l’interrupteur Synchronisation iCloud."
+
+faq_eyebrow: "Questions"
+faq_title: "Bon à savoir"
+faq:
+  - q: "Est-ce gratuit ?"
+    a: "L’app est gratuite, sans publicité ni abonnement. Les traductions sont faites par le fournisseur d’IA que vous choisissez, qui facture l’utilisation sur votre compte chez lui. Pour un mot ou une phrase, c’est généralement une fraction de centime. Si l’app vous plaît, vous pouvez laisser un pourboire dans Réglages."
+  - q: "Où obtenir une clé API ?"
+    a: "Sur le site développeur de votre fournisseur : Google AI Studio, Claude Platform ou OpenAI Platform. Les Réglages de l’app vous mènent directement à la bonne page, et cela prend quelques minutes."
+  - q: "Vers quelles langues traduit-elle ?"
+    a: "Depuis pratiquement n’importe quelle langue, détectée automatiquement, vers l’une des 20 : français, anglais, espagnol, allemand, italien, portugais, néerlandais, suédois, polonais, tchèque, grec, russe, turc, arabe, hébreu, hindi, thaï, chinois, japonais et coréen."
+  - q: "Qui voit ce que je traduis ?"
+    a: "Seul le fournisseur que vous avez choisi, qui le traite selon ses propres conditions. Le développeur d’Action Translation ne reçoit jamais votre texte, votre historique ni vos clés."
+  - q: "De quoi ai-je besoin ?"
+    a: "Un iPhone ou un iPad sous iOS 27 ou version ultérieure, ou un Mac sous macOS 27 ou version ultérieure, et une connexion Internet. Un seul téléchargement pour les trois."
+
+final_title: "Le prochain mot inconnu est à portée de doigt"
+final_note: "Pour iPhone, iPad et Mac"
+
+footer_support: "Assistance"
+footer_privacy: "Politique de confidentialité"
+footer_policies: "Politique de confidentialité dans votre langue"
+trademarks: "Apple, iPhone, iPad et Mac sont des marques d’Apple Inc., déposées aux États-Unis et dans d’autres pays. App Store et Mac App Store sont des marques de service d’Apple Inc."

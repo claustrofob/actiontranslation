@@ -1,0 +1,166 @@
+# The landing page's text in Portuguese (reads well in Brazil, fine in Portugal), translated from en.yml (same keys; see the comments there).
+
+title: "Action Translation: qualquer texto, a resposta certa"
+description: "Traduza de qualquer app no iPhone, iPad e Mac. Uma palavra ganha um verbete de dicionário, uma expressão o seu sentido real, um texto uma tradução natural. Um só campo, nenhum ajuste."
+og_description: "Traduza de qualquer app no iPhone, iPad e Mac. Um só campo, nenhum ajuste: o app entende do que você precisa."
+
+skip: "Ir para o conteúdo"
+nav_label: "Seções"
+nav_how: "Como funciona"
+nav_devices: "Dispositivos"
+nav_privacy: "Privacidade"
+nav_faq: "Perguntas"
+nav_get: "Baixe o app"
+language_label: "Idioma"
+
+badge_alt: "Baixar na App Store"
+mac_badge_alt: "Baixar na Mac App Store"
+
+hero_eyebrow: "Para iPhone, iPad e Mac"
+hero_title: 'Qualquer texto.<br><span class="accent-text">A resposta certa.</span>'
+hero_lede: "Selecione uma palavra, uma frase ou uma página inteira em qualquer app e toque em Traduzir. Você recebe exatamente o que precisa: o verbete de uma palavra, o sentido real de uma expressão, a tradução natural de um texto. Sem modos, sem ajustes."
+hero_note: "Grátis, sem anúncios e sem assinatura. Funciona com a sua própria chave do Gemini, do Claude ou da OpenAI."
+kinds_label: "O que você recebe"
+kinds:
+  - "Traduções"
+  - "Significados e exemplos"
+  - "Expressões"
+  - "Definições"
+  - "Resumos em palavras simples"
+hero_demo_alt: "No iPhone: a palavra “peeped” é selecionada em Alice no País das Maravilhas, no Safari, e traduzida para o espanhol com Traduzir. A resposta aparece sobre a página; depois, uma notificação abre o app com o verbete completo."
+
+answers_eyebrow: "Como traduz"
+answers_title: "Um só campo. O resto é com o app."
+answers_lede: "Não há botão para trocar entre dicionário e tradutor, nem idioma para escolher antes. Digite ou cole qualquer coisa: o Action Translation vê o que é e responde como um bom professor faria."
+tabs_label: "Tipos de resposta"
+you_type: "Você digita"
+# id: fixed (word, idiom, text, define, summary). input_lang: the input's language code, for its lang attribute.
+panels:
+  - id: word
+    tab: "Uma palavra"
+    input: "manzana"
+    input_lang: es
+    title: "Uma palavra ganha um verbete de dicionário"
+    text: "A forma básica, a classe gramatical e todos os sentidos comuns: “maçã”, mas também “quarteirão”. Cada sentido vem com frases de exemplo reais nos dois idiomas, para você ver como a palavra é usada de verdade."
+    alt: "O verbete da palavra espanhola manzana: substantivo feminino; 1. maçã, 2. quarteirão; cinco frases de exemplo com tradução."
+  - id: idiom
+    tab: "Uma expressão"
+    input: "tomar el pelo"
+    input_lang: es
+    title: "Uma expressão ganha o seu sentido real"
+    text: "Ao pé da letra, é “tomar o cabelo de alguém”. O que se quer dizer mesmo é “zoar alguém”, e às vezes “passar a perna em alguém”. Você recebe os dois, com exemplos de cada um."
+    alt: "A expressão espanhola tomar el pelo explicada: literalmente, tomar o cabelo de alguém; 1. zoar alguém, tirar sarro de alguém; 2. passar a perna em alguém, enganar; com exemplos."
+  - id: text
+    tab: "Um texto inteiro"
+    input: "Bonjour ! Je voulais vous remercier pour votre accueil chaleureux…"
+    input_lang: fr
+    title: "Um texto ganha uma tradução natural"
+    text: "Uma única tradução precisa, que parece escrita por uma pessoa, e não uma lista de opções. O idioma é detectado sozinho, e os erros de digitação são corrigidos antes da tradução."
+    alt: "Um bilhete de agradecimento em francês, detectado como francês e traduzido para um português natural: Olá! Queria agradecer pela recepção calorosa no fim de semana passado."
+  - id: define
+    tab: "O seu idioma"
+    input: "saudade"
+    input_lang: pt
+    title: "O seu idioma ganha uma definição"
+    text: "Digite uma palavra que você já conhece, e o app vira um dicionário do seu idioma: “saudade” é o sentimento de falta, ao mesmo tempo doce e triste, de alguém ou de algo querido. Com uma nota sobre a palavra e exemplos de uso."
+    alt: "A palavra saudade definida em português: sentimento de falta, ao mesmo tempo doce e triste, de alguém ou de algo querido que está longe ou que já passou; uma nota e exemplos."
+  - id: summary
+    tab: "Letras miúdas"
+    input: "O locatário obriga-se a manter o locador isento de toda…"
+    input_lang: pt
+    title: "As letras miúdas em palavras simples"
+    text: "Uma cláusula de contrato, um jargão, um parágrafo difícil de encarar: o texto no seu idioma volta explicado de forma simples, em uma ou duas frases. Aqui: se algo der errado por causa do jeito como o inquilino usa o imóvel, quem paga é ele, não o dono."
+    alt: "Uma cláusula jurídica sobre locatário e locador explicada em palavras simples: se algo der errado por causa do jeito como o inquilino usa o imóvel, quem paga é ele, não o dono, a não ser que o dono tenha agido de má-fé ou com descuido grave."
+facts:
+  - title: "De qualquer idioma"
+    text: "O idioma de origem é detectado sozinho."
+  - title: "Para 20 idiomas"
+    text: "Do português e do inglês ao japonês e ao tailandês."
+  - title: "Erros corrigidos antes"
+    text: "Uma palavra escrita errado ainda recebe a resposta certa."
+
+devices_eyebrow: "Feito para cada dispositivo"
+devices_title: "À vontade em qualquer tela"
+devices_lede: "Não é um layout esticado para caber. Cada versão foi pensada em torno de como você usa aquele dispositivo."
+mac_title: "Mac"
+mac_text: 'Selecione um texto em qualquer app e pressione <span class="keys" dir="ltr"><kbd>⇧</kbd><kbd>⌘</kbd><kbd>X</kbd></span>. A resposta aparece numa janela estreita ao lado do que você está lendo, com o seu histórico ali mesmo, na mesma janela.'
+mac_alt: "Num Mac: uma palavra é selecionada numa janela do Chrome, Shift-Command-X é pressionado e a janela do Action Translation, ao lado, traduz a palavra, com o histórico recente embaixo."
+iphone_title: "iPhone"
+iphone_text: "Toque em Traduzir no menu e a resposta aparece sobre a página. Com pressa? Feche. Uma notificação avisa quando estiver pronta."
+iphone_alt: "No iPhone: Traduzir no menu de texto mostra a resposta sobre o Safari; uma notificação abre o app."
+ipad_title: "iPad"
+ipad_text: "A resposta abre num popover bem ao lado da palavra. Traga o app pelo Slide Over sempre que quiser ver mais."
+ipad_alt: "No iPad: a tradução abre num popover ao lado da palavra selecionada; depois o app entra pelo Slide Over com todo o histórico."
+
+anywhere_eyebrow: "Sempre à mão"
+anywhere_title: "Traduza sem sair do que você está lendo"
+anywhere_lede: "Sem copiar, sem colar, sem trocar de app. O Action Translation está onde você já costuma procurar."
+steps:
+  - "Defina o Action Translation como seu app de tradução: Ajustes e depois Apps Padrão."
+  - "Selecione um texto no Safari, no Mail, num livro ou em qualquer outro app e toque em Traduzir."
+  - "Leia a resposta ali mesmo. Substitua a seleção pela tradução, quando o app permitir, ou abra o app para continuar."
+action_menu_alt: "Uma palavra selecionada num artigo em espanhol no Safari, com Traduzir no menu de texto."
+action_sheet_alt: "A janela do Action Translation sobre o Safari com o verbete da palavra selecionada."
+# id: fixed (menu, share, controls, widget, mac, background): it picks the icon.
+ways:
+  - id: menu
+    title: "Traduzir no menu de texto"
+    text: "Selecione um texto em qualquer app no iPhone e no iPad e toque em Traduzir. A resposta aparece sobre o app."
+  - id: share
+    title: "Menu Compartilhar"
+    text: "Compartilhe qualquer texto com Traduzir no iPhone, iPad e Mac, e edite-o antes de traduzir."
+  - id: controls
+    title: "Central de Controle, Tela Bloqueada, botão de Ação"
+    text: "Um toque abre o app, pronto para você digitar."
+  - id: widget
+    title: "Widget da Tela de Início"
+    text: "Suas últimas traduções num relance. Toque numa para abri-la ou toque no campo para começar outra."
+  - id: mac
+    title: "Um atalho no Mac"
+    text: '<span class="keys" dir="ltr"><kbd>⇧</kbd><kbd>⌘</kbd><kbd>X</kbd></span> em qualquer app, ou Serviços no menu de contexto. Você pode escolher suas próprias teclas.'
+  - id: background
+    title: "Saia quando quiser"
+    text: "Feche a janela mesmo com a tradução em andamento. Ela termina em segundo plano, e uma notificação traz você de volta."
+
+history_eyebrow: "Seu histórico"
+history_title: "Todas as traduções, em todos os seus dispositivos"
+history:
+  - title: "Guardado até você apagar"
+    text: "Cada tradução fica salva, sem limite. Pesquise, abra qualquer item de novo ou limpe tudo de uma vez."
+  - title: "Sincronizado pelo seu iCloud"
+    text: "Procure uma palavra no Mac e encontre-a depois no iPhone. Adicione sua chave de API uma vez, e as Chaves do iCloud a levam para os seus outros dispositivos."
+  - title: "Confortável de ler"
+    text: "Modo claro e escuro, tamanho de texto ajustável, suporte completo ao VoiceOver e interface em 20 idiomas."
+
+privacy_eyebrow: "Privado por natureza"
+privacy_title: "Sua chave. Sua privacidade."
+privacy_text: "Escolha <strong>Google Gemini</strong>, <strong>Anthropic Claude</strong> ou <strong>OpenAI</strong> e cole sua chave de API. Cada pedido vai direto do seu dispositivo para esse provedor. Não existe conta do Action Translation nem servidor no meio do caminho."
+privacy_points:
+  - "Sem anúncios, sem análises, sem rastreamento"
+  - "O histórico fica nos seus dispositivos e no seu próprio iCloud"
+  - "As chaves de API ficam guardadas nas Chaves do iCloud"
+  - "O texto que você traduz vai só para o provedor que você escolheu"
+privacy_link: "Leia a Política de Privacidade"
+settings_alt: "Ajustes no modo escuro: a escolha do provedor com Google, Anthropic e OpenAI, o campo da chave de API, o modelo e a chave Sincronização com o iCloud."
+
+faq_eyebrow: "Perguntas"
+faq_title: "Bom saber"
+faq:
+  - q: "É grátis?"
+    a: "O app é grátis, sem anúncios e sem assinatura. As traduções são feitas pelo provedor de IA que você escolher, e ele cobra o uso na sua conta. Para uma palavra ou uma frase, costuma ser uma fração de centavo de dólar. Se gostar do app, você pode deixar uma gorjeta nos Ajustes."
+  - q: "Onde consigo uma chave de API?"
+    a: "No site para desenvolvedores do seu provedor: Google AI Studio, Claude Platform ou OpenAI Platform. Os Ajustes do app têm um link direto para a página certa, e tudo leva uns dois minutos."
+  - q: "Para quais idiomas ele traduz?"
+    a: "De praticamente qualquer idioma, detectado automaticamente, para qualquer um destes 20: português, inglês, espanhol, francês, alemão, italiano, holandês, sueco, polonês, tcheco, grego, russo, turco, árabe, hebraico, hindi, tailandês, chinês, japonês e coreano."
+  - q: "Quem vê o que eu traduzo?"
+    a: "Só o provedor que você escolheu, que trata o texto conforme os próprios termos. O desenvolvedor do Action Translation nunca recebe seus textos, seu histórico nem suas chaves."
+  - q: "Do que eu preciso?"
+    a: "Um iPhone ou iPad com iOS 27 ou posterior, ou um Mac com macOS 27 ou posterior, e conexão com a internet. Um único download vale para os três."
+
+final_title: "A próxima palavra que você não conhece está a um toque"
+final_note: "Para iPhone, iPad e Mac"
+
+footer_support: "Suporte"
+footer_privacy: "Política de Privacidade"
+footer_policies: "Política de Privacidade no seu idioma"
+trademarks: "Apple, iPhone, iPad e Mac são marcas comerciais da Apple Inc., registradas nos EUA e em outros países. App Store e Mac App Store são marcas de serviço da Apple Inc."

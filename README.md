@@ -25,3 +25,19 @@ Prices change: check the providers' pages when updating.
 [Google](https://aistudio.google.com/docs/pricing),
 [Anthropic](https://platform.claude.com/docs/en/about-claude/pricing),
 [OpenAI](https://developers.openai.com/api/docs/pricing).
+
+## Landing page
+
+One layout, `_layouts/landing.html`, for every language: English at the root (`index.html`), the others
+at `/<code>/` (`<code>/index.html`, front matter `layout: landing`, `lang: <code>`).
+
+- Text: `_data/landing/<code>.yml`. `en.yml` is the source; the others have the same keys and list lengths.
+  Values may hold inline HTML; values that go into attributes (`*_alt`, labels, `title`, `description`)
+  hold no straight double quotes.
+- Screenshots: `assets/img/shots/<code>/` — the app in that language with that language's UI-test fixture
+  (`TranscriptorUITests/Fixtures/<code>.json`), in the iPhone frame of the demo videos. The five answer
+  panels in `<code>.yml` (input, text, alt) describe exactly these screens.
+- Demo animations: `assets/img/demo/` (animated WebP from the demo videos, plus `-still` frames shown under
+  Reduce Motion), the same for every language.
+- Badges: `assets/img/badges/<code>/` — Apple's own localized artwork from
+  `tools.applemediaservices.com`, never redrawn; where Apple has no localized badge it serves the English one.

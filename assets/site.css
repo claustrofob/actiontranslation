@@ -672,6 +672,29 @@ kbd {
 
 .legal-note { margin: 0; color: var(--quiet); font-size: 0.8125rem; }
 
+/* Scripts without capitals or with joined letters: no tracking (it breaks Arabic joining), more line
+   height where marks sit above and below the line, and Korean and Japanese headings broken between words. */
+html:is(:lang(ar), :lang(he), :lang(hi), :lang(th), :lang(ja), :lang(ko), :lang(zh)) :is(h1, h2, h3, .eyebrow, .typed-label, .section-header) {
+  letter-spacing: 0;
+}
+
+html:is(:lang(ar), :lang(hi), :lang(th)) .landing :is(h1, h2) { line-height: 1.3; }
+
+html:is(:lang(ja), :lang(ko), :lang(zh)) .landing :is(h1, h2) { line-height: 1.2; }
+
+/* Each CJK character is as wide as the type is tall: a smaller headline keeps its lines whole */
+html:is(:lang(ja), :lang(ko), :lang(zh)) .hero h1 { font-size: clamp(2.5rem, 5.6vw, 4.5rem); }
+
+html:lang(ko) body { word-break: keep-all; }
+
+html:lang(ja) :is(h1, h2, h3) { word-break: auto-phrase; }
+
+.nav .lang-menu { flex: none; }
+
+@media (max-width: 560px) {
+  .nav .brand span { display: none; }
+}
+
 /* Sections rise into view as they scroll in, where the browser can tie animations to scrolling */
 @supports (animation-timeline: view()) {
   @media (prefers-reduced-motion: no-preference) {
@@ -685,7 +708,7 @@ kbd {
 
 @media (max-width: 900px) {
   .nav-links { display: none; }
-  .nav-inner > .button { margin-inline-start: auto; }
+  .nav-inner > .lang-menu { margin-inline-start: auto; }
   .hero, .device-mac, .split, .privacy-inner { grid-template-columns: minmax(0, 1fr); }
   .hero { text-align: start; }
   .bento { grid-template-columns: repeat(2, minmax(0, 1fr)); }
