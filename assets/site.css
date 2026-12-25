@@ -673,10 +673,12 @@ html:lang(ja) :is(h1, h2, h3) { word-break: auto-phrase; }
   .nav .brand span { display: none; }
 }
 
-/* Sections rise into view as they scroll in, where the browser can tie animations to scrolling */
+/* Sections rise into view as they scroll in, where the browser can tie animations to scrolling.
+   Not the questions: Safari loses track of a <details> on a view timeline and leaves some of them
+   invisible. */
 @supports (animation-timeline: view()) {
   @media (prefers-reduced-motion: no-preference) {
-    .section-head, .device, .split, .bento li, .trio li, .privacy-inner, .faq details, .final {
+    .section-head, .device, .split, .bento li, .trio li, .privacy-inner, .final {
       animation: rise linear both;
       animation-timeline: view();
       animation-range: entry 0% entry 40%;

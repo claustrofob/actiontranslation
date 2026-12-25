@@ -32,7 +32,7 @@ assets/img/badges/<lang>/ (Apple's own, never made by hand). English lives at th
   <link rel="alternate" hreflang="x-default" href="{{ '/' | absolute_url }}">
   <link rel="icon" href="{{ '/assets/img/icon.png' | relative_url }}">
   <link rel="apple-touch-icon" href="{{ '/assets/img/icon.png' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   <script>document.documentElement.classList.add("js")</script>
   {%- if lang == "en" %}
   <script>
@@ -320,6 +320,6 @@ assets/img/badges/<lang>/ (Apple's own, never made by hand). English lives at th
     </div>
     <p class="legal-note">{{ t.trademarks }}</p>
   </footer>
-  <script src="{{ '/assets/site.js' | relative_url }}" defer></script>
+  <script src="{{ '/assets/site.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 </body>
 </html>
