@@ -35,3 +35,10 @@
     });
   });
 })();
+
+// A language picked in the menu is remembered: the English root then no longer follows the browser's language.
+document.querySelectorAll("[data-lang]").forEach(function (link) {
+  link.addEventListener("click", function () {
+    try { localStorage.setItem("lang", link.getAttribute("data-lang")); } catch (e) {}
+  });
+});

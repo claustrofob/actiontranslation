@@ -87,17 +87,6 @@ a { color: var(--accent); text-underline-offset: 0.18em; }
 
 .brand img { border-radius: 22.5%; }
 
-/* sectionHeaderStyle(): small uppercase letters with wide tracking */
-.section-header {
-  color: var(--quiet);
-  font-family: var(--sans);
-  font-size: 0.8125rem;
-  font-weight: 600;
-  letter-spacing: 0.09em;
-  line-height: 1.4;
-  text-transform: uppercase;
-}
-
 /* Landing */
 
 .landing { font-size: 1.125rem; }
@@ -659,22 +648,11 @@ kbd {
 
 .foot-row p { margin: 0; }
 
-.landing .foot h2 { margin: 0 0 0.9rem; letter-spacing: 0.09em; font-size: 0.8125rem; }
-
-.lang-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.35rem 1.25rem;
-  margin: 0 0 1.75rem;
-  padding: 0;
-  list-style: none;
-}
-
 .legal-note { margin: 0; color: var(--quiet); font-size: 0.8125rem; }
 
 /* Scripts without capitals or with joined letters: no tracking (it breaks Arabic joining), more line
    height where marks sit above and below the line, and Korean and Japanese headings broken between words. */
-html:is(:lang(ar), :lang(he), :lang(hi), :lang(th), :lang(ja), :lang(ko), :lang(zh)) :is(h1, h2, h3, .eyebrow, .typed-label, .section-header) {
+html:is(:lang(ar), :lang(he), :lang(hi), :lang(th), :lang(ja), :lang(ko), :lang(zh)) :is(h1, h2, h3, .eyebrow, .typed-label) {
   letter-spacing: 0;
 }
 

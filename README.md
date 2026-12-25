@@ -41,3 +41,7 @@ at `/<code>/` (`<code>/index.html`, front matter `layout: landing`, `lang: <code
   Reduce Motion), the same for every language.
 - Badges: `assets/img/badges/<code>/` — Apple's own localized artwork from
   `tools.applemediaservices.com`, never redrawn; where Apple has no localized badge it serves the English one.
+- Language: the English root sends a first visit to the version in the browser's language (the first of
+  `navigator.languages` the site has; Traditional Chinese stays in English) with an inline script in the head.
+  A language picked in the bar's menu is kept in `localStorage` (`lang`) and wins over the browser's;
+  `/<code>/` pages never redirect.

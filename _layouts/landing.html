@@ -34,6 +34,35 @@ assets/img/badges/<lang>/ (Apple's own, never made by hand). English lives at th
   <link rel="apple-touch-icon" href="{{ '/assets/img/icon.png' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
   <script>document.documentElement.classList.add("js")</script>
+  {%- if lang == "en" %}
+  <script>
+    // The root is English: a first visit in another of the site's languages goes to that version, before
+    // anything is drawn. A language picked in the menu is remembered and wins over the browser's.
+    (function () {
+      var codes = [{% for l in site.data.languages %}"{{ l.code }}"{% unless forloop.last %}, {% endunless %}{% endfor %}];
+      var saved = null;
+      try { saved = localStorage.getItem("lang"); } catch (e) {}
+      function pick() {
+        if (saved) return codes.indexOf(saved) >= 0 ? saved : "en";
+        var wanted = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || "en"];
+        var traditional = false;  // Traditional Chinese has no version of its own; a bare "zh" after it means it too
+        for (var i = 0; i < wanted.length; i++) {
+          var tag = String(wanted[i]).toLowerCase(), primary = tag.split("-")[0];
+          if (primary === "iw") primary = "he";
+          if (primary === "zh") {
+            if (/-(hant|tw|hk|mo)\b/.test(tag)) traditional = true;
+            if (traditional && !/-(hans|cn|sg)\b/.test(tag)) continue;
+            return "zh-Hans";
+          }
+          if (codes.indexOf(primary) >= 0) return primary;
+        }
+        return "en";
+      }
+      var code = pick();
+      if (code !== "en") location.replace("{{ '/' | relative_url }}" + code + "/" + location.search + location.hash);
+    })();
+  </script>
+  {%- endif %}
 </head>
 <body class="landing">
   <a class="skip" href="#main">{{ t.skip }}</a>
@@ -55,7 +84,7 @@ assets/img/badges/<lang>/ (Apple's own, never made by hand). English lives at th
         <ul>
           {%- for l in site.data.languages %}
           {%- if l.code == "en" %}{% assign href = "/" %}{% else %}{% assign href = "/" | append: l.code | append: "/" %}{% endif %}
-          <li><a href="{{ href | relative_url }}" lang="{{ l.code }}" dir="{{ l.dir }}" hreflang="{{ l.code }}"{% if l.code == lang %} aria-current="page"{% endif %}>{{ l.name }}</a></li>
+          <li><a href="{{ href | relative_url }}" lang="{{ l.code }}" dir="{{ l.dir }}" hreflang="{{ l.code }}" data-lang="{{ l.code }}"{% if l.code == lang %} aria-current="page"{% endif %}>{{ l.name }}</a></li>
           {%- endfor %}
         </ul>
       </details>
@@ -289,12 +318,6 @@ assets/img/badges/<lang>/ (Apple's own, never made by hand). English lives at th
       </a>
       <p><a href="{{ '/' | append: lang | append: '/support.html' | relative_url }}">{{ t.footer_support }}</a> · <a href="{{ '/' | append: lang | append: '/privacy.html' | relative_url }}">{{ t.footer_privacy }}</a> · <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a></p>
     </div>
-    <h2 class="section-header">{{ t.footer_policies }}</h2>
-    <ul class="lang-list">
-      {%- for l in site.data.languages %}
-      <li><a href="{{ '/' | append: l.code | append: '/privacy.html' | relative_url }}" lang="{{ l.code }}" dir="{{ l.dir }}">{{ l.name }}</a></li>
-      {%- endfor %}
-    </ul>
     <p class="legal-note">{{ t.trademarks }}</p>
   </footer>
   <script src="{{ '/assets/site.js' | relative_url }}" defer></script>
