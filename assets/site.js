@@ -42,3 +42,18 @@ document.querySelectorAll("[data-lang]").forEach(function (link) {
     try { localStorage.setItem("lang", link.getAttribute("data-lang")); } catch (e) {}
   });
 });
+
+// The language menu closes on a tap or click anywhere outside it (pointerdown: iOS sends no click for a tap
+// on plain text), and on Escape (focus back on its button).
+document.addEventListener("pointerdown", function (e) {
+  document.querySelectorAll("details.lang-menu[open]").forEach(function (menu) {
+    if (!menu.contains(e.target)) menu.open = false;
+  });
+});
+document.addEventListener("keydown", function (e) {
+  if (e.key !== "Escape") return;
+  document.querySelectorAll("details.lang-menu[open]").forEach(function (menu) {
+    menu.open = false;
+    menu.querySelector("summary").focus();
+  });
+});
