@@ -1,106 +1,358 @@
 ---
 ---
+{%- assign store = site.app_store_url -%}
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ site.title }}</title>
-  <meta name="description" content="{{ site.description }}">
+  <title>{{ site.title }}: any text, the right answer</title>
+  <meta name="description" content="Translate from any app on iPhone, iPad, and Mac. A word gets a dictionary entry, an idiom its real meaning, a text a natural translation. One field, no settings.">
+  <meta property="og:title" content="{{ site.title }}: any text, the right answer">
+  <meta property="og:description" content="Translate from any app on iPhone, iPad, and Mac. One field, no settings: the app works out what you need.">
+  <meta property="og:image" content="{{ '/assets/img/icon.png' | absolute_url }}">
+  <meta name="apple-itunes-app" content="app-id=6831944064">
   <meta name="theme-color" content="#f5f3ee" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0e0f12" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="{{ '/assets/img/icon.png' | relative_url }}">
   <link rel="apple-touch-icon" href="{{ '/assets/img/icon.png' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+  <script>document.documentElement.classList.add("js")</script>
 </head>
 <body class="landing">
-  <header class="top">
-    <a class="brand" href="{{ '/' | relative_url }}">
-      <img src="{{ '/assets/img/icon.png' | relative_url }}" alt="" width="44" height="44">
-      <span>{{ site.title }}</span>
-    </a>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="{{ '/' | relative_url }}">
+        <img src="{{ '/assets/img/icon.png' | relative_url }}" alt="" width="36" height="36">
+        <span>{{ site.title }}</span>
+      </a>
+      <nav class="nav-links" aria-label="Sections">
+        <a href="#answers">How it works</a>
+        <a href="#devices">Devices</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="button button-small" href="{{ store }}">Get the app</a>
+    </div>
   </header>
 
-  <main>
+  <main id="main">
+
+    <!-- Hero: the promise, the download, and the app at work -->
     <section class="hero">
-      <div class="request" id="request">
-        <p class="source" lang="vi">Dịch từ bất kỳ ứng dụng nào</p>
-        <div class="langs">
-          <span class="pill" id="source-language">Vietnamese</span>
-          <svg class="arrow" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          <label class="pill pill-select">
-            <span class="visually-hidden">Show this page's headline in</span>
-            <select id="target-language">
-              {%- for l in site.data.languages %}
-              <option value="{{ l.code }}" data-dir="{{ l.dir }}" data-phrase="{{ l.phrase }}">{{ l.name }}</option>
-              {%- endfor %}
-            </select>
-          </label>
+      <div class="hero-copy">
+        <p class="eyebrow">For iPhone, iPad, and Mac</p>
+        <h1>Any text.<br><span class="accent-text">The right answer.</span></h1>
+        <p class="lede">Select a word, a phrase, or a whole page in any app and tap Translate. You get exactly what you need: a dictionary entry for a word, the real meaning of an idiom, a natural translation of a text. No modes, no settings.</p>
+        <div class="cta">
+          <a class="badge" href="{{ store }}">
+            <img src="{{ '/assets/img/badges/app-store.svg' | relative_url }}" width="150" height="50" alt="Download on the App Store">
+          </a>
+          <p class="cta-note">Free, no ads, no subscription. Works with your own Gemini, Claude, or OpenAI key.</p>
         </div>
-        <div class="result">
-          <h1 id="headline" lang="en">Translate from any app</h1>
-        </div>
+        <ul class="kinds" aria-label="What you get back">
+          <li>Translations</li>
+          <li>Meanings &amp; examples</li>
+          <li>Idioms</li>
+          <li>Definitions</li>
+          <li>Plain-words summaries</li>
+        </ul>
       </div>
-
-      <div class="hero-after">
-        <p class="lede">Select text in Safari, Notes, or anywhere else, tap Share, then Translate. The translation opens in a sheet over the app you’re reading.</p>
-        {%- if site.app_store_url %}
-        <a class="store" href="{{ site.app_store_url }}">Download on the App Store</a>
-        {%- else %}
-        <p class="store store-soon">Coming soon to the App Store</p>
-        {%- endif %}
-        <p class="requires">For iPhone and iPad with iOS 27 or later, and Mac with macOS 27 or later</p>
-      </div>
-    </section>
-
-    <section class="row">
-      <div class="copy">
-        <h2>Stay in what you’re reading</h2>
-        <ol class="steps">
-          <li>Select a word, a phrase, or a whole page of text in any app.</li>
-          <li>Tap Share, then Translate.</li>
-          <li>Read the result in a sheet. Edit the text, correct the language, or copy the translation.</li>
-        </ol>
-      </div>
-      <figure class="phones">
-        <img src="{{ '/assets/img/2_translating.png' | relative_url }}" width="800" height="1739" loading="lazy" alt="Action Translation detecting the language of the Spanish word manzana, with recent translations listed below.">
+      <figure class="hero-device">
+        <div class="glow" aria-hidden="true"></div>
+        <picture>
+          <source srcset="{{ '/assets/img/demo/iphone-still.webp' | relative_url }}" media="(prefers-reduced-motion: reduce)">
+          <img src="{{ '/assets/img/demo/iphone.webp' | relative_url }}" width="520" height="1040" fetchpriority="high"
+               alt="On iPhone: the word “peeped” is selected in Alice in Wonderland in Safari and translated into Spanish with Translate. The answer slides up over the page; later a notification opens the app with the full dictionary entry.">
+        </picture>
       </figure>
     </section>
 
-    <section class="row row-flip">
-      <div class="copy">
-        <h2>A word gets a dictionary entry. A sentence gets a translation.</h2>
-        <p>The app works out what you sent. For a word or expression you get the normal form, synonyms, part of speech, numbered meanings, and usage examples. Longer text comes back as a plain, natural translation.</p>
-        <p>Your latest translations stay under the result, so you can open or repeat any of them, and All History keeps every one until you delete it.</p>
+    <!-- How it translates: one tab per kind of answer, each with the real screen -->
+    <section class="section" id="answers" aria-labelledby="answers-title">
+      <header class="section-head">
+        <p class="eyebrow">How it translates</p>
+        <h2 id="answers-title">One field. It figures out the rest.</h2>
+        <p>There’s no switch between dictionary and translator, and no language to pick first. Type or paste anything: Action Translation looks at what it is, then answers the way a good teacher would.</p>
+      </header>
+
+      <div class="answers" data-tabs>
+        <div class="tabs" role="tablist" aria-label="Kinds of answers">
+          <button role="tab" id="tab-word" aria-controls="panel-word" aria-selected="true">A word</button>
+          <button role="tab" id="tab-idiom" aria-controls="panel-idiom" aria-selected="false" tabindex="-1">An idiom</button>
+          <button role="tab" id="tab-text" aria-controls="panel-text" aria-selected="false" tabindex="-1">A whole text</button>
+          <button role="tab" id="tab-define" aria-controls="panel-define" aria-selected="false" tabindex="-1">Your own language</button>
+          <button role="tab" id="tab-summary" aria-controls="panel-summary" aria-selected="false" tabindex="-1">Fine print</button>
+        </div>
+
+        <div class="panel" role="tabpanel" id="panel-word" aria-labelledby="tab-word">
+          <div class="panel-copy">
+            <p class="typed"><span class="typed-label">You type</span> <span class="typed-text" lang="es">manzana</span></p>
+            <h3>A word gets a dictionary entry</h3>
+            <p>Its base form, part of speech, and every common meaning: “apple”, but also “a city block”. Each meaning comes with real example sentences in both languages, so you see how the word is actually used.</p>
+          </div>
+          <img class="shot" src="{{ '/assets/img/shots/word.webp' | relative_url }}" width="640" height="1280" loading="lazy"
+               alt="A dictionary entry for the Spanish word manzana: noun, feminine; 1. apple, 2. block; five example sentences with translations.">
+        </div>
+
+        <div class="panel" role="tabpanel" id="panel-idiom" aria-labelledby="tab-idiom">
+          <div class="panel-copy">
+            <p class="typed"><span class="typed-label">You type</span> <span class="typed-text" lang="es">tomar el pelo</span></p>
+            <h3>An idiom gets its real meaning</h3>
+            <p>Word for word, it’s “to take someone’s hair”. What people actually mean is “to pull someone’s leg”, and sometimes “to rip someone off”. You get both, with examples of each.</p>
+          </div>
+          <img class="shot" src="{{ '/assets/img/shots/idiom.webp' | relative_url }}" width="640" height="1280" loading="lazy"
+               alt="The Spanish idiom tomar el pelo explained: literally to take someone's hair; 1. to pull someone's leg, to tease; 2. to take someone for a ride, to rip off; with examples.">
+        </div>
+
+        <div class="panel" role="tabpanel" id="panel-text" aria-labelledby="tab-text">
+          <div class="panel-copy">
+            <p class="typed"><span class="typed-label">You type</span> <span class="typed-text" lang="fr">Bonjour ! Je voulais vous remercier pour votre accueil chaleureux…</span></p>
+            <h3>A text gets a natural translation</h3>
+            <p>One accurate translation that reads as if a person wrote it, not a list of options. The language is detected for you, and typos are fixed before anything gets translated.</p>
+          </div>
+          <img class="shot" src="{{ '/assets/img/shots/text.webp' | relative_url }}" width="640" height="1280" loading="lazy"
+               alt="A French thank-you note, detected as French and translated into natural English.">
+        </div>
+
+        <div class="panel" role="tabpanel" id="panel-define" aria-labelledby="tab-define">
+          <div class="panel-copy">
+            <p class="typed"><span class="typed-label">You type</span> <span class="typed-text">serendipity</span></p>
+            <h3>Your own language gets a definition</h3>
+            <p>Type a word you already speak, and the app becomes a dictionary of your language: what the word means, where it comes from, and how people use it.</p>
+          </div>
+          <img class="shot" src="{{ '/assets/img/shots/define.webp' | relative_url }}" width="640" height="1280" loading="lazy"
+               alt="The English word serendipity defined in English: the luck of finding something good or useful without looking for it, its origin, and examples.">
+        </div>
+
+        <div class="panel" role="tabpanel" id="panel-summary" aria-labelledby="tab-summary">
+          <div class="panel-copy">
+            <p class="typed"><span class="typed-label">You type</span> <span class="typed-text">The lessee shall indemnify and hold harmless the lessor…</span></p>
+            <h3>Fine print gets plain words</h3>
+            <p>A contract clause, jargon, a paragraph that’s hard going: text in your own language comes back explained simply, in a sentence or two.</p>
+          </div>
+          <img class="shot" src="{{ '/assets/img/shots/summary.webp' | relative_url }}" width="640" height="1280" loading="lazy"
+               alt="A legal clause about a lessee and lessor explained in plain English: if something goes wrong because of how the tenant uses the property, the tenant pays for it.">
+        </div>
       </div>
-      <figure class="phones phones-pair">
-        <img src="{{ '/assets/img/3_word.png' | relative_url }}" width="800" height="1739" loading="lazy" alt="A dictionary entry for manzana, with its part of speech, numbered meanings, and example sentences.">
-        <img src="{{ '/assets/img/4_text.png' | relative_url }}" width="800" height="1739" loading="lazy" alt="A Spanish sentence about walking on the beach, translated into English.">
-      </figure>
+
+      <ul class="facts">
+        <li><strong>Any language in</strong><span>The source language is detected for you.</span></li>
+        <li><strong>20 languages out</strong><span>From English and Spanish to Japanese and Thai.</span></li>
+        <li><strong>Typos fixed first</strong><span>A misspelled word still gets the right answer.</span></li>
+      </ul>
     </section>
 
-    <section class="providers">
-      <h2>Use the AI provider you already trust</h2>
-      <p class="provider-names">Google Gemini, Anthropic Claude, or OpenAI</p>
-      <p>Add your own API key in Settings and pick a model. There is no Action Translation account and no server in between: each request goes from your device to your provider, and any usage charges come from your plan with that provider.</p>
+    <!-- One app, built separately for each device: the demo videos as animations -->
+    <section class="section" id="devices" aria-labelledby="devices-title">
+      <header class="section-head">
+        <p class="eyebrow">Designed for each device</p>
+        <h2 id="devices-title">At home on every screen</h2>
+        <p>Not one layout stretched to fit. Each version is built around the way you use that device.</p>
+      </header>
+
+      <article class="device device-mac">
+        <figure>
+          <picture>
+            <source srcset="{{ '/assets/img/demo/mac-still.webp' | relative_url }}" media="(prefers-reduced-motion: reduce)">
+            <img src="{{ '/assets/img/demo/mac.webp' | relative_url }}" width="1280" height="720" loading="lazy"
+                 alt="On a Mac: a word is selected in a Chrome window, Shift-Command-X is pressed, and the Action Translation window beside it translates the word, with recent history below.">
+          </picture>
+        </figure>
+        <div class="device-copy">
+          <h3>Mac</h3>
+          <p>Select text in any app and press <span class="keys"><kbd>⇧</kbd><kbd>⌘</kbd><kbd>X</kbd></span>. The answer shows up in a slim window beside what you’re reading, with your history right there in the same window.</p>
+          <a class="badge" href="{{ store }}?platform=mac">
+            <img src="{{ '/assets/img/badges/mac-app-store.svg' | relative_url }}" width="164" height="42" alt="Download on the Mac App Store">
+          </a>
+        </div>
+      </article>
+
+      <div class="device-pair">
+        <article class="device">
+          <figure>
+            <picture>
+              <source srcset="{{ '/assets/img/demo/iphone-still.webp' | relative_url }}" media="(prefers-reduced-motion: reduce)">
+              <img src="{{ '/assets/img/demo/iphone.webp' | relative_url }}" width="520" height="1040" loading="lazy"
+                   alt="On iPhone: Translate in the text menu slides the answer up over Safari; a notification opens the app.">
+            </picture>
+          </figure>
+          <div class="device-copy">
+            <h3>iPhone</h3>
+            <p>Tap Translate in the menu and the answer slides up over the page. In a hurry? Close it. A notification lets you know when it’s ready.</p>
+          </div>
+        </article>
+        <article class="device">
+          <figure>
+            <picture>
+              <source srcset="{{ '/assets/img/demo/ipad-still.webp' | relative_url }}" media="(prefers-reduced-motion: reduce)">
+              <img src="{{ '/assets/img/demo/ipad.webp' | relative_url }}" width="640" height="924" loading="lazy"
+                   alt="On iPad: the translation opens in a popover next to the selected word; then the app slides in from Slide Over with the whole history.">
+            </picture>
+          </figure>
+          <div class="device-copy">
+            <h3>iPad</h3>
+            <p>The answer opens in a popover right next to the word. Pull the app in from Slide Over whenever you want to see more.</p>
+          </div>
+        </article>
+      </div>
     </section>
 
-    <section class="privacy-note">
-      <h2>Your translations aren’t ours to see</h2>
-      <p>The app has no ads, analytics, or tracking. History and settings stay on your device and in your own iCloud, and API keys stay in iCloud Keychain. The text you translate goes only to the provider you chose.</p>
-      <p><a href="{{ '/en/privacy.html' | relative_url }}">Read the Privacy Policy</a></p>
+    <!-- Every way in -->
+    <section class="section" id="anywhere" aria-labelledby="anywhere-title">
+      <div class="split">
+        <div class="split-copy">
+          <p class="eyebrow">Always within reach</p>
+          <h2 id="anywhere-title">Translate without leaving what you’re reading</h2>
+          <p>No copying, no pasting, no switching apps. Action Translation lives in the places you already reach for.</p>
+          <ol class="steps">
+            <li>Make Action Translation your translation app: Settings, then Default Apps.</li>
+            <li>Select text in Safari, Mail, a book, or any other app, and tap Translate.</li>
+            <li>Read the answer right there. Replace the selection with the translation where the app allows it, or open the app to keep going.</li>
+          </ol>
+        </div>
+        <figure class="shot-pair">
+          <img class="shot" src="{{ '/assets/img/shots/action_menu.webp' | relative_url }}" width="640" height="1280" loading="lazy"
+               alt="The word atardecer selected in a Spanish travel article in Safari, with Translate in the text menu.">
+          <img class="shot" src="{{ '/assets/img/shots/action_sheet.webp' | relative_url }}" width="640" height="1280" loading="lazy"
+               alt="The Action Translation sheet over Safari with the dictionary entry for atardecer: sunset, dusk.">
+        </figure>
+      </div>
+
+      <ul class="bento">
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h10M4 17h7"/><path d="m15 15 2.5 2.5L21 13"/></svg>
+          <h3>Translate in the text menu</h3>
+          <p>Select text in any app on iPhone and iPad and tap Translate. The answer appears over the app.</p>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M8 7l4-4 4 4"/><path d="M6 11H5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-1"/></svg>
+          <h3>Share sheet</h3>
+          <p>Share any text to Translate on iPhone, iPad, and Mac, and edit it before translating.</p>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="2.5"/><rect x="13" y="3" width="8" height="8" rx="4"/><rect x="3" y="13" width="8" height="8" rx="4"/><rect x="13" y="13" width="8" height="8" rx="2.5"/></svg>
+          <h3>Control Center, Lock Screen, Action button</h3>
+          <p>One press opens the app, ready for you to type.</p>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="4"/><path d="M7 9h10M7 13h6M7 16h4"/></svg>
+          <h3>Home Screen widget</h3>
+          <p>Your latest translations at a glance. Tap one to open it, or tap the field to start a new one.</p>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="3"/><path d="M6 10h.01M9 10h.01M12 10h.01M15 10h.01M18 10h.01M8 14h8"/></svg>
+          <h3>A shortcut on Mac</h3>
+          <p><span class="keys"><kbd>⇧</kbd><kbd>⌘</kbd><kbd>X</kbd></span> in any app, or Services in the right-click menu. You can pick your own keys.</p>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15Z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></svg>
+          <h3>Leave any time</h3>
+          <p>Close the sheet while it’s still working. The translation finishes in the background and a notification brings you back.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- History, sync, and the little things -->
+    <section class="section section-tight" aria-labelledby="history-title">
+      <header class="section-head">
+        <p class="eyebrow">Your history</p>
+        <h2 id="history-title">Every translation, on all your devices</h2>
+      </header>
+      <ul class="trio">
+        <li>
+          <h3>Kept until you delete it</h3>
+          <p>Every translation is saved, with no limit. Search it, open any entry again, or clear it all in one go.</p>
+        </li>
+        <li>
+          <h3>Synced through your iCloud</h3>
+          <p>Look up a word on your Mac and find it later on your iPhone. Add your API key once, and iCloud Keychain brings it to your other devices.</p>
+        </li>
+        <li>
+          <h3>Comfortable to read</h3>
+          <p>Light and dark, adjustable text size, full VoiceOver support, and an interface in 20 languages.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Privacy and the provider -->
+    <section class="privacy" id="privacy" aria-labelledby="privacy-title">
+      <div class="privacy-inner">
+        <div class="privacy-copy">
+          <p class="eyebrow">Private by design</p>
+          <h2 id="privacy-title">Your key. Your privacy.</h2>
+          <p>Choose <strong>Google Gemini</strong>, <strong>Anthropic Claude</strong>, or <strong>OpenAI</strong> and paste your API key. Each request goes straight from your device to that provider. There’s no Action Translation account and no server in between.</p>
+          <ul class="checks">
+            <li>No ads, no analytics, no tracking</li>
+            <li>History stays on your devices and in your own iCloud</li>
+            <li>API keys are kept in iCloud Keychain</li>
+            <li>The text you translate goes only to the provider you chose</li>
+          </ul>
+          <p><a href="{{ '/en/privacy.html' | relative_url }}">Read the Privacy Policy</a></p>
+        </div>
+        <figure class="privacy-shot">
+          <img class="shot" src="{{ '/assets/img/shots/settings.webp' | relative_url }}" width="640" height="1280" loading="lazy"
+               alt="Settings in dark mode: the provider picker with Google, Anthropic, and OpenAI, the API key field, the model, and the iCloud Sync switch.">
+        </figure>
+      </div>
+    </section>
+
+    <!-- Questions -->
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <header class="section-head">
+        <p class="eyebrow">Questions</p>
+        <h2 id="faq-title">Good to know</h2>
+      </header>
+      <details>
+        <summary>Is it free?</summary>
+        <p>The app is free, with no ads and no subscription. Translations are made by the AI provider you choose, and it bills the usage to your account with them. For a word or a sentence, that’s usually a fraction of a cent. If you like the app, you can leave a tip in Settings.</p>
+      </details>
+      <details>
+        <summary>Where do I get an API key?</summary>
+        <p>On your provider’s developer site: Google AI Studio, the Claude Platform, or the OpenAI Platform. Settings in the app links you straight to the right page, and it takes a couple of minutes.</p>
+      </details>
+      <details>
+        <summary>Which languages does it translate?</summary>
+        <p>From practically any language, detected automatically, into any of 20: English, Spanish, French, German, Italian, Portuguese, Dutch, Swedish, Polish, Czech, Greek, Russian, Turkish, Arabic, Hebrew, Hindi, Thai, Chinese, Japanese, and Korean.</p>
+      </details>
+      <details>
+        <summary>Who sees what I translate?</summary>
+        <p>Only the provider you picked, which handles it under its own terms. The developer of Action Translation never receives your text, your history, or your keys.</p>
+      </details>
+      <details>
+        <summary>What do I need?</summary>
+        <p>An iPhone or iPad with iOS 27 or later, or a Mac with macOS 27 or later, and an internet connection. One download covers all three.</p>
+      </details>
+    </section>
+
+    <section class="final" aria-labelledby="final-title">
+      <img src="{{ '/assets/img/icon.png' | relative_url }}" width="96" height="96" alt="">
+      <h2 id="final-title">The next word you don’t know is one tap away</h2>
+      <a class="badge" href="{{ store }}">
+        <img src="{{ '/assets/img/badges/app-store.svg' | relative_url }}" width="168" height="56" alt="Download on the App Store">
+      </a>
+      <p class="cta-note">For iPhone, iPad, and Mac</p>
     </section>
   </main>
 
   <footer class="foot">
+    <div class="foot-row">
+      <a class="brand" href="{{ '/' | relative_url }}">
+        <img src="{{ '/assets/img/icon.png' | relative_url }}" alt="" width="28" height="28">
+        <span>{{ site.title }}</span>
+      </a>
+      <p><a href="{{ '/en/support.html' | relative_url }}">Support</a> · <a href="{{ '/en/privacy.html' | relative_url }}">Privacy Policy</a> · <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a></p>
+    </div>
     <h2 class="section-header">Privacy Policy in your language</h2>
     <ul class="lang-list">
       {%- for l in site.data.languages %}
       <li><a href="{{ '/' | append: l.code | append: '/privacy.html' | relative_url }}" lang="{{ l.code }}" dir="{{ l.dir }}">{{ l.name }}</a></li>
       {%- endfor %}
     </ul>
-    <p>Need help? <a href="{{ '/en/support.html' | relative_url }}">Visit Support</a> or email <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>.</p>
+    <p class="legal-note">Apple, iPhone, iPad, and Mac are trademarks of Apple Inc., registered in the U.S. and other countries. App Store and Mac App Store are service marks of Apple Inc.</p>
   </footer>
-  <script src="{{ '/assets/hero.js' | relative_url }}" defer></script>
+  <script src="{{ '/assets/site.js' | relative_url }}" defer></script>
 </body>
 </html>
