@@ -38,9 +38,11 @@
 
 // A language picked in the menu is remembered: the English root then no longer follows the browser's language.
 document.querySelectorAll("[data-lang]").forEach(function (link) {
-  link.addEventListener("click", function () {
+  function remember() {
     try { localStorage.setItem("lang", link.getAttribute("data-lang")); } catch (e) {}
-  });
+  }
+  link.addEventListener("click", remember);
+  link.addEventListener("auxclick", function (e) { if (e.button === 1) remember(); });  // middle click: a new tab
 });
 
 // The language menu closes on a tap or click anywhere outside it (pointerdown: iOS sends no click for a tap

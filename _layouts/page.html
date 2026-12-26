@@ -1,5 +1,6 @@
 {%- assign page_file = page.name | replace: ".md", ".html" -%}
 {%- assign current = site.data.languages | where: "code", page.lang | first -%}
+{%- if page.lang == "en" %}{% assign home = "/?lang=en" | relative_url %}{% else %}{% assign home = "/" | append: page.lang | append: "/" | relative_url %}{% endif -%}
 <!doctype html>
 <html lang="{{ page.lang }}" dir="{{ current.dir }}">
 <head>
@@ -7,15 +8,27 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ page.title }} – {{ site.title }}</title>
   <meta name="description" content="{{ page.title }} – {{ site.title }}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ site.title }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:title" content="{{ page.title }} – {{ site.title }}">
+  <meta property="og:locale" content="{{ current.locale }}">
+  <meta property="og:image" content="{{ '/assets/img/social.jpg' | absolute_url }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{ site.title }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
   <link rel="icon" href="{{ '/assets/img/icon.png' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   {%- for l in site.data.languages %}
   <link rel="alternate" hreflang="{{ l.code }}" href="{{ '/' | append: l.code | append: '/' | append: page_file | absolute_url }}">
   {%- endfor %}
+  <link rel="alternate" hreflang="x-default" href="{{ '/en/' | append: page_file | absolute_url }}">
 </head>
 <body class="legal">
   <header class="legal-bar">
-    <a class="brand" href="{{ '/' | relative_url }}" dir="ltr">
+    <a class="brand" href="{{ home }}" dir="ltr">
       <img src="{{ '/assets/img/icon.png' | relative_url }}" alt="" width="36" height="36">
       <span>{{ site.title }}</span>
     </a>
@@ -23,7 +36,7 @@
       <summary>{{ current.name }}</summary>
       <ul>
         {%- for l in site.data.languages %}
-        <li><a href="{{ '/' | append: l.code | append: '/' | append: page_file | relative_url }}" lang="{{ l.code }}" dir="{{ l.dir }}" {% if l.code == page.lang %}aria-current="page"{% endif %}>{{ l.name }}</a></li>
+        <li><a href="{{ '/' | append: l.code | append: '/' | append: page_file | relative_url }}" lang="{{ l.code }}" dir="{{ l.dir }}" hreflang="{{ l.code }}" data-lang="{{ l.code }}" {% if l.code == page.lang %}aria-current="page"{% endif %}>{{ l.name }}</a></li>
         {%- endfor %}
       </ul>
     </details>

@@ -9,13 +9,19 @@
   <meta property="og:title" content="{{ page.title }}">
   <meta property="og:description" content="{{ page.description | default: page.title }}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:site_name" content="{{ site.title }}">
+  <meta property="og:image" content="{{ '/assets/img/social.jpg' | absolute_url }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{ site.title }}">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   <link rel="icon" href="{{ '/assets/img/icon.png' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 </head>
 <body class="legal">
   <header class="legal-bar">
-    <a class="brand" href="{{ '/' | relative_url }}">
+    <a class="brand" href="{{ '/?lang=en' | relative_url }}">
       <img src="{{ '/assets/img/icon.png' | relative_url }}" alt="" width="36" height="36">
       <span>{{ site.title }}</span>
     </a>

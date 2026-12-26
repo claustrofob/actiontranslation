@@ -44,4 +44,8 @@ at `/<code>/` (`<code>/index.html`, front matter `layout: landing`, `lang: <code
 - Language: the English root sends a first visit to the version in the browser's language (the first of
   `navigator.languages` the site has; Traditional Chinese stays in English) with an inline script in the head.
   A language picked in the bar's menu is kept in `localStorage` (`lang`) and wins over the browser's;
-  `/<code>/` pages never redirect.
+  `?lang=en` in the address wins over both, and every link to the English root carries it (it works in a new tab
+  and with storage blocked). `/<code>/` pages never redirect.
+- Search and sharing: `sitemap.xml` lists every language version and the articles by itself. The picture for shared
+  links is `assets/img/social.jpg` (1200 × 630: the icon, the name and the English word screen, the same for every language).
+  `/en/` only sends on to the root (`_layouts/redirect.html`).

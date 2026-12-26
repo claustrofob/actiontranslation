@@ -10,7 +10,7 @@ assets/img/badges/<lang>/ (Apple's own, never made by hand). English lives at th
 {%- assign shots = "/assets/img/shots/" | append: lang | append: "/" | relative_url -%}
 {%- assign badges = "/assets/img/badges/" | append: lang | append: "/" | relative_url -%}
 {%- assign demo = "/assets/img/demo/" | relative_url -%}
-{%- if lang == "en" %}{% assign home = "/" | relative_url %}{% else %}{% assign home = "/" | append: lang | append: "/" | relative_url %}{% endif -%}
+{%- if lang == "en" %}{% assign home = "/?lang=en" | relative_url %}{% else %}{% assign home = "/" | append: lang | append: "/" | relative_url %}{% endif -%}
 <!doctype html>
 <html lang="{{ lang }}" dir="{{ current.dir }}">
 <head>
@@ -18,10 +18,17 @@ assets/img/badges/<lang>/ (Apple's own, never made by hand). English lives at th
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ t.title }}</title>
   <meta name="description" content="{{ t.description }}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ site.title }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
   <meta property="og:title" content="{{ t.title }}">
   <meta property="og:description" content="{{ t.og_description }}">
-  <meta property="og:image" content="{{ '/assets/img/icon.png' | absolute_url }}">
-  <meta property="og:locale" content="{{ lang | replace: '-', '_' }}">
+  <meta property="og:image" content="{{ '/assets/img/social.jpg' | absolute_url }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{ site.title }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:locale" content="{{ current.locale }}">
   <meta name="apple-itunes-app" content="app-id=6831944064">
   <meta name="theme-color" content="#f5f3ee" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0e0f12" media="(prefers-color-scheme: dark)">
@@ -29,6 +36,7 @@ assets/img/badges/<lang>/ (Apple's own, never made by hand). English lives at th
   {%- if l.code == "en" %}{% assign href = "/" %}{% else %}{% assign href = "/" | append: l.code | append: "/" %}{% endif %}
   <link rel="alternate" hreflang="{{ l.code }}" href="{{ href | absolute_url }}">
   {%- endfor %}
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
   <link rel="alternate" hreflang="x-default" href="{{ '/' | absolute_url }}">
   <link rel="icon" href="{{ '/assets/img/icon.png' | relative_url }}">
   <link rel="apple-touch-icon" href="{{ '/assets/img/icon.png' | relative_url }}">
@@ -37,12 +45,15 @@ assets/img/badges/<lang>/ (Apple's own, never made by hand). English lives at th
   {%- if lang == "en" %}
   <script>
     // The root is English: a first visit in another of the site's languages goes to that version, before
-    // anything is drawn. A language picked in the menu is remembered and wins over the browser's.
+    // anything is drawn. A language picked in the menu is remembered and wins over the browser's; ?lang= in
+    // the address wins over both, so a link to English works in a new tab and with storage blocked.
     (function () {
       var codes = [{% for l in site.data.languages %}"{{ l.code }}"{% unless forloop.last %}, {% endunless %}{% endfor %}];
       var saved = null;
       try { saved = localStorage.getItem("lang"); } catch (e) {}
       function pick() {
+        var asked = /[?&]lang=([\w-]+)/.exec(location.search);
+        if (asked && codes.indexOf(asked[1]) >= 0) return asked[1];
         if (saved) return codes.indexOf(saved) >= 0 ? saved : "en";
         var wanted = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || "en"];
         var traditional = false;  // Traditional Chinese has no version of its own; a bare "zh" after it means it too
@@ -83,7 +94,7 @@ assets/img/badges/<lang>/ (Apple's own, never made by hand). English lives at th
         <summary aria-label="{{ t.language_label }}: {{ current.name }}">{{ current.name }}</summary>
         <ul>
           {%- for l in site.data.languages %}
-          {%- if l.code == "en" %}{% assign href = "/" %}{% else %}{% assign href = "/" | append: l.code | append: "/" %}{% endif %}
+          {%- if l.code == "en" %}{% assign href = "/?lang=en" %}{% else %}{% assign href = "/" | append: l.code | append: "/" %}{% endif %}
           <li><a href="{{ href | relative_url }}" lang="{{ l.code }}" dir="{{ l.dir }}" hreflang="{{ l.code }}" data-lang="{{ l.code }}"{% if l.code == lang %} aria-current="page"{% endif %}>{{ l.name }}</a></li>
           {%- endfor %}
         </ul>
@@ -320,6 +331,6 @@ assets/img/badges/<lang>/ (Apple's own, never made by hand). English lives at th
     </div>
     <p class="legal-note">{{ t.trademarks }}</p>
   </footer>
-  <script src="{{ '/assets/site.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+  <script src="{{ '/assets/site.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer onerror="document.documentElement.classList.remove('js')"></script>
 </body>
 </html>

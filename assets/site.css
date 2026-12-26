@@ -16,14 +16,12 @@
   /* The system's label colors, a little darker for body text on paper */
   --text: #1c1c1e;
   --muted: rgb(60 60 67 / 0.82);
-  --quiet: rgb(60 60 67 / 0.62);
+  --quiet: rgb(60 60 67 / 0.74);
   --rule: rgb(60 60 67 / 0.16);
   /* Theme.patternInk: the accent, barely there */
   --pattern-ink: rgb(76 70 224 / 0.07);
   --shot-ring: rgb(0 0 0 / 0.08);
   --shot-shadow: rgb(30 28 60 / 0.14);
-  /* Theme.glowColors: the beam around the card while it loads */
-  --beam: conic-gradient(from var(--turn), #5b5bf0, #9b5cf6, #ec4899, #fb923c, transparent 62%, transparent 82%, #5b5bf0);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -43,12 +41,6 @@
   }
 }
 
-@property --turn {
-  syntax: "<angle>";
-  inherits: false;
-  initial-value: 0deg;
-}
-
 * { box-sizing: border-box; }
 
 html { -webkit-text-size-adjust: 100%; }
@@ -66,15 +58,6 @@ img { display: block; max-width: 100%; height: auto; }
 a { color: var(--accent); text-underline-offset: 0.18em; }
 
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
-
-.visually-hidden {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip-path: inset(50%);
-  white-space: nowrap;
-}
 
 .brand {
   display: inline-flex;
@@ -105,7 +88,7 @@ a { color: var(--accent); text-underline-offset: 0.18em; }
   pointer-events: none;
 }
 
-.landing main { overflow-x: clip; }
+.landing main { overflow-x: hidden; overflow-x: clip; }  /* hidden: Safari before 16 */
 
 .skip {
   position: absolute;
@@ -129,10 +112,17 @@ a { color: var(--accent); text-underline-offset: 0.18em; }
   position: sticky;
   top: 0;
   z-index: 5;
-  background: color-mix(in srgb, var(--paper) 78%, transparent);
-  -webkit-backdrop-filter: saturate(1.6) blur(18px);
-  backdrop-filter: saturate(1.6) blur(18px);
+  background: var(--paper);
   border-bottom: 1px solid var(--rule);
+}
+
+/* A plain fallback declaration is not enough: with var() inside, an unknown color-mix() still wins */
+@supports (background: color-mix(in srgb, red 50%, transparent)) {
+  .nav {
+    background: color-mix(in srgb, var(--paper) 78%, transparent);
+    -webkit-backdrop-filter: saturate(1.6) blur(18px);
+    backdrop-filter: saturate(1.6) blur(18px);
+  }
 }
 
 .nav-inner, .hero, .section, .privacy-inner, .final, .foot {
@@ -236,7 +226,7 @@ a { color: var(--accent); text-underline-offset: 0.18em; }
 
 .hero-device img { width: min(22rem, 78vw); }
 
-/* Theme.glowColors, the beam's colors, as soft light behind the phone */
+/* Theme.glowColors as soft light behind the phone */
 .glow {
   position: absolute;
   inset: 12% -18% 8%;
@@ -336,7 +326,8 @@ a { color: var(--accent); text-underline-offset: 0.18em; }
 
 .js .panel + .panel { margin-top: 0; }
 
-.js .panel[hidden] { display: none; }
+/* The second rule holds before site.js has run, so the page doesn't jump when it does */
+.js .panel[hidden], .js .panel + .panel:not(.is-shown) { display: none; }
 
 .js .panel.is-shown .panel-copy, .js .panel.is-shown .shot { animation: rise 0.45s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
 
@@ -348,7 +339,7 @@ a { color: var(--accent); text-underline-offset: 0.18em; }
 
 .panel-copy p { color: var(--muted); }
 
-.panel .landing h3, .panel h3 { font-size: clamp(1.5rem, 2.6vw, 2rem); letter-spacing: -0.02em; }
+.panel h3 { font-size: clamp(1.5rem, 2.6vw, 2rem); letter-spacing: -0.02em; }
 
 /* The input, as in the request card: New York, semibold */
 .typed {
@@ -677,7 +668,7 @@ html:lang(ja) :is(h1, h2, h3) { word-break: auto-phrase; }
    Not the questions: Safari loses track of a <details> on a view timeline and leaves some of them
    invisible. */
 @supports (animation-timeline: view()) {
-  @media (prefers-reduced-motion: no-preference) {
+  @media screen and (prefers-reduced-motion: no-preference) {
     .section-head, .device, .split, .bento li, .trio li, .privacy-inner, .final {
       animation: rise linear both;
       animation-timeline: view();
@@ -686,25 +677,50 @@ html:lang(ja) :is(h1, h2, h3) { word-break: auto-phrase; }
   }
 }
 
-@media (max-width: 900px) {
+@media (max-width: 1023px) {
   .nav-links { display: none; }
   .nav-inner > .lang-menu { margin-inline-start: auto; }
-  .hero, .device-mac, .split, .privacy-inner { grid-template-columns: minmax(0, 1fr); }
+  .split { grid-template-columns: minmax(0, 1fr); }
+  .shot-pair { justify-self: center; }
+}
+
+@media (max-width: 900px) {
+  .hero, .device-mac, .privacy-inner { grid-template-columns: minmax(0, 1fr); }
   .hero { text-align: start; }
   .bento { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .trio { grid-template-columns: minmax(0, 1fr); }
-  .shot-pair, .privacy-shot { justify-self: center; }
+  .privacy-shot { justify-self: center; }
+  .tabs { flex-wrap: wrap; border-radius: 1.75rem; }
+  .tabs button { flex: 1 1 auto; }
 }
 
 @media (max-width: 680px) {
   .panel { grid-template-columns: minmax(0, 1fr); padding-inline: 0.25rem; }
   .panel .shot { justify-self: center; }
-  .tabs { flex-wrap: wrap; border-radius: 1.4rem; }
-  .tabs button { flex: 1 1 auto; min-height: 2.5rem; padding-inline: 0.9rem; font-size: 0.9375rem; }
+  .tabs { border-radius: 1.4rem; }
+  .tabs button { min-height: 2.5rem; padding-inline: 0.9rem; font-size: 0.9375rem; }
   .facts, .bento { grid-template-columns: minmax(0, 1fr); }
   .device-pair { grid-template-columns: minmax(0, 1fr); }
   .shot-pair img { width: calc(50% - 0.5rem); }
   .shot-pair img + img { margin-top: 2.5rem; }
+}
+
+@media (max-width: 380px) {
+  .nav-inner { gap: 0.5rem; }
+  .nav .button-small { padding-inline: 0.75rem; }
+}
+
+/* On paper: no letter pattern or glow, the bar once, the night band in ink on white */
+@media print {
+  .landing::before, .glow { display: none; }
+  .nav { position: static; }
+  .privacy {
+    --text: #1c1c1e;
+    --muted: rgb(60 60 67 / 0.82);
+    --accent: #4c46e0;
+    color-scheme: light;
+    background: none;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

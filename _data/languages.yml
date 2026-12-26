@@ -1,21 +1,22 @@
-# One entry per interface language of the app. `code` is the folder name of the localized pages.
-- { code: en, name: English, dir: ltr }
-- { code: ar, name: "العربية", dir: rtl }
-- { code: cs, name: Čeština, dir: ltr }
-- { code: de, name: Deutsch, dir: ltr }
-- { code: el, name: Ελληνικά, dir: ltr }
-- { code: es, name: Español, dir: ltr }
-- { code: fr, name: Français, dir: ltr }
-- { code: he, name: "עברית", dir: rtl }
-- { code: hi, name: हिन्दी, dir: ltr }
-- { code: it, name: Italiano, dir: ltr }
-- { code: ja, name: 日本語, dir: ltr }
-- { code: ko, name: 한국어, dir: ltr }
-- { code: nl, name: Nederlands, dir: ltr }
-- { code: pl, name: Polski, dir: ltr }
-- { code: pt, name: Português, dir: ltr }
-- { code: ru, name: Русский, dir: ltr }
-- { code: sv, name: Svenska, dir: ltr }
-- { code: th, name: ไทย, dir: ltr }
-- { code: tr, name: Türkçe, dir: ltr }
-- { code: zh-Hans, name: 简体中文, dir: ltr }
+# One entry per interface language of the app. `code` is the folder name of the localized pages,
+# `locale` the language_TERRITORY form that og:locale takes.
+- { code: en, name: English, dir: ltr, locale: en_US }
+- { code: ar, name: "العربية", dir: rtl, locale: ar_AR }
+- { code: cs, name: Čeština, dir: ltr, locale: cs_CZ }
+- { code: de, name: Deutsch, dir: ltr, locale: de_DE }
+- { code: el, name: Ελληνικά, dir: ltr, locale: el_GR }
+- { code: es, name: Español, dir: ltr, locale: es_ES }
+- { code: fr, name: Français, dir: ltr, locale: fr_FR }
+- { code: he, name: "עברית", dir: rtl, locale: he_IL }
+- { code: hi, name: हिन्दी, dir: ltr, locale: hi_IN }
+- { code: it, name: Italiano, dir: ltr, locale: it_IT }
+- { code: ja, name: 日本語, dir: ltr, locale: ja_JP }
+- { code: ko, name: 한국어, dir: ltr, locale: ko_KR }
+- { code: nl, name: Nederlands, dir: ltr, locale: nl_NL }
+- { code: pl, name: Polski, dir: ltr, locale: pl_PL }
+- { code: pt, name: Português, dir: ltr, locale: pt_BR }
+- { code: ru, name: Русский, dir: ltr, locale: ru_RU }
+- { code: sv, name: Svenska, dir: ltr, locale: sv_SE }
+- { code: th, name: ไทย, dir: ltr, locale: th_TH }
+- { code: tr, name: Türkçe, dir: ltr, locale: tr_TR }
+- { code: zh-Hans, name: 简体中文, dir: ltr, locale: zh_CN }
