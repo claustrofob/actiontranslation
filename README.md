@@ -3,7 +3,7 @@
 ## models.json
 
 The model the app uses for each provider, with its prices, served at
-`https://claustrofob.github.io/actiontranslation/models.json`. One model per provider: the app picks
+`https://actiontranslation.app/models.json`. One model per provider: the app picks
 it, the user only picks the provider.
 
 - `providers` is keyed by the provider's ID in the app: `google`, `anthropic`, `openai`.

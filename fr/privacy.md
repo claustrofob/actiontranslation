@@ -6,7 +6,7 @@ title: Politique de confidentialité
 
 # Politique de confidentialité
 
-Dernière mise à jour : 24 décembre 2026
+Dernière mise à jour : 30 décembre 2026
 
 Action Translation est une app pour iPhone, iPad et Mac qui traduit du texte à l’aide du fournisseur d’IA de votre choix. Cette politique explique ce qu’il advient de vos données lorsque vous l’utilisez.
 
@@ -76,9 +76,9 @@ Apple gère les téléchargements sur l’App Store selon sa propre politique de
 
 Les pourboires des Réglages sont des achats intégrés facultatifs. Apple traite le paiement selon ses propres conditions ; le développeur ne reçoit aucune donnée de paiement et le pourboire ne débloque rien. Pour cesser de proposer des pourboires une fois que vous en avez laissé un, l’app consulte, sur votre appareil, votre historique d’achats sur l’App Store.
 
-Ce site web est hébergé sur GitHub Pages, et GitHub peut enregistrer les adresses IP des visiteurs. Le site lui-même n’utilise ni cookies ni outils d’analyse.
+Le serveur qui héberge actiontranslation.app ne conserve pas les adresses IP des visiteurs. Le site lui-même n’utilise ni cookies ni outils d’analyse.
 
-Chaque fois que vous ouvrez l’app ou l’une de ses extensions, elle télécharge depuis ce site la liste des modèles d’IA qu’elle utilise. Cette requête ne contient ni le texte que vous traduisez ni aucune donnée personnelle, mais, comme pour toute visite d’un site, GitHub peut enregistrer votre adresse IP.
+Chaque fois que vous ouvrez l’app ou l’une de ses extensions, elle télécharge depuis ce site la liste des modèles d’IA qu’elle utilise. Cette requête ne contient ni le texte que vous traduisez ni aucune donnée personnelle, et votre adresse IP n’est pas conservée.
 
 ## Enfants
 

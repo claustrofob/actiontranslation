@@ -6,7 +6,7 @@ title: Zásady ochrany osobních údajů
 
 # Zásady ochrany osobních údajů
 
-Poslední aktualizace: 24. prosince 2026
+Poslední aktualizace: 30. prosince 2026
 
 Action Translation je aplikace pro iPhone, iPad a Mac, která překládá text pomocí poskytovatele AI podle vašeho výběru. Tyto zásady vysvětlují, co se při používání aplikace děje s vašimi údaji.
 
@@ -76,9 +76,9 @@ Stahování z App Storu zajišťuje Apple podle vlastních zásad ochrany osobn�
 
 Spropitné v Nastavení je dobrovolný nákup v aplikaci. Platbu zpracovává Apple podle vlastních podmínek; vývojář nedostává žádné platební údaje a spropitné nic neodemyká. Aby aplikace přestala spropitné nabízet, jakmile ho dáte, kontroluje ve vašem zařízení vaši historii nákupů v App Storu.
 
-Tento web je hostován na GitHub Pages a GitHub může zaznamenávat IP adresy návštěvníků. Samotný web nepoužívá cookies ani analytiku.
+Server, na kterém běží actiontranslation.app, neukládá IP adresy návštěvníků. Samotný web nepoužívá cookies ani analytiku.
 
-Pokaždé, když otevřete aplikaci nebo některé z jejích rozšíření, stáhne z tohoto webu seznam modelů AI, které používá. Požadavek neobsahuje text, který překládáte, ani žádné osobní údaje, ale jako při každé návštěvě webu může GitHub zaznamenat vaši IP adresu.
+Pokaždé, když otevřete aplikaci nebo některé z jejích rozšíření, stáhne z tohoto webu seznam modelů AI, které používá. Požadavek neobsahuje text, který překládáte, ani žádné osobní údaje a vaše IP adresa se neukládá.
 
 ## Děti
 

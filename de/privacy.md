@@ -6,7 +6,7 @@ title: Datenschutzerklärung
 
 # Datenschutzerklärung
 
-Zuletzt aktualisiert: 24. Dezember 2026
+Zuletzt aktualisiert: 30. Dezember 2026
 
 Action Translation ist eine App für iPhone, iPad und Mac, die Text mit einem KI-Anbieter deiner Wahl übersetzt. Diese Erklärung beschreibt, was mit deinen Daten geschieht, wenn du die App verwendest.
 
@@ -76,9 +76,9 @@ Apple wickelt Downloads aus dem App Store nach seiner eigenen Datenschutzrichtli
 
 Trinkgelder in den Einstellungen sind freiwillige In-App-Käufe. Apple wickelt die Zahlung nach eigenen Bedingungen ab; der Entwickler erhält keine Zahlungsdaten, und ein Trinkgeld schaltet nichts frei. Damit die App keine Trinkgelder mehr anbietet, nachdem du eines gegeben hast, prüft sie auf deinem Gerät deinen App Store-Kaufverlauf.
 
-Diese Website wird auf GitHub Pages gehostet, und GitHub kann die IP-Adressen von Besuchern protokollieren. Die Website selbst verwendet keine Cookies oder Analysen.
+Der Server, auf dem actiontranslation.app gehostet wird, speichert keine IP-Adressen von Besuchern. Die Website selbst verwendet keine Cookies oder Analysen.
 
-Jedes Mal, wenn du die App oder eine ihrer Erweiterungen öffnest, lädt sie die Liste der verwendeten KI-Modelle von dieser Website. Die Anfrage enthält weder Text, den du übersetzt, noch personenbezogene Daten, aber wie bei jedem Websitebesuch kann GitHub deine IP-Adresse protokollieren.
+Jedes Mal, wenn du die App oder eine ihrer Erweiterungen öffnest, lädt sie die Liste der verwendeten KI-Modelle von dieser Website. Die Anfrage enthält weder Text, den du übersetzt, noch personenbezogene Daten, und deine IP-Adresse wird nicht gespeichert.
 
 ## Kinder
 

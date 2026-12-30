@@ -6,7 +6,7 @@ title: Privacy Policy
 
 # Privacy Policy
 
-Last updated: December 24, 2026
+Last updated: December 30, 2026
 
 Action Translation is an app for iPhone, iPad, and Mac that translates text using an AI provider you choose. This policy explains what happens to your data when you use it.
 
@@ -76,9 +76,9 @@ Apple handles App Store downloads under its own privacy policy. If you choose to
 
 Tips in Settings are optional in-app purchases. Apple handles the payment under its own terms; the developer receives no payment details, and a tip unlocks nothing. So that it stops offering tips once you have left one, the app checks your App Store purchase history on your device.
 
-This website is hosted on GitHub Pages, and GitHub may log visitors' IP addresses. The website itself uses no cookies or analytics.
+The server that hosts actiontranslation.app does not store visitors' IP addresses. The website itself uses no cookies or analytics.
 
-Each time you open the app or one of its extensions, it downloads the list of AI models it uses from this website. The request contains no text you translate and no personal data, but as with any website visit, GitHub may log your IP address.
+Each time you open the app or one of its extensions, it downloads the list of AI models it uses from this website. The request contains no text you translate and no personal data, and your IP address is not stored.
 
 ## Children
 

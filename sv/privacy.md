@@ -6,7 +6,7 @@ title: Integritetspolicy
 
 # Integritetspolicy
 
-Senast uppdaterad: 24 december 2026
+Senast uppdaterad: 30 december 2026
 
 Action Translation är en app för iPhone, iPad och Mac som översätter text med den AI-leverantör du väljer. Den här policyn förklarar vad som händer med dina data när du använder appen.
 
@@ -76,9 +76,9 @@ Apple hanterar nedladdningar från App Store enligt sin egen integritetspolicy. 
 
 Dricks i Inställningar är frivilliga köp inuti appen. Apple hanterar betalningen enligt sina egna villkor; utvecklaren får inga betalningsuppgifter och dricks låser inte upp något. För att appen ska sluta föreslå dricks när du väl har gett dricks kontrollerar den din köphistorik i App Store på din enhet.
 
-Den här webbplatsen finns på GitHub Pages, och GitHub kan logga besökares IP-adresser. Webbplatsen använder inga egna cookies eller analysverktyg.
+Servern som actiontranslation.app finns på lagrar inte besökares IP-adresser. Webbplatsen använder inga egna cookies eller analysverktyg.
 
-Varje gång du öppnar appen eller något av dess tillägg hämtar den listan över AI-modeller som den använder från den här webbplatsen. Begäran innehåller ingen text som du översätter och inga personuppgifter, men som vid alla webbplatsbesök kan GitHub logga din IP-adress.
+Varje gång du öppnar appen eller något av dess tillägg hämtar den listan över AI-modeller som den använder från den här webbplatsen. Begäran innehåller ingen text som du översätter och inga personuppgifter, och din IP-adress lagras inte.
 
 ## Barn
 

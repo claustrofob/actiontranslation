@@ -6,7 +6,7 @@ title: Informativa sulla privacy
 
 # Informativa sulla privacy
 
-Ultimo aggiornamento: 24 dicembre 2026
+Ultimo aggiornamento: 30 dicembre 2026
 
 Action Translation è un’app per iPhone, iPad e Mac che traduce il testo con il fornitore di IA che scegli. Questa informativa spiega cosa succede ai tuoi dati quando la usi.
 
@@ -76,9 +76,9 @@ Apple gestisce i download dall’App Store secondo la propria informativa sulla 
 
 Le mance nelle Impostazioni sono acquisti in-app facoltativi. Apple gestisce il pagamento secondo i propri termini; lo sviluppatore non riceve dati di pagamento e la mancia non sblocca nulla. Per smettere di proporre mance dopo che ne hai lasciata una, l’app controlla sul tuo dispositivo la cronologia degli acquisti dell’App Store.
 
-Questo sito web è ospitato su GitHub Pages e GitHub può registrare gli indirizzi IP dei visitatori. Il sito stesso non usa cookie né strumenti di analisi.
+Il server che ospita actiontranslation.app non conserva gli indirizzi IP dei visitatori. Il sito stesso non usa cookie né strumenti di analisi.
 
-Ogni volta che apri l’app o una delle sue estensioni, scarica da questo sito l’elenco dei modelli di IA che utilizza. La richiesta non contiene il testo che traduci né dati personali, ma, come per qualsiasi visita a un sito, GitHub può registrare il tuo indirizzo IP.
+Ogni volta che apri l’app o una delle sue estensioni, scarica da questo sito l’elenco dei modelli di IA che utilizza. La richiesta non contiene il testo che traduci né dati personali, e il tuo indirizzo IP non viene conservato.
 
 ## Minori
 

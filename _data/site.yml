@@ -1,0 +1,3 @@
+# The site's own address: canonical, hreflang, sharing and sitemap links use it on every copy of the site,
+# so that search engines take actiontranslation.app for the original and not the copy on GitHub Pages.
+url: https://actiontranslation.app

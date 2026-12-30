@@ -7,12 +7,12 @@
 {%- for l in site.data.languages %}
 {%- if file == "" and l.code == "en" %}{% assign loc = "/" %}{% else %}{% assign loc = "/" | append: l.code | append: "/" | append: file %}{% endif %}
   <url>
-    <loc>{{ loc | absolute_url }}</loc>
+    <loc>{{ loc | prepend: site.data.site.url }}</loc>
     {%- for a in site.data.languages %}
     {%- if file == "" and a.code == "en" %}{% assign href = "/" %}{% else %}{% assign href = "/" | append: a.code | append: "/" | append: file %}{% endif %}
-    <xhtml:link rel="alternate" hreflang="{{ a.code }}" href="{{ href | absolute_url }}"/>
+    <xhtml:link rel="alternate" hreflang="{{ a.code }}" href="{{ href | prepend: site.data.site.url }}"/>
     {%- if a.code == "en" %}
-    <xhtml:link rel="alternate" hreflang="x-default" href="{{ href | absolute_url }}"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="{{ href | prepend: site.data.site.url }}"/>
     {%- endif %}
     {%- endfor %}
   </url>
@@ -21,7 +21,7 @@
 {%- for p in site.pages %}
 {%- if p.layout == "article" %}
   <url>
-    <loc>{{ p.url | absolute_url }}</loc>
+    <loc>{{ p.url | prepend: site.data.site.url }}</loc>
   </url>
 {%- endif %}
 {%- endfor %}

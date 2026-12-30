@@ -6,7 +6,7 @@ title: Gizlilik Politikası
 
 # Gizlilik Politikası
 
-Son güncelleme: 24 Aralık 2026
+Son güncelleme: 30 Aralık 2026
 
 Action Translation, metinleri seçtiğiniz yapay zekâ sağlayıcısıyla çeviren bir iPhone, iPad ve Mac uygulamasıdır. Bu politika, uygulamayı kullandığınızda verilerinize ne olduğunu açıklar.
 
@@ -76,9 +76,9 @@ App Store indirmeleri, Apple tarafından kendi gizlilik politikası kapsamında 
 
 Ayarlar'daki bahşişler isteğe bağlı uygulama içi satın alımlardır. Ödemeyi Apple kendi koşullarına göre işler; geliştirici hiçbir ödeme bilgisi almaz ve bahşiş hiçbir şeyin kilidini açmaz. Bahşiş bıraktıktan sonra bahşiş önermeyi bırakabilmesi için uygulama, cihazınızda App Store satın alma geçmişinizi kontrol eder.
 
-Bu web sitesi GitHub Pages'te barındırılır ve GitHub ziyaretçilerin IP adreslerini kaydedebilir. Web sitesinin kendisi çerez veya analiz kullanmaz.
+actiontranslation.app sitesini barındıran sunucu, ziyaretçilerin IP adreslerini saklamaz. Web sitesinin kendisi çerez veya analiz kullanmaz.
 
-Uygulamayı veya uzantılarından birini her açtığınızda uygulama, kullandığı yapay zekâ modellerinin listesini bu web sitesinden indirir. Bu istek çevirdiğiniz metni veya kişisel veri içermez; ancak her web sitesi ziyaretinde olduğu gibi GitHub IP adresinizi kaydedebilir.
+Uygulamayı veya uzantılarından birini her açtığınızda uygulama, kullandığı yapay zekâ modellerinin listesini bu web sitesinden indirir. Bu istek çevirdiğiniz metni veya kişisel veri içermez; IP adresiniz de saklanmaz.
 
 ## Çocuklar
 

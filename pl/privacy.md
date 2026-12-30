@@ -6,7 +6,7 @@ title: Polityka prywatności
 
 # Polityka prywatności
 
-Ostatnia aktualizacja: 24 grudnia 2026 r.
+Ostatnia aktualizacja: 30 grudnia 2026 r.
 
 Action Translation to aplikacja na iPhone’a, iPada i Maca, która tłumaczy tekst za pomocą wybranego przez Ciebie dostawcy AI. Niniejsza polityka wyjaśnia, co dzieje się z Twoimi danymi podczas korzystania z aplikacji.
 
@@ -76,9 +76,9 @@ Pobieraniem z App Store zajmuje się Apple zgodnie z własną polityką prywatno
 
 Napiwki w Ustawieniach to dobrowolne zakupy w aplikacji. Płatność obsługuje Apple na własnych warunkach; twórca nie otrzymuje danych płatniczych, a napiwek niczego nie odblokowuje. Aby przestać proponować napiwki, gdy już jakiś zostawisz, aplikacja sprawdza na Twoim urządzeniu historię zakupów w App Store.
 
-Ta strona jest hostowana w serwisie GitHub Pages, a GitHub może rejestrować adresy IP odwiedzających. Sama strona nie używa plików cookie ani analityki.
+Serwer, na którym działa actiontranslation.app, nie przechowuje adresów IP odwiedzających. Sama strona nie używa plików cookie ani analityki.
 
-Za każdym razem, gdy otwierasz aplikację lub jedno z jej rozszerzeń, pobiera ona z tej strony listę używanych modeli AI. Żądanie nie zawiera tłumaczonego tekstu ani danych osobowych, ale jak przy każdej wizycie na stronie GitHub może zapisać Twój adres IP.
+Za każdym razem, gdy otwierasz aplikację lub jedno z jej rozszerzeń, pobiera ona z tej strony listę używanych modeli AI. Żądanie nie zawiera tłumaczonego tekstu ani danych osobowych, a Twój adres IP nie jest przechowywany.
 
 ## Dzieci
 

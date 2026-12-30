@@ -6,7 +6,7 @@ title: Privacybeleid
 
 # Privacybeleid
 
-Laatst bijgewerkt: 24 december 2026
+Laatst bijgewerkt: 30 december 2026
 
 Action Translation is een app voor iPhone, iPad en Mac die tekst vertaalt met de AI-aanbieder die jij kiest. Dit beleid legt uit wat er met je gegevens gebeurt wanneer je de app gebruikt.
 
@@ -76,9 +76,9 @@ Apple verwerkt downloads uit de App Store volgens zijn eigen privacybeleid. Als 
 
 Fooien in Instellingen zijn optionele in-app-aankopen. Apple handelt de betaling af volgens de eigen voorwaarden; de ontwikkelaar ontvangt geen betaalgegevens en een fooi ontgrendelt niets. Om geen fooi meer aan te bieden zodra je er een hebt gegeven, controleert de app op je apparaat je aankoopgeschiedenis in de App Store.
 
-Deze website wordt gehost op GitHub Pages, en GitHub kan de IP-adressen van bezoekers registreren. De website zelf gebruikt geen cookies of analyses.
+De server waarop actiontranslation.app wordt gehost, slaat geen IP-adressen van bezoekers op. De website zelf gebruikt geen cookies of analyses.
 
-Telkens als je de app of een van de extensies ervan opent, downloadt hij de lijst met AI-modellen die hij gebruikt van deze website. Het verzoek bevat geen tekst die je vertaalt en geen persoonsgegevens, maar zoals bij elk websitebezoek kan GitHub je IP-adres vastleggen.
+Telkens als je de app of een van de extensies ervan opent, downloadt hij de lijst met AI-modellen die hij gebruikt van deze website. Het verzoek bevat geen tekst die je vertaalt en geen persoonsgegevens, en je IP-adres wordt niet opgeslagen.
 
 ## Kinderen
 
