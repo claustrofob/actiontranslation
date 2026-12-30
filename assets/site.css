@@ -272,6 +272,66 @@ a { color: var(--accent); text-underline-offset: 0.18em; }
 /* Screens in their frames: the frame is in the picture, so only a soft shadow is added */
 .shot { filter: drop-shadow(0 22px 40px var(--shot-shadow)); }
 
+/* Why: two cards with what's missing, and the app under them in the accent color */
+
+.section-why { padding-bottom: 0; }
+
+.why {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.why > li {
+  padding: clamp(1.5rem, 3vw, 2.25rem);
+  border-radius: 1.5rem;
+  background: var(--surface);
+  box-shadow: 0 1px 0 var(--shot-ring);
+}
+
+.why h3 { font-size: clamp(1.375rem, 2.2vw, 1.625rem); }
+
+.why p { margin: 0; color: var(--muted); }
+
+.why .crosses, .why .checks { margin: 1.25rem 0 0; font-size: 1rem; line-height: 1.5; }
+
+.why .why-app {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr);
+  align-items: center;
+  gap: 1.25rem clamp(1.5rem, 5vw, 4rem);
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.why .why-app p { color: inherit; }
+
+.why .why-app .checks { margin: 0; }
+
+.why .why-app .checks li::before { background-color: #fff; }
+
+.crosses { padding: 0; list-style: none; }
+
+.crosses li { position: relative; margin-block: 0.7rem; padding-inline-start: 2rem; }
+
+.crosses li::before, .crosses li::after {
+  content: "";
+  position: absolute;
+  inset-inline-start: 0.15rem;
+  top: 0.7em;
+  width: 0.85rem;
+  height: 2px;
+  border-radius: 1px;
+  background: var(--quiet);
+  transform: rotate(45deg);
+}
+
+.crosses li::after { transform: rotate(-45deg); }
+
 /* Kinds of answers */
 
 .answers {
@@ -683,7 +743,7 @@ html:lang(ja) :is(h1, h2, h3) { word-break: auto-phrase; }
   .hero, .device-mac, .privacy-inner { grid-template-columns: minmax(0, 1fr); }
   .hero { text-align: start; }
   .bento { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .trio { grid-template-columns: minmax(0, 1fr); }
+  .trio, .why, .why .why-app { grid-template-columns: minmax(0, 1fr); }
   .privacy-shot { justify-self: center; }
   .tabs { flex-wrap: wrap; border-radius: 1.75rem; }
   .tabs button { flex: 1 1 auto; }

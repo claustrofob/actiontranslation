@@ -132,6 +132,30 @@ assets/img/badges/<lang>/ (Apple's own, never made by hand). English lives at th
       </figure>
     </section>
 
+    <!-- Why: what dictionaries and AI chats lack, and the app that has both halves -->
+    <section class="section section-why" id="why" aria-labelledby="why-title">
+      <header class="section-head">
+        <p class="eyebrow">{{ t.why_eyebrow }}</p>
+        <h2 id="why-title">{{ t.why_title }}</h2>
+        <p>{{ t.why_lede }}</p>
+      </header>
+      <ul class="why">
+        {%- for w in t.why %}
+        <li class="why-{{ w.id }}">
+          <div>
+            <h3>{{ w.title }}</h3>
+            <p>{{ w.text }}</p>
+          </div>
+          <ul class="{% if w.id == "app" %}checks{% else %}crosses{% endif %}">
+            {%- for p in w.points %}
+            <li>{{ p }}</li>
+            {%- endfor %}
+          </ul>
+        </li>
+        {%- endfor %}
+      </ul>
+    </section>
+
     <!-- How it translates: one tab per kind of answer, each with the real screen -->
     <section class="section" id="answers" aria-labelledby="answers-title">
       <header class="section-head">

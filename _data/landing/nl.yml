@@ -4,9 +4,9 @@
 # The panels follow the screenshots of the Dutch UI-test fixture
 # (TranscriptorUITests/Fixtures/nl.json in the app): the same input, the same answer.
 
-title: "Action Translation: elke tekst, het juiste antwoord"
-description: "Vertaal vanuit elke app op iPhone, iPad en Mac. Een woord krijgt een woordenboekartikel, een uitdrukking haar echte betekenis, een tekst een natuurlijke vertaling. Eén veld, geen instellingen."
-og_description: "Vertaal vanuit elke app op iPhone, iPad en Mac. Eén veld, geen instellingen: de app snapt zelf wat je nodig hebt."
+title: "Action Translation: vertalen vanuit elke app"
+description: "Vertaal vanuit elke app op iPhone, iPad en Mac. Bij een woord krijg je het woordenboekartikel, bij een uitdrukking de betekenis en bij een hele tekst een natuurlijke vertaling."
+og_description: "Vertaal vanuit elke app op iPhone, iPad en Mac. Zoek een woord, een uitdrukking of een hele pagina op terwijl je gewoon blijft lezen."
 
 skip: "Naar de inhoud"
 nav_label: "Onderdelen"
@@ -21,8 +21,8 @@ badge_alt: "Download in de App Store"
 mac_badge_alt: "Download in de Mac App Store"
 
 hero_eyebrow: "Voor iPhone, iPad en Mac"
-hero_title: 'Elke tekst.<br><span class="accent-text">Het juiste antwoord.</span>'
-hero_lede: "Selecteer een woord, een zin of een hele pagina in welke app dan ook en tik op Vertaal. Je krijgt precies wat je nodig hebt: bij een woord een woordenboekartikel, bij een uitdrukking de echte betekenis, bij een tekst een natuurlijke vertaling. Geen modi, geen instellingen."
+hero_title: 'Vertaal<br><span class="accent-text">waar je leest</span>'
+hero_lede: "Selecteer een woord, een zin of een hele pagina in welke app dan ook en tik op Vertaal. Bij een woord zie je het woordenboekartikel, bij een uitdrukking wat ermee bedoeld wordt en bij een langere tekst een vertaling die natuurlijk leest."
 hero_note: "Gratis, zonder advertenties, zonder abonnement. Werkt met je eigen sleutel voor Gemini, Claude of OpenAI."
 kinds_label: "Wat je terugkrijgt"
 kinds:
@@ -33,9 +33,39 @@ kinds:
   - "Samenvattingen in gewone taal"
 hero_demo_alt: "Op iPhone: in Alice in Wonderland in Safari is het woord ‘peeped’ geselecteerd en met Vertaal naar het Spaans vertaald. Het antwoord schuift omhoog over de pagina; later opent een melding de app met het volledige woordenboekartikel."
 
+why_eyebrow: "Waarom deze app"
+why_title: "Een woordenboek is niet genoeg en een AI-chat is gedoe"
+why_lede: "Je wilt gewoon weten wat een woord betekent. Daar zou je geen foutloze spelling of doordachte prompt voor nodig moeten hebben."
+why:
+  - id: dictionary
+    title: "Een gewoon woordenboek"
+    text: "Prima, zolang je het woord goed spelt en het er ook echt in staat."
+    points:
+      - "Eén typefout en het vindt niets meer"
+      - "Vaak krijg je een paar betekenissen en nauwelijks voorbeelden"
+      - "Uitdrukkingen vertaalt het letterlijk, als het ze al kent"
+      - "Je moet zelf aangeven uit welke taal je vertaalt"
+      - "Bij een hele zin heb je er niets aan"
+  - id: chat
+    title: "Een AI-chat"
+    text: "Kan dit allemaal, maar is onhandig als woordenboek."
+    points:
+      - "Je moet eerst een goede prompt bedenken of een skill instellen"
+      - "De ene keer krijg je één regel terug, de andere keer een heel opstel"
+      - "De vertaling van vorige week zit ergens tussen je andere chats"
+      - "Je kopieert de tekst, wisselt van app, plakt hem en gaat dan weer terug naar wat je las"
+  - id: app
+    title: "Action Translation"
+    text: "AI doet het vertalen en jij gebruikt het als een woordenboek."
+    points:
+      - "Kan overweg met typefouten en uitdrukkingen, en ziet zelf welke taal het is"
+      - "De prompts zijn al geschreven, je hoeft alleen je tekst in te voeren"
+      - "Al je vertalingen staan bij elkaar en je kunt erin zoeken"
+      - "Je selecteert tekst, tikt op Vertaal en het antwoord opent gewoon boven de pagina"
+
 answers_eyebrow: "Zo vertaalt het"
-answers_title: "Eén veld. De rest regelt de app."
-answers_lede: "Geen schakelaar tussen woordenboek en vertaler, en geen taal die je eerst moet kiezen. Typ of plak wat je wilt: Action Translation kijkt wat het is en antwoordt zoals een goede leraar dat zou doen."
+answers_title: "Typ gewoon iets, de app weet wat je nodig hebt"
+answers_lede: "Je hoeft niet te wisselen tussen een woordenboek en een vertaler en ook niet eerst een taal te kiezen. Typ of plak wat je wilt, dan kijkt Action Translation wat het is en krijg je een antwoord dat daarbij past."
 tabs_label: "Soorten antwoorden"
 you_type: "Jij typt"
 # id: fixed (word, idiom, text, define, summary). input_lang: the input's language code, for its lang attribute.
@@ -44,36 +74,36 @@ panels:
     tab: "Een woord"
     input: "manzana"
     input_lang: es
-    title: "Een woord krijgt een woordenboekartikel"
+    title: "Een volledig woordenboekartikel"
     text: "De grondvorm, de woordsoort en alle gangbare betekenissen: ‘appel’, maar ook ‘huizenblok’. Bij elke betekenis krijg je echte voorbeeldzinnen in beide talen, zodat je ziet hoe het woord echt wordt gebruikt."
     alt: "Een woordenboekartikel voor het Spaanse woord manzana: zelfstandig naamwoord, vrouwelijk; 1. appel, 2. huizenblok; vijf voorbeeldzinnen met vertaling."
   - id: idiom
     tab: "Een uitdrukking"
     input: "tomar el pelo"
     input_lang: es
-    title: "Een uitdrukking krijgt haar echte betekenis"
+    title: "Wat er echt mee bedoeld wordt"
     text: "Letterlijk staat er ‘iemand het haar nemen’. Wat mensen echt bedoelen is ‘iemand in de maling nemen’, en soms ‘iemand afzetten’. Je krijgt ze allebei, met voorbeelden bij elk."
     alt: "De Spaanse uitdrukking tomar el pelo uitgelegd: letterlijk iemand het haar nemen; 1. iemand in de maling nemen, voor de gek houden; 2. iemand afzetten, oplichten; met voorbeelden."
   - id: text
     tab: "Een hele tekst"
     input: "Bonjour ! Je voulais vous remercier pour votre accueil chaleureux…"
     input_lang: fr
-    title: "Een tekst krijgt een natuurlijke vertaling"
-    text: "Eén nauwkeurige vertaling die leest alsof een mens hem schreef, geen lijst met opties. De taal wordt voor je herkend en tikfouten worden verbeterd voordat er iets wordt vertaald."
+    title: "Een vertaling die lekker leest"
+    text: "Je krijgt één nauwkeurige vertaling die leest alsof een mens hem schreef. De app herkent zelf de taal en haalt tikfouten eruit voordat hij vertaalt."
     alt: "Een Frans bedankbriefje, herkend als Frans en vertaald in natuurlijk Nederlands."
   - id: define
     tab: "Je eigen taal"
     input: "gezellig"
     input_lang: nl
-    title: "Je eigen taal krijgt een definitie"
-    text: "Typ een woord in een taal die je al spreekt, zoals ‘gezellig’, en de app wordt een woordenboek van je eigen taal: wat het woord betekent, waar het vandaan komt en hoe mensen het gebruiken."
+    title: "Een woordenboek van je eigen taal"
+    text: "Typ een woord uit je eigen taal, zoals ‘gezellig’, en je leest wat het betekent, waar het vandaan komt en hoe mensen het gebruiken."
     alt: "Het Nederlandse woord gezellig uitgelegd in het Nederlands: aangenaam, knus en sfeervol, vooral door het samenzijn met anderen; prettig in de omgang; geldt als typisch Nederlands; met voorbeelden."
   - id: summary
     tab: "Kleine lettertjes"
     input: "De huurder vrijwaart de verhuurder voor alle aanspraken van derden…"
     input_lang: nl
-    title: "Kleine lettertjes in gewone taal"
-    text: "Een contractclausule, vakjargon, een taaie alinea: tekst in je eigen taal komt eenvoudig uitgelegd terug, in een zin of twee."
+    title: "Hetzelfde, maar dan in gewone taal"
+    text: "Plak een contractclausule of een alinea vol vakjargon, en de app legt in een zin of twee uit wat er staat."
     alt: "Een huurclausule uitgelegd in gewoon Nederlands: eisen anderen geld vanwege het gebruik van de woning, dan betaalt de huurder en niet de verhuurder, behalve bij opzet of grove nalatigheid van de verhuurder."
 facts:
   - title: "Vanuit elke taal"
@@ -84,21 +114,21 @@ facts:
     text: "Ook een verkeerd gespeld woord krijgt het juiste antwoord."
 
 devices_eyebrow: "Ontworpen voor elk apparaat"
-devices_title: "Thuis op elk scherm"
-devices_lede: "Niet één lay-out die overal op wordt uitgerekt. Elke versie is gebouwd rond de manier waarop jij dat apparaat gebruikt."
+devices_title: "Op Mac, iPhone en iPad"
+devices_lede: "De app ziet er op elk apparaat een beetje anders uit en werkt ook net anders, omdat jij ze ook anders gebruikt."
 mac_title: "Mac"
 mac_text: 'Selecteer tekst in welke app dan ook en druk op <span class="keys" dir="ltr"><kbd>⇧</kbd><kbd>⌘</kbd><kbd>X</kbd></span>. Het antwoord verschijnt in een smal venster naast wat je aan het lezen bent, met je geschiedenis meteen in hetzelfde venster.'
 mac_alt: "Op een Mac: in een Chrome-venster is een woord geselecteerd, Shift-Command-X wordt ingedrukt en het Action Translation-venster ernaast vertaalt het woord, met de recente geschiedenis eronder."
 iphone_title: "iPhone"
-iphone_text: "Tik in het menu op Vertaal en het antwoord schuift omhoog over de pagina. Haast? Sluit het gewoon. Een melding laat je weten wanneer het klaar is."
+iphone_text: "Tik in het menu op Vertaal en het antwoord schuift over de pagina omhoog. Heb je haast, sluit het dan gewoon. Je krijgt een melding zodra het klaar is."
 iphone_alt: "Op iPhone: met Vertaal in het tekstmenu schuift het antwoord omhoog over Safari; een melding opent de app."
 ipad_title: "iPad"
 ipad_text: "Het antwoord opent in een popover vlak naast het woord. Wil je meer zien? Haal de app erbij met Slide Over."
 ipad_alt: "Op iPad: de vertaling opent in een popover naast het geselecteerde woord; daarna schuift de app via Slide Over in beeld met de hele geschiedenis."
 
-anywhere_eyebrow: "Altijd binnen handbereik"
+anywhere_eyebrow: "In elke app"
 anywhere_title: "Vertalen zonder weg te gaan uit wat je leest"
-anywhere_lede: "Niet kopiëren, niet plakken, niet van app wisselen. Action Translation zit op de plekken waar je toch al naartoe gaat."
+anywhere_lede: "Je hoeft geen tekst te kopiëren en niet van app te wisselen. Je kunt Action Translation op verschillende manieren openen, dus kies wat jou het beste uitkomt."
 steps:
   - "Maak Action Translation je vertaalapp: Instellingen, dan Standaardapps."
   - "Selecteer tekst in Safari, Mail, een boek of een andere app en tik op Vertaal."
@@ -127,7 +157,7 @@ ways:
     text: "Sluit het paneel terwijl het nog bezig is. De vertaling wordt op de achtergrond afgemaakt en een melding brengt je terug."
 
 history_eyebrow: "Je geschiedenis"
-history_title: "Elke vertaling, op al je apparaten"
+history_title: "Je vertalingen op al je apparaten"
 history:
   - title: "Bewaard tot je het wist"
     text: "Elke vertaling wordt bewaard, zonder limiet. Doorzoek je geschiedenis, open elk item opnieuw of wis alles in één keer."
@@ -136,9 +166,9 @@ history:
   - title: "Prettig om te lezen"
     text: "Licht en donker, instelbare tekstgrootte, volledige ondersteuning voor VoiceOver en een interface in 20 talen."
 
-privacy_eyebrow: "Privacy als uitgangspunt"
-privacy_title: "Jouw sleutel. Jouw privacy."
-privacy_text: "Kies <strong>Google Gemini</strong>, <strong>Anthropic Claude</strong> of <strong>OpenAI</strong> en plak je API-sleutel. Elk verzoek gaat rechtstreeks van je apparaat naar die aanbieder. Er is geen Action Translation-account en geen server ertussen."
+privacy_eyebrow: "Privacy"
+privacy_title: "Je eigen sleutel en niemand ertussen"
+privacy_text: "Kies <strong>Google Gemini</strong>, <strong>Anthropic Claude</strong> of <strong>OpenAI</strong> en plak je API-sleutel. Elk verzoek gaat rechtstreeks van je apparaat naar die aanbieder. Je hebt geen Action Translation-account nodig en er zit ook geen server tussen."
 privacy_points:
   - "Geen advertenties, geen analyse, geen tracking"
   - "De geschiedenis blijft op je apparaten en in je eigen iCloud"
@@ -161,7 +191,7 @@ faq:
   - q: "Wat heb ik nodig?"
     a: "Een iPhone of iPad met iOS 27 of nieuwer, of een Mac met macOS 27 of nieuwer, en een internetverbinding. Eén download voor alle drie."
 
-final_title: "Het volgende woord dat je niet kent, is maar één tik verwijderd"
+final_title: "Probeer het met het volgende woord dat je niet kent"
 final_note: "Voor iPhone, iPad en Mac"
 
 footer_support: "Support"

@@ -1,9 +1,9 @@
 # The landing page's text in Japanese, translated from en.yml (the source; see its header comments).
 # The panels follow the screenshots of the Japanese UI-test fixture (TranscriptorUITests/Fixtures/ja.json in the app).
 
-title: "Action Translation：どんなテキストにも、ぴったりの答えを"
-description: "iPhone、iPad、Macのどのアプリからでも翻訳。単語には辞書の項目を、成句には本当の意味を、文章には自然な訳を。入力欄はひとつ、設定はいりません。"
-og_description: "iPhone、iPad、Macのどのアプリからでも翻訳。入力欄はひとつ、設定はいりません。何が必要かは、アプリが判断します。"
+title: "Action Translation：どのアプリからでも翻訳"
+description: "iPhone、iPad、Macのどのアプリからでも翻訳できます。単語なら辞書のような詳しい説明、成句なら本当の意味、長い文章なら自然な訳が表示されます。"
+og_description: "iPhone、iPad、Macのどのアプリからでも翻訳できます。単語も成句もページ全体も、読むのを中断せずに調べられます。"
 
 skip: "本文へスキップ"
 nav_label: "セクション"
@@ -18,8 +18,8 @@ badge_alt: "App Storeからダウンロード"
 mac_badge_alt: "Mac App Storeからダウンロード"
 
 hero_eyebrow: "iPhone、iPad、Mac対応"
-hero_title: 'どんなテキストにも。<br><span class="accent-text">ぴったりの答えを。</span>'
-hero_lede: "どのアプリでも、単語でもフレーズでもページまるごとでも、選択して「翻訳」をタップするだけ。返ってくるのは、まさに欲しかった答えです。単語なら辞書の項目、成句なら本当の意味、文章なら自然な訳。モードの切り替えも、設定もいりません。"
+hero_title: '読んでいる<br><span class="accent-text">その場で翻訳</span>'
+hero_lede: "どのアプリでも、単語やフレーズ、ページ全体を選択して「翻訳」をタップしてください。単語なら辞書と同じように詳しい説明が、成句なら実際にどういう意味で使われるのかが、長い文章なら自然に読める訳が表示されます。"
 hero_note: "無料。広告なし、サブスクリプションなし。お手持ちのGemini、Claude、OpenAIのキーで使えます。"
 kinds_label: "返ってくる答え"
 kinds:
@@ -30,9 +30,39 @@ kinds:
   - "やさしい要約"
 hero_demo_alt: "iPhone：Safariで開いた『不思議の国のアリス』の単語 peeped を選択し、「翻訳」でスペイン語に。答えがページの上にスライドして現れ、あとで通知からアプリを開くと、辞書の項目がすべて表示される。"
 
+why_eyebrow: "このアプリを作った理由"
+why_title: "辞書では物足りない。AIチャットは面倒くさい。"
+why_lede: "知りたいのは、言葉の意味だけ。そのために正確なつづりや、よく練ったプロンプトが必要なのは、ちょっと大げさです。"
+why:
+  - id: dictionary
+    title: "ふつうの辞書"
+    text: "つづりが合っていて、しかも載っている言葉なら役に立ちます。"
+    points:
+      - "1文字打ち間違えると、もう何も出てこない"
+      - "意味がいくつか並ぶだけで、例文はほとんどないことが多い"
+      - "成句は直訳されるか、そもそも載っていない"
+      - "何語から訳すのか、自分で選ばないといけない"
+      - "文をまるごと訳したいときには頼れない"
+  - id: chat
+    title: "AIチャット"
+    text: "どれもこなしてくれますが、辞書代わりに使うには不便です。"
+    points:
+      - "まず、うまいプロンプトを考えるか、スキルを設定しないといけない"
+      - "1行で済ませる日もあれば、長々と語り出す日もある"
+      - "先週調べた言葉が、どのチャットにあったか思い出せない"
+      - "コピーして、アプリを切り替えて、貼り付けて、また読んでいたところに戻る"
+  - id: app
+    title: "Action Translation"
+    text: "訳すのはAI。使い方は辞書と同じです。"
+    points:
+      - "打ち間違いがあっても、成句でも大丈夫。何語なのかも自動でわかります"
+      - "プロンプトは用意してあるので、テキストを入れるだけ"
+      - "これまでの翻訳は1か所にまとまっていて、検索もできます"
+      - "テキストを選んで「翻訳」をタップすると、読んでいるページの上に答えが開きます"
+
 answers_eyebrow: "翻訳のしくみ"
-answers_title: "入力欄はひとつ。あとはおまかせ。"
-answers_lede: "辞書と翻訳を切り替える必要も、先に言語を選ぶ必要もありません。何でも入力するか、貼り付けるだけ。Action Translationが中身を見きわめて、良い先生のように答えます。"
+answers_title: "入力するだけで、何が必要かはアプリが判断"
+answers_lede: "辞書と翻訳を切り替えたり、先に言語を選んだりする必要はありません。何でも入力するか貼り付ければ、Action Translationが内容を見て、それに合った答えを返します。"
 tabs_label: "答えの種類"
 you_type: "入力"
 # id: fixed (word, idiom, text, define, summary). input_lang: the input's language code, for its lang attribute.
@@ -41,36 +71,36 @@ panels:
     tab: "単語"
     input: "manzana"
     input_lang: es
-    title: "単語には、辞書の項目を"
+    title: "辞書と同じくらい詳しく"
     text: "基本形、品詞、よく使われる意味をすべて。「りんご」だけでなく、「街区」という意味も。どの意味にも両方の言語の例文が付くので、実際の使われ方がわかります。"
     alt: "スペイン語の単語 manzana の辞書項目：名詞（女性・単数）、1. りんご、2. 街区。訳付きの例文が5つ。"
   - id: idiom
     tab: "成句"
     input: "tomar el pelo"
     input_lang: es
-    title: "成句には、本当の意味を"
+    title: "実際にはどういう意味なのか"
     text: "直訳すると「人の髪の毛を取る」。でも実際の意味は「からかう、かつぐ」、ときには「だます、ぼったくる」。どちらの意味も、それぞれの例文と一緒に。"
     alt: "スペイン語の成句 tomar el pelo の解説：直訳は「人の髪の毛を取る」。1. からかう、かつぐ、2. だます、ぼったくる。例文付き。"
   - id: text
     tab: "長い文章"
     input: "Bonjour ! Je voulais vous remercier pour votre accueil chaleureux…"
     input_lang: fr
-    title: "文章には、自然な訳を"
-    text: "候補を並べるのではなく、人が書いたように読める正確な訳をひとつ。フランス語のお礼の言葉も「先週末は温かく迎えてくださり、ありがとうございました」と自然な日本語に。言語は自動で判別され、誤字は翻訳の前に直されます。"
+    title: "すらすら読める訳"
+    text: "人が書いたように読める、正確な訳がひとつ表示されます。フランス語のお礼の言葉なら「先週末は温かく迎えてくださり、ありがとうございました」。言語はアプリが自動で判別し、誤字は翻訳の前に直します。"
     alt: "フランス語のお礼のメッセージ。フランス語と判別され、自然な日本語に翻訳されている。"
   - id: define
     tab: "日本語"
     input: "木漏れ日"
     input_lang: ja
-    title: "日本語なら、言葉の解説を"
-    text: "知っている言語の言葉を入力すれば、アプリはその言語の辞書になります。「木漏れ日」なら「木々の枝葉のすき間から差し込む日の光」。別の書き方や例文で、使われ方まで伝えます。"
+    title: "日本語の辞書としても"
+    text: "日本語の言葉を入力すると、意味を説明してくれます。たとえば「木漏れ日」は「木々の枝葉のすき間から差し込む日の光」。別の書き方や例文も載っているので、使い方までわかります。"
     alt: "日本語の言葉「木漏れ日」の解説：木々の枝葉のすき間から差し込む日の光。「木洩れ日」とも書くこと、例文付き。"
   - id: summary
     tab: "難しい文章"
     input: "賃借人は、本物件の使用に起因して生じた一切の損害について…"
     input_lang: ja
-    title: "難しい文章は、やさしい言葉に"
-    text: "契約書の条項、専門用語、読みにくい段落。自分の言語の文章は、ひと言ふた言のやさしい説明になって返ってきます。この条項なら「物件の使い方が原因のトラブルは、借りた人が自分で責任を負います」。"
+    title: "同じ内容を、わかりやすく"
+    text: "契約書の条項や専門用語だらけの段落を貼り付けると、ひと言ふた言でやさしく説明します。この条項なら「物件の使い方が原因のトラブルは、借りた人が自分で責任を負います」。"
     alt: "賃借人と賃貸人についての契約条項をやさしい日本語で説明：物件の使い方が原因のトラブルは借りた人が責任を負い、貸した人がわざと、またはひどい不注意で起こした場合だけは例外。"
 facts:
   - title: "どの言語からでも"
@@ -81,21 +111,21 @@ facts:
     text: "つづりを間違えても、正しい答えが返ってきます。"
 
 devices_eyebrow: "デバイスごとに設計"
-devices_title: "どの画面でも、しっくりなじむ"
-devices_lede: "ひとつのレイアウトを引き伸ばしたものではありません。それぞれのデバイスの使い方に合わせて作られています。"
+devices_title: "Mac、iPhone、iPadで"
+devices_lede: "デバイスによって使い方が違うので、アプリの見た目や動きも少しずつ変えてあります。"
 mac_title: "Mac"
 mac_text: 'どのアプリでもテキストを選択して、<span class="keys" dir="ltr"><kbd>⇧</kbd><kbd>⌘</kbd><kbd>X</kbd></span>を押すだけ。読んでいるものの横に細いウインドウで答えが表示され、同じウインドウで履歴も見られます。'
 mac_alt: "Mac：Chromeのウインドウで単語を選択してShift＋Command＋Xを押すと、横のAction Translationのウインドウがその単語を翻訳し、下に最近の履歴が並ぶ。"
 iphone_title: "iPhone"
-iphone_text: "メニューの「翻訳」をタップすると、ページの上に答えがスライドして現れます。急いでいるなら閉じてもだいじょうぶ。翻訳ができたら通知でお知らせします。"
+iphone_text: "メニューの「翻訳」をタップすると、ページの上に答えが表示されます。急いでいるときは閉じてかまいません。翻訳ができたら通知が届きます。"
 iphone_alt: "iPhone：テキストメニューの「翻訳」で、Safariの上に答えがスライドして現れる。通知からアプリが開く。"
 ipad_title: "iPad"
 ipad_text: "答えは単語のすぐ横にポップオーバーで開きます。もっと見たいときは、Slide Overからアプリを引き出しましょう。"
 ipad_alt: "iPad：選択した単語の横にポップオーバーで翻訳が開き、続いてSlide Overからアプリがスライドして現れ、履歴がすべて表示される。"
 
-anywhere_eyebrow: "いつでも手の届くところに"
+anywhere_eyebrow: "どのアプリでも"
 anywhere_title: "読んでいる画面のまま、翻訳"
-anywhere_lede: "コピーも、ペーストも、アプリの切り替えもいりません。Action Translationは、いつも使っている場所にいます。"
+anywhere_lede: "テキストをコピーしたり、アプリを切り替えたりする必要はありません。Action Translationを開く方法はいくつかあるので、使いやすいものを選んでください。"
 steps:
   - "「設定」→「デフォルトApp」で、Action Translationを翻訳アプリに選びます。"
   - "Safariでも、メールでも、本でも、どのアプリでもテキストを選択して「翻訳」をタップします。"
@@ -124,7 +154,7 @@ ways:
     text: "翻訳の途中でシートを閉じても、翻訳はバックグラウンドで仕上がり、通知で呼び戻してくれます。"
 
 history_eyebrow: "履歴"
-history_title: "すべての翻訳を、すべてのデバイスで"
+history_title: "翻訳の履歴を、すべてのデバイスで"
 history:
   - title: "削除するまで残ります"
     text: "翻訳はすべて、上限なく保存されます。検索したり、どの項目でも開き直したり、まとめて消去したりできます。"
@@ -133,9 +163,9 @@ history:
   - title: "読みやすく"
     text: "ライトとダーク、調整できるテキストサイズ、VoiceOverへの完全対応、そして20の言語で使えるインターフェイス。"
 
-privacy_eyebrow: "プライバシーを最優先に設計"
-privacy_title: "キーはあなたのもの。プライバシーも。"
-privacy_text: "<strong>Google Gemini</strong>、<strong>Anthropic Claude</strong>、<strong>OpenAI</strong>から選んで、APIキーを貼り付けるだけ。リクエストはすべて、あなたのデバイスからそのプロバイダへ直接送られます。Action Translationのアカウントも、間に入るサーバもありません。"
+privacy_eyebrow: "プライバシー"
+privacy_title: "自分のキーで、プロバイダと直接やりとり"
+privacy_text: "<strong>Google Gemini</strong>、<strong>Anthropic Claude</strong>、<strong>OpenAI</strong>から選んで、APIキーを貼り付けるだけ。リクエストはすべて、あなたのデバイスからそのプロバイダへ直接送られます。Action Translationのアカウントを作る必要はなく、間に入るサーバもありません。"
 privacy_points:
   - "広告なし、分析なし、トラッキングなし"
   - "履歴はあなたのデバイスと、あなた自身のiCloudだけに"
@@ -158,7 +188,7 @@ faq:
   - q: "必要なものは？"
     a: "iOS 27以降を搭載したiPhoneかiPad、またはmacOS 27以降を搭載したMacと、インターネット接続です。一度ダウンロードすれば、3つすべてで使えます。"
 
-final_title: "次に出会う知らない言葉も、ワンタップで"
+final_title: "次に知らない言葉に出会ったら、試してみてください"
 final_note: "iPhone、iPad、Mac対応"
 
 footer_support: "サポート"

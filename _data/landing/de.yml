@@ -4,9 +4,9 @@
 # The panels follow the screenshots of the German UI-test fixture
 # (TranscriptorUITests/Fixtures/de.json in the app): the same input, the same answer.
 
-title: "Action Translation: jeder Text, die richtige Antwort"
-description: "Übersetze aus jeder App auf iPhone, iPad und Mac. Ein Wort bekommt einen Wörterbucheintrag, eine Redewendung ihre echte Bedeutung, ein Text eine natürliche Übersetzung. Ein Feld, keine Einstellungen."
-og_description: "Übersetze aus jeder App auf iPhone, iPad und Mac. Ein Feld, keine Einstellungen: Die App erkennt, was du brauchst."
+title: "Action Translation: Übersetzen aus jeder App"
+description: "Übersetze aus jeder App auf iPhone, iPad und Mac. Zu einem Wort bekommst du den Wörterbucheintrag, zu einer Redewendung ihre Bedeutung und zu einem ganzen Text eine natürliche Übersetzung."
+og_description: "Übersetze aus jeder App auf iPhone, iPad und Mac. Ob Wort, Redewendung oder ganze Seite, du kannst dabei einfach weiterlesen."
 
 skip: "Zum Inhalt springen"
 nav_label: "Bereiche"
@@ -21,8 +21,8 @@ badge_alt: "Laden im App Store"
 mac_badge_alt: "Laden im Mac App Store"
 
 hero_eyebrow: "Für iPhone, iPad und Mac"
-hero_title: 'Jeder Text.<br><span class="accent-text">Die richtige Antwort.</span>'
-hero_lede: "Markiere ein Wort, eine Wendung oder eine ganze Seite in einer beliebigen App und tippe auf „Übersetzen“. Du bekommst genau das, was du brauchst: zu einem Wort den Wörterbucheintrag, zu einer Redewendung ihre echte Bedeutung, zu einem Text eine natürliche Übersetzung. Keine Modi, keine Einstellungen."
+hero_title: 'Übersetzen,<br><span class="accent-text">wo du liest</span>'
+hero_lede: "Markiere ein Wort, eine Wendung oder eine ganze Seite in einer beliebigen App und tippe auf „Übersetzen“. Bei einem Wort siehst du den Wörterbucheintrag, bei einer Redewendung, was damit gemeint ist, und bei einem längeren Text eine Übersetzung, die sich natürlich liest."
 hero_note: "Kostenlos, ohne Werbung, ohne Abo. Funktioniert mit deinem eigenen Schlüssel für Gemini, Claude oder OpenAI."
 kinds_label: "Was du zurückbekommst"
 kinds:
@@ -33,9 +33,39 @@ kinds:
   - "Klartext-Zusammenfassungen"
 hero_demo_alt: "Auf dem iPhone: In Alice im Wunderland in Safari ist das Wort „peeped“ markiert und wird mit „Übersetzen“ ins Spanische übersetzt. Die Antwort gleitet über die Seite; später öffnet eine Mitteilung die App mit dem vollständigen Wörterbucheintrag."
 
+why_eyebrow: "Warum diese App"
+why_title: "Ein Wörterbuch reicht nicht, und ein KI‑Chat ist umständlich"
+why_lede: "Du willst nur wissen, was ein Wort bedeutet. Dafür solltest du weder fehlerfrei tippen noch an einem Prompt feilen müssen."
+why:
+  - id: dictionary
+    title: "Ein normales Wörterbuch"
+    text: "Hilft dir, solange du das Wort richtig schreibst und es überhaupt drinsteht."
+    points:
+      - "Einmal vertippt, und es findet nichts mehr"
+      - "Oft bekommst du ein paar Bedeutungen und kaum Beispiele"
+      - "Redewendungen übersetzt es wörtlich, falls es sie überhaupt kennt"
+      - "Du musst selbst angeben, aus welcher Sprache du übersetzt"
+      - "Bei einem ganzen Satz hilft es dir nicht weiter"
+  - id: chat
+    title: "Ein KI-Chat"
+    text: "Kann das alles, ist als Wörterbuch aber unpraktisch."
+    points:
+      - "Erst musst du dir einen guten Prompt überlegen oder einen Skill einrichten"
+      - "Mal kommt eine einzige Zeile zurück, mal ein halber Aufsatz"
+      - "Die Übersetzung von letzter Woche steckt irgendwo zwischen deinen Chats"
+      - "Du kopierst den Text, wechselst die App, fügst ihn ein und musst dann wieder zurück"
+  - id: app
+    title: "Action Translation"
+    text: "Die KI übersetzt, und du benutzt sie wie ein Wörterbuch."
+    points:
+      - "Kommt mit Tippfehlern und Redewendungen zurecht und erkennt die Sprache selbst"
+      - "Die Prompts sind schon geschrieben, du gibst nur noch deinen Text ein"
+      - "Alle Übersetzungen liegen an einem Ort und lassen sich durchsuchen"
+      - "Text markieren, auf „Übersetzen“ tippen, und die Antwort öffnet sich direkt über der Seite"
+
 answers_eyebrow: "So übersetzt die App"
-answers_title: "Ein Feld. Den Rest erkennt die App."
-answers_lede: "Kein Umschalten zwischen Wörterbuch und Übersetzer, keine Sprache, die du erst wählen musst. Tippe oder füge irgendetwas ein: Action Translation erkennt, was es ist, und antwortet so, wie es ein guter Lehrer tun würde."
+answers_title: "Einfach eintippen, die App weiß, was zu tun ist"
+answers_lede: "Du musst nicht zwischen Wörterbuch und Übersetzer wechseln und auch keine Sprache auswählen. Tippe etwas ein oder füge es ein, und Action Translation erkennt, worum es sich handelt, und antwortet passend dazu."
 tabs_label: "Arten von Antworten"
 you_type: "Du gibst ein"
 # id: fixed (word, idiom, text, define, summary). input_lang: the input's language code, for its lang attribute.
@@ -44,36 +74,36 @@ panels:
     tab: "Ein Wort"
     input: "manzana"
     input_lang: es
-    title: "Ein Wort bekommt einen Wörterbucheintrag"
+    title: "Ein vollständiger Wörterbucheintrag"
     text: "Grundform, Wortart und alle gängigen Bedeutungen: „Apfel“, aber auch „Häuserblock“. Zu jeder Bedeutung gibt es echte Beispielsätze in beiden Sprachen. So siehst du, wie das Wort wirklich verwendet wird."
     alt: "Wörterbucheintrag für das spanische Wort manzana: Substantiv, feminin; 1. Apfel, 2. Häuserblock; fünf Beispielsätze mit Übersetzung."
   - id: idiom
     tab: "Eine Redewendung"
     input: "tomar el pelo"
     input_lang: es
-    title: "Eine Redewendung bekommt ihre echte Bedeutung"
+    title: "Was wirklich damit gemeint ist"
     text: "Wörtlich heißt es „jemandem das Haar nehmen“. Gemeint ist aber „jemanden auf den Arm nehmen“ und manchmal auch „jemanden übers Ohr hauen“. Du bekommst beides, jeweils mit Beispielen."
     alt: "Die spanische Redewendung tomar el pelo erklärt: wörtlich jemandem das Haar nehmen; 1. jemanden auf den Arm nehmen, veräppeln; 2. jemanden übers Ohr hauen, abzocken; mit Beispielen."
   - id: text
     tab: "Ein ganzer Text"
     input: "Bonjour ! Je voulais vous remercier pour votre accueil chaleureux…"
     input_lang: fr
-    title: "Ein Text bekommt eine natürliche Übersetzung"
-    text: "Eine genaue Übersetzung, die klingt, als hätte sie ein Mensch geschrieben, statt einer Liste von Varianten. Die Sprache erkennt die App selbst, und Tippfehler korrigiert sie, bevor sie übersetzt."
+    title: "Eine Übersetzung, die sich gut liest"
+    text: "Du bekommst eine einzige, genaue Übersetzung, die klingt, als hätte sie ein Mensch geschrieben. Die Sprache erkennt die App selbst, und Tippfehler korrigiert sie, bevor sie übersetzt."
     alt: "Ein französischer Dankesgruß, als Französisch erkannt und in natürliches Deutsch übersetzt."
   - id: define
     tab: "Deine eigene Sprache"
     input: "Fernweh"
     input_lang: de
-    title: "Deine eigene Sprache bekommt eine Definition"
-    text: "Tippe ein Wort in einer Sprache, die du sprichst, etwa „Fernweh“, und die App wird zum Wörterbuch deiner Sprache: was das Wort bedeutet, woher es kommt und wie man es verwendet."
+    title: "Ein Wörterbuch deiner eigenen Sprache"
+    text: "Tippe ein Wort aus deiner eigenen Sprache ein, etwa „Fernweh“, und du erfährst, was es bedeutet, woher es kommt und wie man es verwendet."
     alt: "Das deutsche Wort Fernweh auf Deutsch erklärt: die Sehnsucht, in die Ferne zu reisen und fremde Länder kennenzulernen, gebildet als Gegenstück zu Heimweh; mit Beispielen."
   - id: summary
     tab: "Kleingedrucktes"
     input: "Der Mieter stellt den Vermieter von sämtlichen Ansprüchen Dritter frei…"
     input_lang: de
-    title: "Kleingedrucktes in einfachen Worten"
-    text: "Eine Vertragsklausel, Fachjargon, ein zäher Absatz: Text in deiner eigenen Sprache kommt einfach erklärt zurück, in ein, zwei Sätzen."
+    title: "Dasselbe, nur verständlich"
+    text: "Füge eine Vertragsklausel oder einen Absatz voller Fachjargon ein, und die App erklärt dir in ein, zwei Sätzen, was drinsteht."
     alt: "Eine Mietvertragsklausel in einfachem Deutsch erklärt: Fordern andere wegen der Nutzung der Wohnung etwas, zahlt der Mieter, nicht der Vermieter, außer der Vermieter war grob nachlässig oder hat absichtlich gehandelt."
 facts:
   - title: "Aus jeder Sprache"
@@ -84,21 +114,21 @@ facts:
     text: "Auch ein falsch geschriebenes Wort bekommt die richtige Antwort."
 
 devices_eyebrow: "Für jedes Gerät gestaltet"
-devices_title: "Auf jedem Bildschirm zu Hause"
-devices_lede: "Nicht ein Layout, das einfach auseinandergezogen wird. Jede Version ist darauf ausgelegt, wie du das jeweilige Gerät nutzt."
+devices_title: "Auf Mac, iPhone und iPad"
+devices_lede: "Auf jedem Gerät sieht die App ein bisschen anders aus und funktioniert auch ein bisschen anders, weil du jedes anders benutzt."
 mac_title: "Mac"
 mac_text: 'Markiere Text in einer beliebigen App und drücke <span class="keys" dir="ltr"><kbd>⇧</kbd><kbd>⌘</kbd><kbd>X</kbd></span>. Die Antwort erscheint in einem schmalen Fenster neben dem, was du gerade liest, und dein Verlauf ist gleich im selben Fenster.'
 mac_alt: "Auf dem Mac: In einem Chrome-Fenster ist ein Wort markiert, Umschalt-Befehl-X wird gedrückt, und das Fenster von Action Translation daneben übersetzt das Wort, darunter der letzte Verlauf."
 iphone_title: "iPhone"
-iphone_text: "Tippe im Menü auf „Übersetzen“, und die Antwort gleitet über die Seite. Keine Zeit? Schließ sie einfach. Eine Mitteilung sagt dir Bescheid, sobald sie fertig ist."
+iphone_text: "Tippe im Menü auf „Übersetzen“, und die Antwort schiebt sich über die Seite. Wenn du es eilig hast, schließ sie einfach. Sobald sie fertig ist, bekommst du eine Mitteilung."
 iphone_alt: "Auf dem iPhone: „Übersetzen“ im Textmenü lässt die Antwort über Safari gleiten; eine Mitteilung öffnet die App."
 ipad_title: "iPad"
 ipad_text: "Die Antwort öffnet sich in einem Popover direkt neben dem Wort. Willst du mehr sehen, hol die App jederzeit per Slide Over dazu."
 ipad_alt: "Auf dem iPad: Die Übersetzung öffnet sich in einem Popover neben dem markierten Wort; dann gleitet die App per Slide Over mit dem gesamten Verlauf herein."
 
-anywhere_eyebrow: "Immer griffbereit"
+anywhere_eyebrow: "In jeder App"
 anywhere_title: "Übersetzen, ohne das Lesen zu unterbrechen"
-anywhere_lede: "Kein Kopieren, kein Einfügen, kein App-Wechsel. Action Translation ist genau dort, wo du ohnehin hingreifst."
+anywhere_lede: "Du musst nichts kopieren und auch nicht die App wechseln. Action Translation lässt sich auf mehreren Wegen öffnen, nimm einfach den, der dir am besten passt."
 steps:
   - "Mach Action Translation zu deiner Übersetzungs-App: Einstellungen, dann „Standard-Apps“."
   - "Markiere Text in Safari, Mail, einem Buch oder einer anderen App und tippe auf „Übersetzen“."
@@ -127,7 +157,7 @@ ways:
     text: "Schließ die Ansicht, während sie noch arbeitet. Die Übersetzung wird im Hintergrund fertig, und eine Mitteilung holt dich zurück."
 
 history_eyebrow: "Dein Verlauf"
-history_title: "Jede Übersetzung, auf all deinen Geräten"
+history_title: "Deine Übersetzungen auf all deinen Geräten"
 history:
   - title: "Bleibt, bis du ihn löschst"
     text: "Jede Übersetzung wird gespeichert, ohne Limit. Durchsuche den Verlauf, öffne jeden Eintrag erneut oder lösche alles auf einmal."
@@ -136,9 +166,9 @@ history:
   - title: "Angenehm zu lesen"
     text: "Hell und dunkel, anpassbare Textgröße, volle Unterstützung für VoiceOver und eine Oberfläche in 20 Sprachen."
 
-privacy_eyebrow: "Datenschutz von Grund auf"
-privacy_title: "Dein Schlüssel. Deine Privatsphäre."
-privacy_text: "Wähle <strong>Google Gemini</strong>, <strong>Anthropic Claude</strong> oder <strong>OpenAI</strong> und füge deinen API-Schlüssel ein. Jede Anfrage geht direkt von deinem Gerät an diesen Anbieter. Es gibt kein Konto bei Action Translation und keinen Server dazwischen."
+privacy_eyebrow: "Datenschutz"
+privacy_title: "Dein eigener Schlüssel und niemand dazwischen"
+privacy_text: "Wähle <strong>Google Gemini</strong>, <strong>Anthropic Claude</strong> oder <strong>OpenAI</strong> und füge deinen API-Schlüssel ein. Jede Anfrage geht direkt von deinem Gerät an diesen Anbieter. Ein Konto bei Action Translation brauchst du nicht, und es gibt auch keinen Server dazwischen."
 privacy_points:
   - "Keine Werbung, keine Analyse, kein Tracking"
   - "Der Verlauf bleibt auf deinen Geräten und in deinem eigenen iCloud"
@@ -161,7 +191,7 @@ faq:
   - q: "Was brauche ich?"
     a: "Ein iPhone oder iPad mit iOS 27 oder neuer oder einen Mac mit macOS 27 oder neuer, dazu eine Internetverbindung. Ein Download gilt für alle drei."
 
-final_title: "Das nächste unbekannte Wort ist nur einen Tipp entfernt"
+final_title: "Probier es beim nächsten Wort aus, das du nicht kennst"
 final_note: "Für iPhone, iPad und Mac"
 
 footer_support: "Support"

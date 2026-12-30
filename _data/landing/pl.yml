@@ -1,9 +1,9 @@
 # The landing page's text in Polish, translated from en.yml (same keys; see its header comments).
 # The panels follow the screenshots of the Polish UI-test fixture (TranscriptorUITests/Fixtures/pl.json).
 
-title: "Action Translation: dowolny tekst, trafna odpowiedź"
-description: "Tłumacz z dowolnej aplikacji na iPhonie, iPadzie i Macu. Słowo dostaje hasło słownikowe, idiom – prawdziwe znaczenie, tekst – naturalne tłumaczenie. Jedno pole, zero ustawień."
-og_description: "Tłumacz z dowolnej aplikacji na iPhonie, iPadzie i Macu. Jedno pole, zero ustawień: aplikacja sama rozpozna, czego potrzebujesz."
+title: "Action Translation: tłumaczenie z dowolnej aplikacji"
+description: "Tłumacz z dowolnej aplikacji na iPhonie, iPadzie i Macu. Przy słowie zobaczysz hasło słownikowe, przy idiomie jego znaczenie, a przy całym tekście naturalne tłumaczenie."
+og_description: "Tłumacz z dowolnej aplikacji na iPhonie, iPadzie i Macu. Sprawdzisz słowo, idiom albo całą stronę, nie przerywając czytania."
 
 skip: "Przejdź do treści"
 nav_label: "Sekcje"
@@ -18,8 +18,8 @@ badge_alt: "Pobierz w App Store"
 mac_badge_alt: "Pobierz w Mac App Store"
 
 hero_eyebrow: "Na iPhone’a, iPada i Maca"
-hero_title: 'Dowolny tekst.<br><span class="accent-text">Trafna odpowiedź.</span>'
-hero_lede: "Zaznacz słowo, frazę albo całą stronę w dowolnej aplikacji i stuknij Przetłumacz. Dostaniesz dokładnie to, czego potrzebujesz: hasło słownikowe dla słowa, prawdziwe znaczenie idiomu, naturalne tłumaczenie tekstu. Bez trybów i bez ustawień."
+hero_title: 'Tłumacz tam,<br><span class="accent-text">gdzie czytasz</span>'
+hero_lede: "Zaznacz słowo, frazę albo całą stronę w dowolnej aplikacji i stuknij Przetłumacz. Przy słowie zobaczysz hasło słownikowe, przy idiomie to, co ludzie mają na myśli, a przy dłuższym tekście tłumaczenie, które brzmi naturalnie."
 hero_note: "Za darmo, bez reklam i subskrypcji. Działa z Twoim własnym kluczem Gemini, Claude lub OpenAI."
 kinds_label: "Co dostajesz"
 kinds:
@@ -30,9 +30,39 @@ kinds:
   - "Streszczenia prostymi słowami"
 hero_demo_alt: "Na iPhonie: w „Alicji w Krainie Czarów” w Safari zaznaczone jest słowo „peeped”, a Przetłumacz tłumaczy je na hiszpański. Odpowiedź wysuwa się nad stroną; później powiadomienie otwiera aplikację z pełnym hasłem słownikowym."
 
+why_eyebrow: "Skąd ta aplikacja"
+why_title: "Słownik nie wystarcza, a z czatem AI jest za dużo zachodu"
+why_lede: "Chcesz tylko sprawdzić, co znaczy jakieś słowo. Nie powinno to wymagać bezbłędnej pisowni ani dopracowanego promptu."
+why:
+  - id: dictionary
+    title: "Zwykły słownik"
+    text: "Przydaje się, o ile wpiszesz słowo poprawnie i o ile w ogóle w nim jest."
+    points:
+      - "Wystarczy literówka i już nic nie znajduje"
+      - "Często podaje kilka znaczeń i prawie żadnych przykładów"
+      - "Idiomy tłumaczy dosłownie, jeśli w ogóle je zna"
+      - "Trzeba samemu wskazać, z jakiego języka się tłumaczy"
+      - "Z całym zdaniem nie pomoże"
+  - id: chat
+    title: "Czat AI"
+    text: "Poradzi sobie z tym wszystkim, ale jako słownik jest niewygodny."
+    points:
+      - "Najpierw trzeba wymyślić dobry prompt albo skonfigurować skill"
+      - "Raz odpowie jedną linijką, a innym razem napisze całe wypracowanie"
+      - "Tłumaczenia sprzed tygodnia szukaj potem wśród innych czatów"
+      - "Kopiujesz tekst, przechodzisz do innej aplikacji, wklejasz, a potem wracasz do czytania"
+  - id: app
+    title: "Action Translation"
+    text: "Tłumaczy AI, a korzysta się z tego jak ze słownika."
+    points:
+      - "Radzi sobie z literówkami i idiomami, a język rozpoznaje sama"
+      - "Prompty są już napisane, wystarczy wpisać tekst"
+      - "Wszystkie tłumaczenia są w jednym miejscu i można je przeszukiwać"
+      - "Zaznaczasz tekst, stukasz Przetłumacz i odpowiedź otwiera się nad stroną"
+
 answers_eyebrow: "Jak tłumaczy"
-answers_title: "Jedno pole. Resztą zajmie się aplikacja."
-answers_lede: "Nie musisz przełączać się między słownikiem a tłumaczem ani najpierw wybierać języka. Wpisz lub wklej cokolwiek: Action Translation rozpozna, co to jest, i odpowie tak, jak zrobiłby to dobry nauczyciel."
+answers_title: "Wpisz tekst, a aplikacja sama się zorientuje"
+answers_lede: "Nie musisz przełączać się między słownikiem a tłumaczem ani najpierw wybierać języka. Wpisz lub wklej cokolwiek, a Action Translation sprawdzi, co to jest, i odpowie tak, jak trzeba."
 tabs_label: "Rodzaje odpowiedzi"
 you_type: "Wpisujesz"
 panels:
@@ -40,61 +70,61 @@ panels:
     tab: "Słowo"
     input: "manzana"
     input_lang: es
-    title: "Słowo dostaje hasło słownikowe"
+    title: "Pełne hasło słownikowe"
     text: "Forma podstawowa, część mowy i wszystkie częste znaczenia: „jabłko”, ale też „kwartał” zabudowy. Każde znaczenie ma prawdziwe przykładowe zdania w obu językach, więc widzisz, jak naprawdę używa się tego słowa."
     alt: "Hasło słownikowe hiszpańskiego słowa manzana: rzeczownik rodzaju żeńskiego; 1. jabłko, 2. kwartał; pięć przykładowych zdań z tłumaczeniem."
   - id: idiom
     tab: "Idiom"
     input: "tomar el pelo"
     input_lang: es
-    title: "Idiom dostaje prawdziwe znaczenie"
-    text: "Dosłownie to „brać komuś włosy”. Naprawdę chodzi o to, żeby kogoś nabrać, a czasem – zrobić kogoś w konia. Dostajesz oba znaczenia, każde z przykładami."
+    title: "Co naprawdę ma się na myśli"
+    text: "Dosłownie to „brać komuś włosy”. Naprawdę chodzi o to, żeby kogoś nabrać, a czasem o to, żeby zrobić kogoś w konia. Dostajesz oba znaczenia, każde z przykładami."
     alt: "Hiszpański idiom tomar el pelo: dosłownie brać komuś włosy; 1. nabierać kogoś, nabijać się z kogoś; 2. robić kogoś w konia, oszukiwać; z przykładami."
   - id: text
     tab: "Cały tekst"
     input: "Bonjour ! Je voulais vous remercier pour votre accueil chaleureux…"
     input_lang: fr
-    title: "Tekst dostaje naturalne tłumaczenie"
-    text: "Jedno trafne tłumaczenie, które brzmi, jakby napisał je człowiek: „Bardzo dziękuję za ciepłe przyjęcie w zeszły weekend”. Żadnej listy wariantów. Język rozpoznaje się sam, a literówki są poprawiane jeszcze przed tłumaczeniem."
+    title: "Tłumaczenie, które dobrze się czyta"
+    text: "Dostajesz jedno trafne tłumaczenie, które brzmi, jakby napisał je człowiek, na przykład „Bardzo dziękuję za ciepłe przyjęcie w zeszły weekend”. Aplikacja sama rozpoznaje język i poprawia literówki jeszcze przed tłumaczeniem."
     alt: "Francuski liścik z podziękowaniem, rozpoznany jako francuski i przetłumaczony na naturalny polski."
   - id: define
     tab: "Twój język"
     input: "zaduma"
     input_lang: pl
-    title: "Słowo w Twoim języku dostaje definicję"
-    text: "Wpisz słowo w swoim języku, a aplikacja stanie się słownikiem polszczyzny: „zaduma” to „stan głębokiego zamyślenia, zwykle z odcieniem melancholii”. Do tego synonimy, przykłady użycia i uwaga, że słowo ma lekko literackie zabarwienie."
+    title: "Słownik Twojego własnego języka"
+    text: "Wpisz polskie słowo, a aplikacja je objaśni. Na przykład „zaduma” to „stan głębokiego zamyślenia, zwykle z odcieniem melancholii”. Znajdziesz tam też synonimy, przykłady użycia i uwagę, że słowo ma lekko literackie zabarwienie."
     alt: "Definicja polskiego słowa zaduma: stan głębokiego zamyślenia z odcieniem melancholii; synonimy i przykłady."
   - id: summary
     tab: "Drobny druk"
     input: "Najemca zobowiązuje się zwolnić wynajmującego z wszelkiej…"
     input_lang: pl
-    title: "Drobny druk dostaje proste słowa"
-    text: "Klauzula umowy, żargon, akapit, przez który trudno przebrnąć: tekst w Twoim języku wraca wyjaśniony po ludzku, w zdaniu lub dwóch. Na przykład: jeśli ktoś zażąda odszkodowania, „płaci najemca, a nie właściciel”."
+    title: "To samo, tylko po ludzku"
+    text: "Wklej klauzulę umowy albo akapit, przez który trudno przebrnąć, a aplikacja wyjaśni go w zdaniu lub dwóch. Na przykład tak: jeśli ktoś zażąda odszkodowania, „płaci najemca, a nie właściciel”."
     alt: "Klauzula umowy najmu wyjaśniona prostymi słowami: jeśli ktoś zażąda odszkodowania z powodu tego, jak najemca korzysta z lokalu, płaci najemca, a nie właściciel."
 facts:
-  - title: "Dowolny język na wejściu"
+  - title: "Z dowolnego języka"
     text: "Język źródłowy rozpoznaje się sam."
-  - title: "20 języków na wyjściu"
+  - title: "Na 20 języków"
     text: "Od angielskiego i hiszpańskiego po japoński i tajski."
-  - title: "Najpierw poprawa literówek"
+  - title: "Najpierw poprawia literówki"
     text: "Nawet słowo z błędem dostaje trafną odpowiedź."
 
 devices_eyebrow: "Zaprojektowane dla każdego urządzenia"
-devices_title: "Jak u siebie na każdym ekranie"
-devices_lede: "To nie jeden układ rozciągnięty na siłę. Każda wersja powstała z myślą o tym, jak korzystasz z danego urządzenia."
+devices_title: "Na Macu, iPhonie i iPadzie"
+devices_lede: "Na każdym urządzeniu aplikacja wygląda i działa trochę inaczej, bo też inaczej się z nich korzysta."
 mac_title: "Mac"
 mac_text: 'Zaznacz tekst w dowolnej aplikacji i naciśnij <span class="keys" dir="ltr"><kbd>⇧</kbd><kbd>⌘</kbd><kbd>X</kbd></span>. Odpowiedź pojawi się w wąskim oknie obok tego, co czytasz, a historia jest tuż obok, w tym samym oknie.'
 mac_alt: "Na Macu: w oknie Chrome zaznaczone jest słowo, naciśnięto Shift-Command-X, a okno Action Translation obok tłumaczy je, z ostatnią historią poniżej."
 iphone_title: "iPhone"
-iphone_text: "Stuknij Przetłumacz w menu, a odpowiedź wysunie się nad stroną. Spieszysz się? Zamknij ją. Powiadomienie da znać, gdy będzie gotowa."
+iphone_text: "Stuknij Przetłumacz w menu, a odpowiedź wysunie się nad stroną. Jeśli się spieszysz, po prostu ją zamknij. Gdy będzie gotowa, dostaniesz powiadomienie."
 iphone_alt: "Na iPhonie: Przetłumacz w menu tekstu wysuwa odpowiedź nad Safari; powiadomienie otwiera aplikację."
 ipad_title: "iPad"
 ipad_text: "Odpowiedź otwiera się w dymku tuż obok słowa. Chcesz zobaczyć więcej? Wysuń aplikację ze Slide Over."
 ipad_alt: "Na iPadzie: tłumaczenie otwiera się w dymku obok zaznaczonego słowa; potem aplikacja wysuwa się ze Slide Over z całą historią."
 
-anywhere_eyebrow: "Zawsze pod ręką"
+anywhere_eyebrow: "W każdej aplikacji"
 anywhere_title: "Tłumacz, nie odrywając się od lektury"
-anywhere_lede: "Bez kopiowania, wklejania i przełączania aplikacji. Action Translation jest tam, gdzie i tak sięgasz."
+anywhere_lede: "Nie musisz kopiować tekstu ani przełączać aplikacji. Action Translation można otworzyć na kilka sposobów, wybierz ten, który Ci odpowiada."
 steps:
   - "Ustaw Action Translation jako aplikację do tłumaczenia: Ustawienia → Domyślne aplikacje."
   - "Zaznacz tekst w Safari, Mailu, książce lub dowolnej innej aplikacji i stuknij Przetłumacz."
@@ -122,7 +152,7 @@ ways:
     text: "Zamknij arkusz, nawet gdy tłumaczenie jeszcze trwa. Skończy się w tle, a powiadomienie przywoła Cię z powrotem."
 
 history_eyebrow: "Twoja historia"
-history_title: "Każde tłumaczenie na wszystkich Twoich urządzeniach"
+history_title: "Twoje tłumaczenia na wszystkich Twoich urządzeniach"
 history:
   - title: "Zostaje, dopóki jej nie usuniesz"
     text: "Każde tłumaczenie jest zapisywane, bez limitu. Przeszukuj historię, wracaj do dowolnego wpisu albo wyczyść wszystko jednym ruchem."
@@ -131,9 +161,9 @@ history:
   - title: "Wygodne w czytaniu"
     text: "Wygląd jasny i ciemny, regulowany rozmiar tekstu, pełna obsługa VoiceOver i interfejs w 20 językach."
 
-privacy_eyebrow: "Prywatność od podstaw"
-privacy_title: "Twój klucz. Twoja prywatność."
-privacy_text: "Wybierz <strong>Google Gemini</strong>, <strong>Anthropic Claude</strong> lub <strong>OpenAI</strong> i wklej swój klucz API. Każde zapytanie trafia prosto z Twojego urządzenia do tego dostawcy. Bez konta Action Translation i bez serwera pośrodku."
+privacy_eyebrow: "Prywatność"
+privacy_title: "Twój własny klucz i żadnych pośredników"
+privacy_text: "Wybierz <strong>Google Gemini</strong>, <strong>Anthropic Claude</strong> lub <strong>OpenAI</strong> i wklej swój klucz API. Każde zapytanie trafia prosto z Twojego urządzenia do tego dostawcy. Nie potrzebujesz konta Action Translation, a po drodze nie ma żadnego serwera."
 privacy_points:
   - "Bez reklam, analityki i śledzenia"
   - "Historia zostaje na Twoich urządzeniach i w Twoim iCloud"
@@ -156,7 +186,7 @@ faq:
   - q: "Czego potrzebuję?"
     a: "iPhone’a lub iPada z iOS 27 lub nowszym albo Maca z macOS 27 lub nowszym oraz połączenia z internetem. Jedno pobranie wystarczy na wszystkie trzy."
 
-final_title: "Następne nieznane słowo jest o jedno stuknięcie stąd"
+final_title: "Wypróbuj na następnym słowie, którego nie znasz"
 final_note: "Na iPhone’a, iPada i Maca"
 
 footer_support: "Wsparcie"

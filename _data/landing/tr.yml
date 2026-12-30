@@ -1,8 +1,8 @@
 # The landing page's text in Turkish, translated from en.yml (same keys; see the comments there).
 
-title: "Action Translation: her metin, doğru yanıt"
-description: "iPhone, iPad ve Mac’te her uygulamadan çeviri yapın. Kelimeye sözlük maddesi, deyime gerçek anlamı, metne doğal bir çeviri. Tek alan, hiç ayar yok."
-og_description: "iPhone, iPad ve Mac’te her uygulamadan çeviri yapın. Tek alan, hiç ayar yok: neye ihtiyacınız olduğunu uygulama anlar."
+title: "Action Translation: her uygulamadan çeviri"
+description: "iPhone, iPad ve Mac’te her uygulamadan çeviri yapın. Kelimenin sözlük maddesini, deyimin ne anlama geldiğini, uzun metnin de doğal bir çevirisini görürsünüz."
+og_description: "iPhone, iPad ve Mac’te her uygulamadan çeviri yapın. Bir kelimeye, bir deyime ya da koca bir sayfaya, okumayı bırakmadan bakın."
 
 skip: "İçeriğe geç"
 nav_label: "Bölümler"
@@ -17,8 +17,8 @@ badge_alt: "App Store’dan İndirin"
 mac_badge_alt: "Mac App Store’dan İndirin"
 
 hero_eyebrow: "iPhone, iPad ve Mac için"
-hero_title: 'Her metin.<br><span class="accent-text">Doğru yanıt.</span>'
-hero_lede: "Herhangi bir uygulamada bir kelime, bir ifade ya da koca bir sayfa seçin ve Çeviri’ye dokunun. Tam ihtiyacınız olanı alırsınız: kelimeye sözlük maddesi, deyime gerçek anlamı, metne doğal bir çeviri. Mod yok, ayar yok."
+hero_title: 'Okuduğunuz yerde<br><span class="accent-text">çevirin</span>'
+hero_lede: "Herhangi bir uygulamada bir kelime, bir ifade ya da koca bir sayfa seçin ve Çeviri’ye dokunun. Kelimeyse sözlük maddesini, deyimse onunla ne demek istendiğini, uzun bir metinse kulağa doğal gelen bir çeviriyi görürsünüz."
 hero_note: "Ücretsiz, reklamsız, abonelik yok. Kendi Gemini, Claude ya da OpenAI anahtarınızla çalışır."
 kinds_label: "Neler alırsınız"
 kinds:
@@ -29,9 +29,39 @@ kinds:
   - "Sade dille özetler"
 hero_demo_alt: "iPhone’da: Safari’de Alice Harikalar Diyarında’dan “peeped” kelimesi seçilir ve Çeviri ile İspanyolcaya çevrilir. Yanıt sayfanın üzerinde belirir; ardından bir bildirim, uygulamayı sözlük maddesinin tamamıyla açar."
 
+why_eyebrow: "Neden bu uygulama"
+why_title: "Sözlük yetmiyor, yapay zekâ sohbeti de uğraştırıyor"
+why_lede: "Sadece bir kelimenin ne demek olduğunu öğrenmek istiyorsunuz. Bunun için kusursuz bir yazım ya da özenle hazırlanmış bir prompt gerekmemeli."
+why:
+  - id: dictionary
+    title: "Sıradan bir sözlük"
+    text: "Kelimeyi doğru yazdıysanız ve sözlükte varsa işinizi görür."
+    points:
+      - "Tek harfi yanlış yazsanız hiçbir şey bulamaz"
+      - "Çoğu zaman birkaç anlam verir, örnek ise neredeyse hiç yoktur"
+      - "Deyimleri kelimesi kelimesine çevirir, o da içinde varsa"
+      - "Hangi dilden çevireceğinizi sizin seçmeniz gerekir"
+      - "Koca bir cümlede size yardımcı olamaz"
+  - id: chat
+    title: "Bir yapay zekâ sohbeti"
+    text: "Bunların hepsini yapar ama sözlük niyetine kullanmak zahmetlidir."
+    points:
+      - "Önce iyi bir prompt düşünmeniz ya da bir beceri ayarlamanız gerekir"
+      - "Bir gün tek satırla geçiştirir, ertesi gün kompozisyon yazar"
+      - "Geçen haftaki çeviriyi onca sohbetin arasında bulabilene aşk olsun"
+      - "Metni kopyalar, başka uygulamaya geçer, yapıştırır, sonra okuduğunuz yere geri dönersiniz"
+  - id: app
+    title: "Action Translation"
+    text: "Çeviriyi yapay zekâ yapar, siz sözlük gibi kullanırsınız."
+    points:
+      - "Yazım hatalarının ve deyimlerin altından kalkar, hangi dil olduğunu da kendisi anlar"
+      - "Prompt’lar hazır, siz yalnızca metni girersiniz"
+      - "Bütün çevirileriniz bir arada durur, içlerinde arama yapabilirsiniz"
+      - "Metni seçip Çeviri’ye dokunursunuz, yanıt sayfanın üzerinde açılır"
+
 answers_eyebrow: "Nasıl çevirir"
-answers_title: "Tek alan. Gerisini o halleder."
-answers_lede: "Sözlükle çevirmen arasında geçiş yok, önceden seçilecek dil yok. Ne olursa yazın ya da yapıştırın: Action Translation bunun ne olduğuna bakar ve iyi bir öğretmen gibi yanıt verir."
+answers_title: "Siz yazın, ne gerektiğini uygulama anlasın"
+answers_lede: "Sözlükle çeviri arasında gidip gelmeniz ya da önce dil seçmeniz gerekmez. Ne isterseniz yazın ya da yapıştırın, Action Translation ne olduğuna bakar ve ona göre yanıt verir."
 tabs_label: "Yanıt türleri"
 you_type: "Siz yazarsınız"
 # id: fixed (word, idiom, text, define, summary). input_lang: the input's language code, for its lang attribute.
@@ -40,36 +70,36 @@ panels:
     tab: "Bir kelime"
     input: "manzana"
     input_lang: es
-    title: "Kelimeye sözlük maddesi"
-    text: "Temel biçimi, sözcük türü ve yaygın tüm anlamları: “elma”, ama aynı zamanda “blok”. Her anlamın yanında iki dilde gerçek örnek cümleler var; kelimenin gerçekte nasıl kullanıldığını görürsünüz."
+    title: "Eksiksiz bir sözlük maddesi"
+    text: "Temel biçimi, sözcük türü ve yaygın tüm anlamları burada: “elma” da var, “blok” da. Her anlamın yanında iki dilde gerçek örnek cümleler bulunur, böylece kelimenin nasıl kullanıldığını görürsünüz."
     alt: "İspanyolca manzana kelimesinin sözlük maddesi: isim, dişil; 1. elma, 2. blok; çevirileriyle beş örnek cümle."
   - id: idiom
     tab: "Bir deyim"
     input: "tomar el pelo"
     input_lang: es
-    title: "Deyime gerçek anlamı"
+    title: "Aslında ne demek istendiği"
     text: "Kelimesi kelimesine “birinin saçını almak”. Asıl kastedilen ise “biriyle dalga geçmek”, bazen de “kazık atmak”. İkisini de, her birine örneklerle birlikte alırsınız."
     alt: "İspanyolca tomar el pelo deyimi açıklanıyor: kelimesi kelimesine birinin saçını almak; 1. birine işletmek, biriyle dalga geçmek; 2. kazık atmak, kandırmak; örneklerle."
   - id: text
     tab: "Koca bir metin"
     input: "Bonjour ! Je voulais vous remercier pour votre accueil chaleureux…"
     input_lang: fr
-    title: "Metne doğal bir çeviri"
-    text: "Seçenek listesi değil, bir insanın yazdığı gibi okunan tek ve doğru bir çeviri. Dil kendiliğinden algılanır, yazım hataları çeviriden önce düzeltilir."
+    title: "Rahat okunan bir çeviri"
+    text: "Bir insanın elinden çıkmış gibi okunan, tek ve doğru bir çeviri alırsınız. Uygulama dili kendisi algılar, yazım hatalarını da çevirmeden önce düzeltir."
     alt: "Fransızca bir teşekkür notu, Fransızca olarak algılanıp doğal bir Türkçeye çevriliyor: Merhaba! Geçen hafta sonu gösterdiğiniz sıcak misafirperverlik için teşekkür etmek istedim."
   - id: define
     tab: "Kendi diliniz"
     input: "yakamoz"
     input_lang: tr
-    title: "Kendi dilinize tanım"
-    text: "Zaten bildiğiniz dilde bir kelime yazın, uygulama dilinizin sözlüğüne dönüşsün: “yakamoz”, geceleri denizde küçük canlıların ışık saçmasıyla oluşan parıltıdır. Üstelik Türkçenin en güzel kelimelerinden biri sayıldığını da söyler ve kullanım örnekleri verir."
+    title: "Kendi dilinizin sözlüğü"
+    text: "Kendi dilinizde bir kelime yazın, uygulama size açıklasın. Örneğin “yakamoz”, geceleri denizde küçük canlıların ışık saçmasıyla oluşan parıltıdır. Türkçenin en güzel kelimelerinden biri sayıldığını da söyler, kullanım örnekleri de verir."
     alt: "Yakamoz kelimesi Türkçe tanımlanıyor: geceleri denizde, küçük canlıların ışık saçmasıyla oluşan parıltı; kelime hakkında bir not ve örnekler."
   - id: summary
     tab: "İnce ayrıntılar"
     input: "Kiracı, kiralananın kullanımından kaynaklanan ve üçüncü kişilerce…"
     input_lang: tr
-    title: "Ağır dile sade anlatım"
-    text: "Bir sözleşme maddesi, bir meslek jargonu, zor okunan bir paragraf: kendi dilinizdeki metin, bir iki cümleyle sade biçimde açıklanmış olarak gelir. Burada: kiracının mülkü kullanımı yüzünden bir sorun çıkarsa bedelini ev sahibi değil, kiracı öder."
+    title: "Aynı şey, anlaşılır haliyle"
+    text: "Bir sözleşme maddesini ya da terimlerle dolu bir paragrafı yapıştırın, uygulama bir iki cümleyle açıklasın. Buradaki madde, örneğin, kiracının mülkü kullanımı yüzünden bir sorun çıkarsa bedelini ev sahibinin değil, kiracının ödeyeceğini söylüyor."
     alt: "Kiracı ve kiraya veren hakkındaki hukuki bir madde sade dille açıklanıyor: kiracının mülkü kullanımı yüzünden bir sorun çıkarsa bedelini ev sahibi değil, kiracı öder; ev sahibinin kastı ya da ağır dikkatsizliği hariç."
 facts:
   - title: "Her dilden"
@@ -80,21 +110,21 @@ facts:
     text: "Yanlış yazılmış bir kelime de doğru yanıtı alır."
 
 devices_eyebrow: "Her aygıt için tasarlandı"
-devices_title: "Her ekranda evindeymiş gibi"
-devices_lede: "Sığsın diye esnetilmiş tek bir düzen değil. Her sürüm, o aygıtı nasıl kullandığınıza göre tasarlandı."
+devices_title: "Mac, iPhone ve iPad’de"
+devices_lede: "Uygulama her aygıtta biraz farklı görünür ve biraz farklı çalışır, çünkü siz de her birini farklı kullanırsınız."
 mac_title: "Mac"
 mac_text: 'Herhangi bir uygulamada metni seçip <span class="keys" dir="ltr"><kbd>⇧</kbd><kbd>⌘</kbd><kbd>X</kbd></span> tuşlarına basın. Yanıt, okuduğunuz şeyin hemen yanında ince bir pencerede belirir; geçmişiniz de aynı pencerede, elinizin altında.'
 mac_alt: "Mac’te: Chrome penceresinde bir kelime seçilir, Shift-Komut-X’e basılır ve yandaki Action Translation penceresi kelimeyi çevirir; altında son çeviriler görünür."
 iphone_title: "iPhone"
-iphone_text: "Menüde Çeviri’ye dokunun, yanıt sayfanın üzerinde belirsin. Aceleniz mi var? Kapatın. Hazır olduğunda bir bildirim haber verir."
+iphone_text: "Menüde Çeviri’ye dokunun, yanıt sayfanın üzerinde belirsin. Aceleniz varsa kapatabilirsiniz, hazır olduğunda bir bildirim gelir."
 iphone_alt: "iPhone’da: metin menüsündeki Çeviri, yanıtı Safari’nin üzerinde açar; bir bildirim uygulamayı açar."
 ipad_title: "iPad"
 ipad_text: "Yanıt, kelimenin hemen yanında açılır bir pencerede belirir. Daha fazlasını görmek istediğinizde uygulamayı Slide Over’dan çekin."
 ipad_alt: "iPad’de: çeviri, seçili kelimenin yanında açılır bir pencerede belirir; ardından uygulama tüm geçmişle birlikte Slide Over’dan kayarak gelir."
 
-anywhere_eyebrow: "Her zaman elinizin altında"
+anywhere_eyebrow: "Her uygulamada"
 anywhere_title: "Okuduğunuzdan ayrılmadan çevirin"
-anywhere_lede: "Kopyalamak, yapıştırmak, uygulama değiştirmek yok. Action Translation zaten uzandığınız yerlerde."
+anywhere_lede: "Metni kopyalamanız ya da uygulama değiştirmeniz gerekmez. Action Translation’ı açmanın birkaç yolu var, hangisi kolayınıza gelirse onu kullanın."
 steps:
   - "Action Translation’ı çeviri uygulamanız yapın: Ayarlar, ardından Varsayılan Uygulamalar."
   - "Safari’de, Mail’de, bir kitapta ya da başka herhangi bir uygulamada metni seçin ve Çeviri’ye dokunun."
@@ -123,7 +153,7 @@ ways:
     text: "Sayfa hâlâ çalışırken kapatın. Çeviri arka planda tamamlanır ve bir bildirim sizi geri getirir."
 
 history_eyebrow: "Geçmişiniz"
-history_title: "Her çeviri, tüm aygıtlarınızda"
+history_title: "Çevirileriniz tüm aygıtlarınızda"
 history:
   - title: "Siz silene kadar saklanır"
     text: "Her çeviri sınırsız olarak kaydedilir. Geçmişte arayın, herhangi bir kaydı yeniden açın ya da hepsini tek seferde silin."
@@ -132,9 +162,9 @@ history:
   - title: "Okuması rahat"
     text: "Açık ve koyu görünüm, ayarlanabilir metin boyutu, tam VoiceOver desteği ve 20 dilde arayüz."
 
-privacy_eyebrow: "Tasarımı gereği gizli"
-privacy_title: "Anahtar sizin. Gizlilik sizin."
-privacy_text: "<strong>Google Gemini</strong>, <strong>Anthropic Claude</strong> ya da <strong>OpenAI</strong>’ı seçin ve API anahtarınızı yapıştırın. Her istek, aygıtınızdan doğrudan o sağlayıcıya gider. Action Translation hesabı yok, arada bir sunucu da yok."
+privacy_eyebrow: "Gizlilik"
+privacy_title: "Kendi anahtarınız, aracı yok"
+privacy_text: "<strong>Google Gemini</strong>, <strong>Anthropic Claude</strong> ya da <strong>OpenAI</strong>’ı seçin ve API anahtarınızı yapıştırın. Her istek, aygıtınızdan doğrudan o sağlayıcıya gider. Action Translation hesabı açmanız gerekmez, arada bir sunucu da bulunmaz."
 privacy_points:
   - "Reklam yok, analiz yok, izleme yok"
   - "Geçmiş, aygıtlarınızda ve kendi iCloud’unuzda kalır"
@@ -157,7 +187,7 @@ faq:
   - q: "Neye ihtiyacım var?"
     a: "iOS 27 ya da sonrası yüklü bir iPhone veya iPad ya da macOS 27 ya da sonrası yüklü bir Mac, bir de internet bağlantısı. Tek indirme üçünde de çalışır."
 
-final_title: "Bilmediğiniz bir sonraki kelime bir dokunuş uzağınızda"
+final_title: "Bilmediğiniz bir sonraki kelimede deneyin"
 final_note: "iPhone, iPad ve Mac için"
 
 footer_support: "Destek"

@@ -48,7 +48,7 @@
       entry.target.classList.add("is-risen");
     });
   }, { rootMargin: "100000px 0px 0px 0px" });
-  var blocks = document.querySelectorAll(".section-head, .device, .split, .bento li, .trio li, .privacy-inner, .final");
+  var blocks = document.querySelectorAll(".section-head, .why > li, .device, .split, .bento li, .trio li, .privacy-inner, .final");
   Array.prototype.filter.call(blocks, function (block) {
     return block.getBoundingClientRect().top >= window.innerHeight;
   }).forEach(function (block) {

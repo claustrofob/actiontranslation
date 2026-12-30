@@ -4,9 +4,9 @@
 # The panels follow the screenshots of each language's UI-test fixture
 # (TranscriptorUITests/Fixtures/<language>.json in the app): the same input, the same answer.
 
-title: "Action Translation: any text, the right answer"
-description: "Translate from any app on iPhone, iPad, and Mac. A word gets a dictionary entry, an idiom its real meaning, a text a natural translation. One field, no settings."
-og_description: "Translate from any app on iPhone, iPad, and Mac. One field, no settings: the app works out what you need."
+title: "Action Translation: translate from any app"
+description: "Translate from any app on iPhone, iPad, and Mac. You get a full dictionary entry for a word, the meaning of an idiom, or a natural translation of a whole text."
+og_description: "Translate from any app on iPhone, iPad, and Mac. Look up a word, an idiom, or a whole page without leaving what you’re reading."
 
 skip: "Skip to content"
 nav_label: "Sections"
@@ -21,8 +21,8 @@ badge_alt: "Download on the App Store"
 mac_badge_alt: "Download on the Mac App Store"
 
 hero_eyebrow: "For iPhone, iPad, and Mac"
-hero_title: 'Any text.<br><span class="accent-text">The right answer.</span>'
-hero_lede: "Select a word, a phrase, or a whole page in any app and tap Translate. You get exactly what you need: a dictionary entry for a word, the real meaning of an idiom, a natural translation of a text. No modes, no settings."
+hero_title: 'Translate<br><span class="accent-text">where you read</span>'
+hero_lede: "Select a word, a phrase, or a whole page in any app and tap Translate. For a word you’ll see a full dictionary entry, for an idiom what people mean by it, and for a longer text a translation that reads naturally."
 hero_note: "Free, no ads, no subscription. Works with your own Gemini, Claude, or OpenAI key."
 kinds_label: "What you get back"
 kinds:
@@ -33,9 +33,40 @@ kinds:
   - "Plain-words summaries"
 hero_demo_alt: "On iPhone: the word “peeped” is selected in Alice in Wonderland in Safari and translated into Spanish with Translate. The answer slides up over the page; later a notification opens the app with the full dictionary entry."
 
+why_eyebrow: "Why this app"
+why_title: "A dictionary isn’t enough, and an AI chat is a hassle"
+why_lede: "You just want to know what a word means. You shouldn’t need perfect spelling or a carefully written prompt for that."
+# id: fixed (dictionary, chat, app): app is the highlighted answer to the other two.
+why:
+  - id: dictionary
+    title: "A regular dictionary"
+    text: "Fine, as long as you spell the word right and it happens to be in there."
+    points:
+      - "One typo and it finds nothing"
+      - "You often get a few bare meanings and hardly any examples"
+      - "Idioms come out word for word, if they’re there at all"
+      - "You have to pick the language you’re translating from"
+      - "It won’t help you with a whole sentence"
+  - id: chat
+    title: "An AI chat"
+    text: "Smart enough for all of this, but awkward to use as a dictionary."
+    points:
+      - "First you have to come up with a good prompt or set up a skill"
+      - "One time you get a single line, the next time a whole essay"
+      - "Last week’s translation is buried somewhere in your chats"
+      - "You copy the text, switch apps, paste it, and then go back to your reading"
+  - id: app
+    title: "Action Translation"
+    text: "AI does the translating, and you use it like a dictionary."
+    points:
+      - "It copes with typos and idioms, and works out the language itself"
+      - "The prompts are already written, so you just enter your text"
+      - "All your translations are in one place, and you can search them"
+      - "Select some text, tap Translate, and the answer opens right over the page"
+
 answers_eyebrow: "How it translates"
-answers_title: "One field. It figures out the rest."
-answers_lede: "There’s no switch between dictionary and translator, and no language to pick first. Type or paste anything: Action Translation looks at what it is, then answers the way a good teacher would."
+answers_title: "Just type, and it works out what you need"
+answers_lede: "You don’t have to switch between a dictionary and a translator or pick a language first. Type or paste whatever you have, and Action Translation will see what it is and answer accordingly."
 tabs_label: "Kinds of answers"
 you_type: "You type"
 # id: fixed (word, idiom, text, define, summary). input_lang: the input's language code, for its lang attribute.
@@ -44,36 +75,36 @@ panels:
     tab: "A word"
     input: "manzana"
     input_lang: es
-    title: "A word gets a dictionary entry"
+    title: "A full dictionary entry"
     text: "Its base form, part of speech, and every common meaning: “apple”, but also “a city block”. Each meaning comes with real example sentences in both languages, so you see how the word is actually used."
     alt: "A dictionary entry for the Spanish word manzana: noun, feminine; 1. apple, 2. block; five example sentences with translations."
   - id: idiom
     tab: "An idiom"
     input: "tomar el pelo"
     input_lang: es
-    title: "An idiom gets its real meaning"
+    title: "What people mean by it"
     text: "Word for word, it’s “to take someone’s hair”. What people actually mean is “to pull someone’s leg”, and sometimes “to rip someone off”. You get both, with examples of each."
     alt: "The Spanish idiom tomar el pelo explained: literally to take someone’s hair; 1. to pull someone’s leg, to tease; 2. to take someone for a ride, to rip off; with examples."
   - id: text
     tab: "A whole text"
     input: "Bonjour ! Je voulais vous remercier pour votre accueil chaleureux…"
     input_lang: fr
-    title: "A text gets a natural translation"
-    text: "One accurate translation that reads as if a person wrote it, not a list of options. The language is detected for you, and typos are fixed before anything gets translated."
+    title: "A translation that reads naturally"
+    text: "You get one accurate translation that reads as if a person wrote it. The app detects the language and fixes typos before it translates."
     alt: "A French thank-you note, detected as French and translated into natural English."
   - id: define
     tab: "Your own language"
     input: "serendipity"
     input_lang: en
-    title: "Your own language gets a definition"
-    text: "Type a word you already speak, and the app becomes a dictionary of your language: what the word means, where it comes from, and how people use it."
+    title: "A dictionary of your own language"
+    text: "Type a word from a language you already speak, and you’ll find out what it means, where it comes from, and how people use it."
     alt: "The English word serendipity defined in English: the luck of finding something good or useful without looking for it, its origin, and examples."
   - id: summary
     tab: "Fine print"
     input: "The lessee shall indemnify and hold harmless the lessor…"
     input_lang: en
-    title: "Fine print gets plain words"
-    text: "A contract clause, jargon, a paragraph that’s hard going: text in your own language comes back explained simply, in a sentence or two."
+    title: "The same thing in plain words"
+    text: "Paste a contract clause or a paragraph full of jargon in your own language, and the app will explain it simply, in a sentence or two."
     alt: "A legal clause about a lessee and lessor explained in plain English: if something goes wrong because of how the tenant uses the property, the tenant pays for it."
 facts:
   - title: "Any language in"
@@ -84,21 +115,21 @@ facts:
     text: "A misspelled word still gets the right answer."
 
 devices_eyebrow: "Designed for each device"
-devices_title: "At home on every screen"
-devices_lede: "Not one layout stretched to fit. Each version is built around the way you use that device."
+devices_title: "On Mac, iPhone, and iPad"
+devices_lede: "The app looks and works a little differently on each device, because you use each one differently."
 mac_title: "Mac"
 mac_text: 'Select text in any app and press <span class="keys" dir="ltr"><kbd>⇧</kbd><kbd>⌘</kbd><kbd>X</kbd></span>. The answer shows up in a slim window beside what you’re reading, with your history right there in the same window.'
 mac_alt: "On a Mac: a word is selected in a Chrome window, Shift-Command-X is pressed, and the Action Translation window beside it translates the word, with recent history below."
 iphone_title: "iPhone"
-iphone_text: "Tap Translate in the menu and the answer slides up over the page. In a hurry? Close it. A notification lets you know when it’s ready."
+iphone_text: "Tap Translate in the menu, and the answer slides up over the page. If you’re in a hurry, close it, and a notification will tell you when it’s ready."
 iphone_alt: "On iPhone: Translate in the text menu slides the answer up over Safari; a notification opens the app."
 ipad_title: "iPad"
 ipad_text: "The answer opens in a popover right next to the word. Pull the app in from Slide Over whenever you want to see more."
 ipad_alt: "On iPad: the translation opens in a popover next to the selected word; then the app slides in from Slide Over with the whole history."
 
-anywhere_eyebrow: "Always within reach"
+anywhere_eyebrow: "In any app"
 anywhere_title: "Translate without leaving what you’re reading"
-anywhere_lede: "No copying, no pasting, no switching apps. Action Translation lives in the places you already reach for."
+anywhere_lede: "You don’t need to copy the text or switch apps. There are several ways to open Action Translation, so use whichever suits you."
 steps:
   - "Make Action Translation your translation app: Settings, then Default Apps."
   - "Select text in Safari, Mail, a book, or any other app, and tap Translate."
@@ -127,7 +158,7 @@ ways:
     text: "Close the sheet while it’s still working. The translation finishes in the background and a notification brings you back."
 
 history_eyebrow: "Your history"
-history_title: "Every translation, on all your devices"
+history_title: "Your translations on all your devices"
 history:
   - title: "Kept until you delete it"
     text: "Every translation is saved, with no limit. Search it, open any entry again, or clear it all in one go."
@@ -136,9 +167,9 @@ history:
   - title: "Comfortable to read"
     text: "Light and dark, adjustable text size, full VoiceOver support, and an interface in 20 languages."
 
-privacy_eyebrow: "Private by design"
-privacy_title: "Your key. Your privacy."
-privacy_text: "Choose <strong>Google Gemini</strong>, <strong>Anthropic Claude</strong>, or <strong>OpenAI</strong> and paste your API key. Each request goes straight from your device to that provider. There’s no Action Translation account and no server in between."
+privacy_eyebrow: "Privacy"
+privacy_title: "Your own key and no middleman"
+privacy_text: "Choose <strong>Google Gemini</strong>, <strong>Anthropic Claude</strong>, or <strong>OpenAI</strong> and paste your API key. Each request goes straight from your device to that provider. You don’t need an Action Translation account, and there’s no server in between."
 privacy_points:
   - "No ads, no analytics, no tracking"
   - "History stays on your devices and in your own iCloud"
@@ -161,7 +192,7 @@ faq:
   - q: "What do I need?"
     a: "An iPhone or iPad with iOS 27 or later, or a Mac with macOS 27 or later, and an internet connection. One download covers all three."
 
-final_title: "The next word you don’t know is one tap away"
+final_title: "Try it on the next word you don’t know"
 final_note: "For iPhone, iPad, and Mac"
 
 footer_support: "Support"

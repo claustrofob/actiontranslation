@@ -1,9 +1,9 @@
 # The landing page's text in Simplified Chinese, translated from en.yml (the source; see its header comments).
 # The panels follow the screenshots of the Simplified Chinese UI-test fixture (TranscriptorUITests/Fixtures/zh-Hans.json in the app).
 
-title: "Action Translation：任何文字，恰到好处的答案"
-description: "在 iPhone、iPad 和 Mac 上的任何 App 中翻译。单词给你词典释义，习语告诉你真正的意思，整段文字译得自然流畅。只有一个输入框，无需任何设置。"
-og_description: "在 iPhone、iPad 和 Mac 上的任何 App 中翻译。一个输入框，无需设置：你需要什么，App 自己判断。"
+title: "Action Translation：在任何 App 中翻译"
+description: "在 iPhone、iPad 和 Mac 上的任何 App 中翻译。查单词能看到完整的词典释义，查习语能知道它到底是什么意思，整段文字也能译得自然。"
+og_description: "在 iPhone、iPad 和 Mac 上的任何 App 中翻译。一个词、一句习语或一整页文字，不用停下阅读就能看懂。"
 
 skip: "跳至正文"
 nav_label: "栏目"
@@ -18,8 +18,8 @@ badge_alt: "App Store 下载"
 mac_badge_alt: "Mac App Store 下载"
 
 hero_eyebrow: "适用于 iPhone、iPad 和 Mac"
-hero_title: '任何文字。<br><span class="accent-text">恰到好处的答案。</span>'
-hero_lede: "在任何 App 中选中一个词、一句话或整个页面，轻点“翻译”，就能得到你真正需要的：单词给你词典释义，习语告诉你真正的意思，整段文字译得自然流畅。没有模式切换，也无需设置。"
+hero_title: '读到哪里，<br><span class="accent-text">就翻译到哪里</span>'
+hero_lede: "在任何 App 中选中一个词、一句话或整个页面，轻点“翻译”。如果是单词，你会看到词典释义；如果是习语，会告诉你人们说这话是什么意思；如果是一大段文字，译文读起来也很自然。"
 hero_note: "免费，无广告，无订阅。使用你自己的 Gemini、Claude 或 OpenAI 密钥。"
 kinds_label: "你会得到"
 kinds:
@@ -30,9 +30,39 @@ kinds:
   - "大白话总结"
 hero_demo_alt: "在 iPhone 上：在 Safari 浏览器中打开的《爱丽丝漫游奇境》里选中单词 peeped，用“翻译”译成西班牙语。答案从页面上方滑出；随后点按通知打开 App，查看完整的词典释义。"
 
+why_eyebrow: "为什么做这款 App"
+why_title: "光靠词典不够用，找 AI 聊天又太麻烦"
+why_lede: "你只是想知道一个词是什么意思，不该非得拼写全对，也不该先琢磨提示词怎么写。"
+why:
+  - id: dictionary
+    title: "普通词典"
+    text: "只要你拼对了，词典里又刚好有，那就没问题。"
+    points:
+      - "打错一个字母，就什么也查不到"
+      - "常常只给几条释义，几乎没有例句"
+      - "碰到习语就逐字硬翻，有时干脆没收录"
+      - "得自己选是从哪种语言翻译"
+      - "要翻译一整句话，它就帮不上忙了"
+  - id: chat
+    title: "AI 聊天"
+    text: "这些它都能做到，只是拿来当词典用不太方便。"
+    points:
+      - "得先想好提示词，或者配置一个技能"
+      - "有时一行就答完了，有时又给你写上一大篇"
+      - "上周翻译过的内容，不知道埋在哪个聊天里了"
+      - "要先复制文字，切到另一个 App 粘贴，看完再切回来接着读"
+  - id: app
+    title: "Action Translation"
+    text: "翻译交给 AI，用起来就跟查词典一样。"
+    points:
+      - "打错字也好，习语也好，它都看得懂，是哪种语言也会自己判断"
+      - "提示词已经写好了，你只管输入文字"
+      - "翻译过的内容都放在一起，随时可以搜索"
+      - "选中文字，轻点“翻译”，答案就会在当前页面上打开"
+
 answers_eyebrow: "如何翻译"
-answers_title: "一个输入框，其余交给它。"
-answers_lede: "无需在词典和翻译器之间切换，也不用先选语言。输入或粘贴任何内容，Action Translation 会先看清它是什么，再像一位好老师那样回答你。"
+answers_title: "你只管输入，App 知道该怎么做"
+answers_lede: "不用在词典和翻译器之间来回切换，也不用先选语言。输入或粘贴任何内容，Action Translation 会看看它是什么，再给出合适的回答。"
 tabs_label: "答案类型"
 you_type: "你输入"
 # id: fixed (word, idiom, text, define, summary). input_lang: the input's language code, for its lang attribute.
@@ -41,36 +71,36 @@ panels:
     tab: "单词"
     input: "manzana"
     input_lang: es
-    title: "单词，给你词典释义"
+    title: "完整的词典释义"
     text: "原形、词性和所有常用义项：不只是“苹果”，还有“街区”。每个义项都配有两种语言的真实例句，让你看清这个词实际怎么用。"
     alt: "西班牙语单词 manzana 的词典释义：名词，阴性；1. 苹果，2. 街区；附五个带译文的例句。"
   - id: idiom
     tab: "习语"
     input: "tomar el pelo"
     input_lang: es
-    title: "习语，告诉你真正的意思"
+    title: "说这话到底是什么意思"
     text: "字面意思是“拿走某人的头发”，实际说的却是“戏弄、开玩笑”，有时还指“坑人、宰人”。两层意思都给你，各配例句。"
     alt: "西班牙语习语 tomar el pelo 的解释：字面意思是拿走某人的头发；1. 戏弄，开玩笑；2. 坑人，宰人；附例句。"
   - id: text
     tab: "整段文字"
     input: "Bonjour ! Je voulais vous remercier pour votre accueil chaleureux…"
     input_lang: fr
-    title: "整段文字，译得自然"
-    text: "不罗列一堆选项，只给一个准确、读起来像人写的译文。一封法语感谢信，译出来就是“非常感谢您上周末的热情款待”。语言自动识别，错别字在翻译前就已改好。"
+    title: "读起来通顺的译文"
+    text: "你会得到一个准确的译文，读起来就像人写的。比如一封法语感谢信，译出来是“非常感谢您上周末的热情款待”。App 会自动识别语言，并在翻译前改好错别字。"
     alt: "一封法语感谢信，被识别为法语，并译成自然的中文。"
   - id: define
     tab: "母语"
     input: "缘分"
     input_lang: zh
-    title: "母语，给你释义"
-    text: "输入一个你本来就会的词，App 就成了这门语言的词典：“缘分”是“人与人之间由命运促成的相遇和联系”，源自佛教“因缘”的说法，还附有例句告诉你怎么用。"
+    title: "也是一本中文词典"
+    text: "输入一个中文词，App 会解释给你听。比如“缘分”是“人与人之间由命运促成的相遇和联系”。你还能看到它源自佛教“因缘”的说法，以及说明用法的例句。"
     alt: "中文词语缘分的释义：人与人之间由命运促成的相遇和联系，也泛指人与事物之间难得的联系；源自佛教因缘一说；附例句。"
   - id: summary
     tab: "晦涩条文"
     input: "承租人因使用租赁物而引起的一切索赔、损失及责任…"
     input_lang: zh
-    title: "晦涩条文，说成大白话"
-    text: "合同条款、行业术语、读着费劲的段落：母语文字会用一两句简单的话解释给你。比如这条：“因为租客使用房子出了问题，由租客负责赔偿。”"
+    title: "同样的意思，换成大白话"
+    text: "把合同条款或满是术语的段落粘贴进来，App 会用一两句话给你讲明白。比如这条的意思是：“因为租客使用房子出了问题，由租客负责赔偿。”"
     alt: "一条关于承租人和出租人的合同条款，用大白话解释：租客使用房子出了问题由租客赔偿，只有房东自己严重失职时才例外。"
 facts:
   - title: "任何语言都能输入"
@@ -81,21 +111,21 @@ facts:
     text: "拼错了，也能得到正确的答案。"
 
 devices_eyebrow: "为每一种设备而设计"
-devices_title: "每块屏幕上，都得心应手"
-devices_lede: "不是把一种布局拉伸了事。每个版本都围绕你使用这台设备的方式打造。"
+devices_title: "在 Mac、iPhone 和 iPad 上"
+devices_lede: "每种设备的用法不一样，所以 App 在各个设备上的样子和操作也略有不同。"
 mac_title: "Mac"
 mac_text: '在任何 App 中选中文本，按下 <span class="keys" dir="ltr"><kbd>⇧</kbd><kbd>⌘</kbd><kbd>X</kbd></span>。答案出现在你正在阅读的内容旁边的窄窗口里，历史记录也在同一个窗口中。'
 mac_alt: "在 Mac 上：在 Chrome 窗口中选中一个单词，按下 Shift-Command-X，旁边的 Action Translation 窗口翻译了这个单词，下方是最近的历史记录。"
 iphone_title: "iPhone"
-iphone_text: "在菜单中轻点“翻译”，答案就从页面上方滑出。赶时间？直接关掉就好，翻译完成时会有通知提醒你。"
+iphone_text: "在菜单中轻点“翻译”，答案就会出现在页面上方。赶时间的话可以先关掉，翻译好了会有通知。"
 iphone_alt: "在 iPhone 上：在文本菜单中轻点“翻译”，答案在 Safari 浏览器上方滑出；点按通知即可打开 App。"
 ipad_title: "iPad"
 ipad_text: "答案在单词旁边的弹出框中打开。想看更多时，随时从侧拉中把 App 拉出来。"
 ipad_alt: "在 iPad 上：翻译在所选单词旁的弹出框中打开；随后 App 从侧拉中滑入，显示全部历史记录。"
 
-anywhere_eyebrow: "随时触手可及"
+anywhere_eyebrow: "在任何 App 中"
 anywhere_title: "不离开正在读的内容，就能翻译"
-anywhere_lede: "不用复制，不用粘贴，也不用切换 App。Action Translation 就在你常用的地方。"
+anywhere_lede: "不用复制文字，也不用切换 App。打开 Action Translation 的方法有好几种，挑你觉得方便的就行。"
 steps:
   - "将 Action Translation 设为翻译 App：打开“设置”，再进入“默认 App”。"
   - "在 Safari 浏览器、邮件、图书或任何其他 App 中选中文本，轻点“翻译”。"
@@ -124,7 +154,7 @@ ways:
     text: "翻译还没完成也可以关掉表单。翻译会在后台完成，通知会带你回来。"
 
 history_eyebrow: "历史记录"
-history_title: "每一条翻译，在你的所有设备上"
+history_title: "你的翻译，在所有设备上都能看到"
 history:
   - title: "一直保留，直到你删除"
     text: "每一条翻译都会保存，没有数量限制。可以搜索，可以重新打开任意一条，也可以一键全部清除。"
@@ -133,9 +163,9 @@ history:
   - title: "读起来很舒服"
     text: "浅色与深色模式、可调节的文字大小、全面支持 VoiceOver，以及 20 种语言的界面。"
 
-privacy_eyebrow: "隐私，从设计开始"
-privacy_title: "你的密钥。你的隐私。"
-privacy_text: "选择 <strong>Google Gemini</strong>、<strong>Anthropic Claude</strong> 或 <strong>OpenAI</strong>，粘贴你的 API 密钥即可。每个请求都从你的设备直接发送给该提供商。没有 Action Translation 账户，中间也没有服务器。"
+privacy_eyebrow: "隐私"
+privacy_title: "用你自己的密钥，不经过中间人"
+privacy_text: "选择 <strong>Google Gemini</strong>、<strong>Anthropic Claude</strong> 或 <strong>OpenAI</strong>，粘贴你的 API 密钥即可。每个请求都从你的设备直接发送给该提供商。你不需要注册 Action Translation 账户，中间也没有服务器。"
 privacy_points:
   - "无广告，无分析，无跟踪"
   - "历史记录只保存在你的设备和你自己的 iCloud 中"
@@ -158,7 +188,7 @@ faq:
   - q: "需要什么条件？"
     a: "一台装有 iOS 27 或更高版本的 iPhone 或 iPad，或一台装有 macOS 27 或更高版本的 Mac，以及互联网连接。下载一次，三种设备都能用。"
 
-final_title: "下一个不认识的词，轻点一下就懂"
+final_title: "下次遇到不认识的词，不妨试试"
 final_note: "适用于 iPhone、iPad 和 Mac"
 
 footer_support: "支持"

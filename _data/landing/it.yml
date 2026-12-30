@@ -1,8 +1,8 @@
 # The landing page's text in Italian, translated from en.yml (same keys; see the comments there).
 
-title: "Action Translation: qualsiasi testo, la risposta giusta"
-description: "Traduci da qualsiasi app su iPhone, iPad e Mac. Una parola riceve la sua voce di dizionario, un modo di dire il suo vero significato, un testo una traduzione naturale. Un solo campo, nessuna impostazione."
-og_description: "Traduci da qualsiasi app su iPhone, iPad e Mac. Un solo campo, nessuna impostazione: l’app capisce da sola cosa ti serve."
+title: "Action Translation: traduci da qualsiasi app"
+description: "Traduci da qualsiasi app su iPhone, iPad e Mac. Di una parola vedi la voce di dizionario, di un modo di dire il significato e di un testo intero una traduzione naturale."
+og_description: "Traduci da qualsiasi app su iPhone, iPad e Mac. Una parola, un modo di dire o una pagina intera, senza interrompere la lettura."
 
 skip: "Vai al contenuto"
 nav_label: "Sezioni"
@@ -17,8 +17,8 @@ badge_alt: "Scarica su App Store"
 mac_badge_alt: "Scarica su Mac App Store"
 
 hero_eyebrow: "Per iPhone, iPad e Mac"
-hero_title: 'Qualsiasi testo.<br><span class="accent-text">La risposta giusta.</span>'
-hero_lede: "Seleziona una parola, una frase o una pagina intera in qualsiasi app e tocca Traduci. Ottieni proprio ciò che ti serve: la voce di dizionario di una parola, il vero significato di un modo di dire, una traduzione naturale di un testo. Niente modalità, niente impostazioni."
+hero_title: 'Traduci<br><span class="accent-text">dove leggi</span>'
+hero_lede: "Seleziona una parola, una frase o una pagina intera in qualsiasi app e tocca Traduci. Se è una parola vedrai la voce di dizionario, se è un modo di dire che cosa si intende davvero, e se è un testo più lungo una traduzione che si legge con naturalezza."
 hero_note: "Gratis, senza pubblicità e senza abbonamento. Funziona con la tua chiave di Gemini, Claude o OpenAI."
 kinds_label: "Cosa ricevi"
 kinds:
@@ -29,9 +29,39 @@ kinds:
   - "Riassunti in parole semplici"
 hero_demo_alt: "Su iPhone: in Safari viene selezionata la parola «peeped» di Alice nel Paese delle Meraviglie e tradotta in spagnolo con Traduci. La risposta compare sopra la pagina; poi una notifica apre l’app con la voce di dizionario completa."
 
+why_eyebrow: "Perché questa app"
+why_title: "Il dizionario non basta e la chat IA è una seccatura"
+why_lede: "Vuoi solo sapere cosa significa una parola. Non dovrebbe servire un’ortografia perfetta, e nemmeno un prompt studiato a tavolino."
+why:
+  - id: dictionary
+    title: "Un normale dizionario"
+    text: "Va bene finché scrivi bene la parola e finché c’è."
+    points:
+      - "Sbagli una lettera e non trova più niente"
+      - "Spesso ti dà due o tre significati e quasi nessun esempio"
+      - "I modi di dire li traduce parola per parola, se li conosce"
+      - "Devi dirgli tu da che lingua stai traducendo"
+      - "Con una frase intera non ti aiuta"
+  - id: chat
+    title: "Una chat IA"
+    text: "Sa fare tutto questo, ma come dizionario è scomoda."
+    points:
+      - "Prima devi pensare a un buon prompt o configurare una skill"
+      - "Una volta ti risponde con una riga, la volta dopo ti scrive un tema"
+      - "La traduzione della settimana scorsa è finita chissà dove tra le tue chat"
+      - "Copi il testo, cambi app, lo incolli e poi torni a quello che stavi leggendo"
+  - id: app
+    title: "Action Translation"
+    text: "A tradurre è l’IA, e tu la usi come un dizionario."
+    points:
+      - "Se la cava con gli errori di battitura e i modi di dire, e riconosce la lingua da sola"
+      - "I prompt sono già scritti, tu devi solo inserire il testo"
+      - "Le tue traduzioni sono tutte in un posto solo, e puoi cercarci dentro"
+      - "Selezioni il testo, tocchi Traduci e la risposta si apre sopra la pagina"
+
 answers_eyebrow: "Come traduce"
-answers_title: "Un solo campo. Al resto pensa l’app."
-answers_lede: "Non c’è da scegliere tra dizionario e traduttore, né da indicare prima la lingua. Scrivi o incolla qualsiasi cosa: Action Translation capisce di cosa si tratta e risponde come farebbe un bravo insegnante."
+answers_title: "Tu scrivi, l’app capisce cosa ti serve"
+answers_lede: "Non devi passare dal dizionario al traduttore né indicare prima la lingua. Scrivi o incolla quello che vuoi: Action Translation guarda di cosa si tratta e ti risponde di conseguenza."
 tabs_label: "Tipi di risposta"
 you_type: "Scrivi"
 # id: fixed (word, idiom, text, define, summary). input_lang: the input's language code, for its lang attribute.
@@ -40,36 +70,36 @@ panels:
     tab: "Una parola"
     input: "manzana"
     input_lang: es
-    title: "Una parola riceve la sua voce di dizionario"
+    title: "Una voce di dizionario completa"
     text: "La forma base, la categoria grammaticale e tutti i significati comuni: «mela», ma anche «isolato». Ogni significato ha frasi d’esempio vere in entrambe le lingue, così vedi come si usa davvero la parola."
     alt: "La voce di dizionario della parola spagnola manzana: sostantivo femminile; 1. mela, 2. isolato; cinque frasi d’esempio con traduzione."
   - id: idiom
     tab: "Un modo di dire"
     input: "tomar el pelo"
     input_lang: es
-    title: "Un modo di dire riceve il suo vero significato"
+    title: "Che cosa si intende davvero"
     text: "Alla lettera è «prendere i capelli a qualcuno». In realtà vuol dire «prendere in giro qualcuno», e a volte «fregare qualcuno». Li ricevi entrambi, con esempi per ciascuno."
     alt: "Il modo di dire spagnolo tomar el pelo spiegato: letteralmente prendere i capelli a qualcuno; 1. prendere in giro qualcuno, prendere per i fondelli; 2. fregare qualcuno, imbrogliare; con esempi."
   - id: text
     tab: "Un testo intero"
     input: "Bonjour ! Je voulais vous remercier pour votre accueil chaleureux…"
     input_lang: fr
-    title: "Un testo riceve una traduzione naturale"
-    text: "Un’unica traduzione precisa, che suona come scritta da una persona, non un elenco di alternative. La lingua viene riconosciuta da sola e gli errori di battitura vengono corretti prima di tradurre."
+    title: "Una traduzione che si legge bene"
+    text: "Ricevi una sola traduzione, precisa, che sembra scritta da una persona. L’app riconosce la lingua e corregge gli errori di battitura prima di tradurre."
     alt: "Un biglietto di ringraziamento in francese, riconosciuto come francese e tradotto in un italiano naturale: Buongiorno! Volevo ringraziarvi per la calorosa accoglienza dello scorso fine settimana."
   - id: define
     tab: "La tua lingua"
     input: "abbiocco"
     input_lang: it
-    title: "La tua lingua riceve una definizione"
-    text: "Scrivi una parola che conosci già e l’app diventa il dizionario della tua lingua: «abbiocco» è la sonnolenza improvvisa che arriva dopo un pasto abbondante. Con sinonimi ed esempi di come si usa."
+    title: "Un dizionario della tua lingua"
+    text: "Scrivi una parola della tua lingua e l’app te la spiega. Per esempio, «abbiocco» è la sonnolenza improvvisa che arriva dopo un pasto abbondante. Trovi anche i sinonimi e qualche esempio di come si usa."
     alt: "La parola abbiocco definita in italiano: sonnolenza improvvisa che coglie dopo un pasto abbondante; sostantivo maschile, colloquiale; sinonimi ed esempi."
   - id: summary
     tab: "Scritte in piccolo"
     input: "Il conduttore è tenuto a manlevare e tenere indenne il locatore…"
     input_lang: it
-    title: "Le scritte in piccolo, in parole semplici"
-    text: "Una clausola di contratto, un gergo tecnico, un paragrafo che non si lascia leggere: il testo nella tua lingua torna spiegato in modo semplice, in una o due frasi. Qui: se qualcuno chiede un risarcimento per come l’inquilino usa la casa, paga l’inquilino e non il proprietario."
+    title: "La stessa cosa, detta in modo semplice"
+    text: "Incolla una clausola di un contratto o un paragrafo pieno di termini tecnici e l’app te lo spiega in una o due frasi. Questa clausola, per esempio, dice che se qualcuno chiede un risarcimento per come l’inquilino usa la casa, paga l’inquilino e non il proprietario."
     alt: "Una clausola legale su conduttore e locatore spiegata in parole semplici: se qualcuno chiede un risarcimento per come l’inquilino usa la casa, paga l’inquilino e non il proprietario, salvo dolo o grave negligenza del proprietario."
 facts:
   - title: "Da qualsiasi lingua"
@@ -80,21 +110,21 @@ facts:
     text: "Anche una parola scritta male riceve la risposta giusta."
 
 devices_eyebrow: "Pensata per ogni dispositivo"
-devices_title: "A suo agio su ogni schermo"
-devices_lede: "Non un’unica interfaccia allargata per farla stare. Ogni versione è costruita attorno a come usi quel dispositivo."
+devices_title: "Su Mac, iPhone e iPad"
+devices_lede: "Su ogni dispositivo l’app ha un aspetto e un funzionamento un po’ diversi, perché anche tu li usi in modo diverso."
 mac_title: "Mac"
 mac_text: 'Seleziona del testo in qualsiasi app e premi <span class="keys" dir="ltr"><kbd>⇧</kbd><kbd>⌘</kbd><kbd>X</kbd></span>. La risposta compare in una finestra sottile accanto a ciò che stai leggendo, con la cronologia proprio lì, nella stessa finestra.'
 mac_alt: "Su un Mac: una parola viene selezionata in una finestra di Chrome, si preme Maiuscole-Comando-X e la finestra di Action Translation accanto traduce la parola, con la cronologia recente sotto."
 iphone_title: "iPhone"
-iphone_text: "Tocca Traduci nel menu e la risposta compare sopra la pagina. Vai di fretta? Chiudila. Una notifica ti avvisa quando è pronta."
+iphone_text: "Tocca Traduci nel menu e la risposta compare sopra la pagina. Se vai di fretta chiudila pure: quando è pronta ti arriva una notifica."
 iphone_alt: "Su iPhone: Traduci nel menu del testo fa comparire la risposta sopra Safari; una notifica apre l’app."
 ipad_title: "iPad"
 ipad_text: "La risposta si apre in un popover proprio accanto alla parola. Richiama l’app da Slide Over quando vuoi vedere di più."
 ipad_alt: "Su iPad: la traduzione si apre in un popover accanto alla parola selezionata; poi l’app entra da Slide Over con tutta la cronologia."
 
-anywhere_eyebrow: "Sempre a portata di mano"
+anywhere_eyebrow: "In qualsiasi app"
 anywhere_title: "Traduci senza lasciare ciò che stai leggendo"
-anywhere_lede: "Niente copia e incolla, niente cambio di app. Action Translation è proprio dove già metti le mani."
+anywhere_lede: "Non serve copiare il testo né cambiare app. Puoi aprire Action Translation in vari modi, scegli quello che ti è più comodo."
 steps:
   - "Imposta Action Translation come app di traduzione: Impostazioni, poi App predefinite."
   - "Seleziona del testo in Safari, Mail, un libro o qualsiasi altra app e tocca Traduci."
@@ -123,7 +153,7 @@ ways:
     text: "Chiudi il foglio anche mentre sta ancora lavorando. La traduzione si completa in background e una notifica ti riporta lì."
 
 history_eyebrow: "La tua cronologia"
-history_title: "Ogni traduzione, su tutti i tuoi dispositivi"
+history_title: "Le tue traduzioni su tutti i tuoi dispositivi"
 history:
   - title: "Resta finché non la elimini"
     text: "Ogni traduzione viene salvata, senza limiti. Cerca nella cronologia, riapri qualsiasi voce o cancellala tutta in un colpo."
@@ -132,9 +162,9 @@ history:
   - title: "Comoda da leggere"
     text: "Aspetto chiaro e scuro, dimensioni del testo regolabili, pieno supporto a VoiceOver e un’interfaccia in 20 lingue."
 
-privacy_eyebrow: "Privata per natura"
-privacy_title: "La tua chiave. La tua privacy."
-privacy_text: "Scegli <strong>Google Gemini</strong>, <strong>Anthropic Claude</strong> o <strong>OpenAI</strong> e incolla la tua chiave API. Ogni richiesta va dritta dal tuo dispositivo a quel fornitore. Non c’è un account Action Translation né alcun server nel mezzo."
+privacy_eyebrow: "Privacy"
+privacy_title: "La tua chiave e nessun intermediario"
+privacy_text: "Scegli <strong>Google Gemini</strong>, <strong>Anthropic Claude</strong> o <strong>OpenAI</strong> e incolla la tua chiave API. Ogni richiesta va dritta dal tuo dispositivo a quel fornitore. Non ti serve un account Action Translation e non c’è nessun server nel mezzo."
 privacy_points:
   - "Niente pubblicità, niente analisi, niente tracciamento"
   - "La cronologia resta sui tuoi dispositivi e nel tuo iCloud"
@@ -157,7 +187,7 @@ faq:
   - q: "Cosa mi serve?"
     a: "Un iPhone o un iPad con iOS 27 o versioni successive, oppure un Mac con macOS 27 o versioni successive, e una connessione a internet. Un solo download vale per tutti e tre."
 
-final_title: "La prossima parola che non conosci è a un tocco da te"
+final_title: "Provala con la prossima parola che non conosci"
 final_note: "Per iPhone, iPad e Mac"
 
 footer_support: "Supporto"

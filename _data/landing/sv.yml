@@ -4,9 +4,9 @@
 # The panels follow the screenshots of the Swedish UI-test fixture
 # (TranscriptorUITests/Fixtures/sv.json in the app): the same input, the same answer.
 
-title: "Action Translation: all text, rätt svar"
-description: "Översätt från vilken app som helst på iPhone, iPad och Mac. Ett ord får en ordboksartikel, ett idiom sin verkliga betydelse, en text en naturlig översättning. Ett fält, inga inställningar."
-og_description: "Översätt från vilken app som helst på iPhone, iPad och Mac. Ett fält, inga inställningar: appen förstår själv vad du behöver."
+title: "Action Translation: översätt från vilken app som helst"
+description: "Översätt från vilken app som helst på iPhone, iPad och Mac. För ett ord får du ordboksartikeln, för ett idiom vad det betyder och för en hel text en naturlig översättning."
+og_description: "Översätt från vilken app som helst på iPhone, iPad och Mac. Slå upp ett ord, ett idiom eller en hel sida utan att sluta läsa."
 
 skip: "Hoppa till innehållet"
 nav_label: "Avsnitt"
@@ -21,8 +21,8 @@ badge_alt: "Hämta i App Store"
 mac_badge_alt: "Hämta i Mac App Store"
 
 hero_eyebrow: "För iPhone, iPad och Mac"
-hero_title: 'All text.<br><span class="accent-text">Rätt svar.</span>'
-hero_lede: "Markera ett ord, en fras eller en hel sida i vilken app som helst och tryck på Översätt. Du får precis det du behöver: en ordboksartikel för ett ord, den verkliga betydelsen av ett idiom, en naturlig översättning av en text. Inga lägen, inga inställningar."
+hero_title: 'Översätt<br><span class="accent-text">där du läser</span>'
+hero_lede: "Markera ett ord, en fras eller en hel sida i vilken app som helst och tryck på Översätt. För ett ord ser du ordboksartikeln, för ett idiom vad man menar med det och för en längre text en översättning som låter naturlig."
 hero_note: "Gratis, utan reklam och utan prenumeration. Fungerar med din egen nyckel för Gemini, Claude eller OpenAI."
 kinds_label: "Det här får du"
 kinds:
@@ -33,9 +33,39 @@ kinds:
   - "Sammanfattningar i klartext"
 hero_demo_alt: "På iPhone: ordet ”peeped” är markerat i Alice i Underlandet i Safari och översätts till spanska med Översätt. Svaret glider upp över sidan; senare öppnar en notis appen med hela ordboksartikeln."
 
+why_eyebrow: "Varför den här appen"
+why_title: "En ordbok räcker inte till och en AI-chatt är omständlig"
+why_lede: "Du vill bara veta vad ett ord betyder. Då ska du inte behöva stava perfekt eller fila på en prompt."
+why:
+  - id: dictionary
+    title: "En vanlig ordbok"
+    text: "Fungerar bra så länge du stavar rätt och ordet faktiskt finns med."
+    points:
+      - "Skriver du fel på en bokstav hittar den ingenting"
+      - "Ofta får du några betydelser och knappt några exempel"
+      - "Idiom översätts ord för ord, om de ens finns med"
+      - "Du måste själv ange vilket språk du översätter från"
+      - "Med en hel mening är den inte till någon hjälp"
+  - id: chat
+    title: "En AI-chatt"
+    text: "Klarar allt det här, men är opraktisk som ordbok."
+    points:
+      - "Först måste du komma på en bra prompt eller ställa in en skill"
+      - "Ena gången får du en rad till svar, nästa gång en hel uppsats"
+      - "Förra veckans översättning ligger någonstans bland alla chattar"
+      - "Du kopierar texten, byter app, klistrar in den och går sedan tillbaka till det du läste"
+  - id: app
+    title: "Action Translation"
+    text: "AI:n översätter, och du använder den som en ordbok."
+    points:
+      - "Den klarar stavfel och idiom och känner själv igen språket"
+      - "Prompterna är redan skrivna, du behöver bara lägga in din text"
+      - "Alla dina översättningar finns på ett ställe och går att söka i"
+      - "Du markerar text, trycker på Översätt och svaret öppnas ovanpå sidan"
+
 answers_eyebrow: "Så översätter den"
-answers_title: "Ett fält. Resten löser appen."
-answers_lede: "Ingen växling mellan ordbok och översättare, och inget språk att välja först. Skriv eller klistra in vad som helst: Action Translation ser vad det är och svarar som en bra lärare skulle göra."
+answers_title: "Skriv bara, så förstår appen vad du behöver"
+answers_lede: "Du behöver inte växla mellan ordbok och översättare eller välja språk först. Skriv eller klistra in vad du vill, så ser Action Translation vad det är och svarar därefter."
 tabs_label: "Typer av svar"
 you_type: "Du skriver"
 # id: fixed (word, idiom, text, define, summary). input_lang: the input's language code, for its lang attribute.
@@ -44,36 +74,36 @@ panels:
     tab: "Ett ord"
     input: "manzana"
     input_lang: es
-    title: "Ett ord får en ordboksartikel"
+    title: "En hel ordboksartikel"
     text: "Grundform, ordklass och alla vanliga betydelser: ”äpple”, men också ”kvarter”. Varje betydelse har riktiga exempelmeningar på båda språken, så att du ser hur ordet faktiskt används."
     alt: "En ordboksartikel för det spanska ordet manzana: substantiv, femininum; 1. äpple, 2. kvarter; fem exempelmeningar med översättning."
   - id: idiom
     tab: "Ett idiom"
     input: "tomar el pelo"
     input_lang: es
-    title: "Ett idiom får sin verkliga betydelse"
+    title: "Vad man egentligen menar"
     text: "Ordagrant betyder det ”ta håret på någon”. Det man egentligen menar är ”driva med någon”, och ibland ”skinna någon”. Du får båda, med exempel på var och en."
     alt: "Det spanska idiomet tomar el pelo förklarat: ordagrant ta håret på någon; 1. driva med någon, skoja med någon; 2. lura någon, skinna någon; med exempel."
   - id: text
     tab: "En hel text"
     input: "Bonjour ! Je voulais vous remercier pour votre accueil chaleureux…"
     input_lang: fr
-    title: "En text får en naturlig översättning"
-    text: "En enda träffsäker översättning som låter som om en människa skrivit den, inte en lista med alternativ. Språket känns igen åt dig, och stavfel rättas innan något översätts."
+    title: "En översättning som är lätt att läsa"
+    text: "Du får en enda träffsäker översättning som låter som om en människa har skrivit den. Appen känner igen språket och rättar stavfel innan den översätter."
     alt: "Ett tackbrev på franska, igenkänt som franska och översatt till naturlig svenska."
   - id: define
     tab: "Ditt eget språk"
     input: "lagom"
     input_lang: sv
-    title: "Ditt eget språk får en definition"
-    text: "Skriv ett ord på ett språk du redan kan, som ”lagom”, och appen blir en ordbok över ditt eget språk: vad ordet betyder, var det kommer ifrån och hur folk använder det."
+    title: "En ordbok över ditt eget språk"
+    text: "Skriv ett ord på ditt eget språk, till exempel ”lagom”, så får du veta vad det betyder, var det kommer ifrån och hur folk använder det."
     alt: "Det svenska ordet lagom förklarat på svenska: i lämplig mängd eller grad, varken för mycket eller för lite; ses ofta som ett typiskt svenskt ord; med exempel."
   - id: summary
     tab: "Det finstilta"
     input: "Hyresgästen ska hålla hyresvärden skadeslös för samtliga anspråk…"
     input_lang: sv
-    title: "Det finstilta i klartext"
-    text: "En avtalsklausul, fackjargong, ett stycke som är tungt att ta sig igenom: text på ditt eget språk kommer tillbaka enkelt förklarad, på en mening eller två."
+    title: "Samma sak, fast begripligt"
+    text: "Klistra in en avtalsklausul eller ett stycke fullt av fackspråk, så förklarar appen det enkelt på en mening eller två."
     alt: "En hyresklausul förklarad på enkel svenska: kräver någon ersättning på grund av hur hyresgästen använder lokalen betalar hyresgästen, inte hyresvärden, utom om hyresvärden varit grovt slarvig eller gjort det med flit."
 facts:
   - title: "Från vilket språk som helst"
@@ -84,21 +114,21 @@ facts:
     text: "Även ett felstavat ord får rätt svar."
 
 devices_eyebrow: "Utformad för varje enhet"
-devices_title: "Hemma på varje skärm"
-devices_lede: "Inte en layout som töjs ut för att passa. Varje version är byggd kring hur du använder just den enheten."
+devices_title: "På Mac, iPhone och iPad"
+devices_lede: "Appen ser ut och fungerar lite olika på varje enhet, eftersom du också använder dem på olika sätt."
 mac_title: "Mac"
 mac_text: 'Markera text i vilken app som helst och tryck på <span class="keys" dir="ltr"><kbd>⇧</kbd><kbd>⌘</kbd><kbd>X</kbd></span>. Svaret visas i ett smalt fönster bredvid det du läser, med din historik direkt i samma fönster.'
 mac_alt: "På en Mac: ett ord är markerat i ett Chrome-fönster, Skift-Kommando-X trycks ned och Action Translation-fönstret bredvid översätter ordet, med den senaste historiken nedanför."
 iphone_title: "iPhone"
-iphone_text: "Tryck på Översätt i menyn så glider svaret upp över sidan. Bråttom? Stäng det. En notis säger till när det är klart."
+iphone_text: "Tryck på Översätt i menyn så glider svaret upp över sidan. Har du bråttom kan du stänga det. Du får en notis när det är klart."
 iphone_alt: "På iPhone: Översätt i textmenyn låter svaret glida upp över Safari; en notis öppnar appen."
 ipad_title: "iPad"
 ipad_text: "Svaret öppnas i en liten ruta precis bredvid ordet. Dra in appen från Slide Over när du vill se mer."
 ipad_alt: "På iPad: översättningen öppnas i en liten ruta bredvid det markerade ordet; sedan glider appen in från Slide Over med hela historiken."
 
-anywhere_eyebrow: "Alltid nära till hands"
+anywhere_eyebrow: "I alla appar"
 anywhere_title: "Översätt utan att lämna det du läser"
-anywhere_lede: "Ingen kopiering, ingen inklistring, inget appbyte. Action Translation finns där du ändå redan letar."
+anywhere_lede: "Du behöver varken kopiera texten eller byta app. Action Translation går att öppna på flera sätt, så ta det som passar dig."
 steps:
   - "Gör Action Translation till din översättningsapp: Inställningar, sedan Förvalda appar."
   - "Markera text i Safari, Mail, en bok eller någon annan app och tryck på Översätt."
@@ -127,7 +157,7 @@ ways:
     text: "Stäng panelen medan den fortfarande arbetar. Översättningen blir klar i bakgrunden och en notis tar dig tillbaka."
 
 history_eyebrow: "Din historik"
-history_title: "Varje översättning, på alla dina enheter"
+history_title: "Dina översättningar på alla dina enheter"
 history:
   - title: "Sparas tills du raderar den"
     text: "Varje översättning sparas, utan gräns. Sök i historiken, öppna vilken post som helst igen eller rensa allt på en gång."
@@ -136,9 +166,9 @@ history:
   - title: "Bekväm att läsa"
     text: "Ljust och mörkt, justerbar textstorlek, fullt stöd för VoiceOver och ett gränssnitt på 20 språk."
 
-privacy_eyebrow: "Integritet från grunden"
-privacy_title: "Din nyckel. Din integritet."
-privacy_text: "Välj <strong>Google Gemini</strong>, <strong>Anthropic Claude</strong> eller <strong>OpenAI</strong> och klistra in din API-nyckel. Varje förfrågan går direkt från din enhet till den leverantören. Det finns inget Action Translation-konto och ingen server emellan."
+privacy_eyebrow: "Integritet"
+privacy_title: "Din egen nyckel och ingen mellanhand"
+privacy_text: "Välj <strong>Google Gemini</strong>, <strong>Anthropic Claude</strong> eller <strong>OpenAI</strong> och klistra in din API-nyckel. Varje förfrågan går direkt från din enhet till den leverantören. Du behöver inget Action Translation-konto, och det finns ingen server emellan."
 privacy_points:
   - "Ingen reklam, ingen analys, ingen spårning"
   - "Historiken stannar på dina enheter och i din egen iCloud"
@@ -161,7 +191,7 @@ faq:
   - q: "Vad behöver jag?"
     a: "En iPhone eller iPad med iOS 27 eller senare, eller en Mac med macOS 27 eller senare, och en internetanslutning. En nedladdning räcker för alla tre."
 
-final_title: "Nästa ord du inte kan är bara ett tryck bort"
+final_title: "Prova med nästa ord du inte kan"
 final_note: "För iPhone, iPad och Mac"
 
 footer_support: "Support"
