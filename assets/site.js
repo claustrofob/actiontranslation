@@ -36,6 +36,27 @@
   });
 })();
 
+// Sections rise into view once, as they scroll in. Only what starts below the screen is hidden, and the area
+// watched reaches far above the screen, so a jump down the page (a link, End) shows what it passed as well.
+(function () {
+  if (!("IntersectionObserver" in window)) return;
+  var observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting) return;
+      observer.unobserve(entry.target);
+      entry.target.classList.remove("is-below");
+      entry.target.classList.add("is-risen");
+    });
+  }, { rootMargin: "100000px 0px 0px 0px" });
+  var blocks = document.querySelectorAll(".section-head, .device, .split, .bento li, .trio li, .privacy-inner, .final");
+  Array.prototype.filter.call(blocks, function (block) {
+    return block.getBoundingClientRect().top >= window.innerHeight;
+  }).forEach(function (block) {
+    block.classList.add("is-below");
+    observer.observe(block);
+  });
+})();
+
 // A language picked in the menu is remembered: the English root then no longer follows the browser's language.
 document.querySelectorAll("[data-lang]").forEach(function (link) {
   function remember() {
